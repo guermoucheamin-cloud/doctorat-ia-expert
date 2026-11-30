@@ -2,7 +2,7 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
-> Version : `0.3.0` — moteur adaptatif, historique SQLite et examens blancs.
+> Version : `0.4.0` — moteur adaptatif, historique SQLite et examens blancs.
 
 ## Objectifs
 
@@ -140,3 +140,25 @@ Le fichier `SKILL.md` décrit le comportement pédagogique attendu. Sa présence
 ## Avertissement
 
 Cet outil est un support d'entraînement. Il ne garantit pas la réussite à un concours et ne remplace ni les programmes officiels ni les documents des établissements organisateurs.
+
+
+## Nouveautés v0.4.0 : atelier de questions
+
+Le module `QuestionWorkbench` contrôle les questions candidates avant leur ajout à une banque : validation des champs, choix A-D, réponse et justification ; détection des identifiants et énoncés déjà publiés ; cycle éditorial `draft` → `reviewed` → `approved` ; publication uniquement après approbation humaine.
+
+Exemple d'utilisation :
+
+```python
+from src.question_workbench import QuestionWorkbench
+workbench = QuestionWorkbench("data")
+reviewed = workbench.review(candidate)
+approved = workbench.approve(reviewed, reviewer="nom-du-relecteur")
+workbench.publish(approved)
+```
+
+Le contrôle automatique détecte des défauts de structure et des doublons simples ; il ne prouve pas la justesse scientifique. La relecture par une personne compétente reste obligatoire. Cette version ne prétend pas générer seule des questions doctorales avec un LLM : elle fournit un pipeline sûr pour contrôler et intégrer des questions rédigées ou générées par un service externe.
+
+### Couverture et plan de révision
+
+`coverage_report` compte les questions par thème et par parcours. `build_revision_plan` classe les thèmes selon les résultats observés. Il ne déduit rien sur les thèmes qui n'ont pas encore été évalués.
+
