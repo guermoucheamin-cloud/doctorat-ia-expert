@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "language": "fr",
+  "title": "Banque initiale — Socle scientifique commun",
+  "track": "COMMUN",
+  "question_count": 10,
+  "questions": [
+    {
+      "id": "COM-001",
+      "track": "COMMUN",
+      "topic": "Complexité",
+      "prompt": "NP désigne les problèmes décisionnels dont :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "La résolution est toujours constante",
+        "B": "Un certificat se vérifie en temps polynomial",
+        "C": "La solution est impossible",
+        "D": "La résolution est toujours exponentielle"
+      },
+      "answer": "B",
+      "explanation": "NP contient les problèmes dont les certificats sont vérifiables en temps polynomial."
+    },
+    {
+      "id": "COM-002",
+      "track": "COMMUN",
+      "topic": "Réductions",
+      "prompt": "Pour prouver B NP-difficile à partir de A NP-complet, on montre :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "B ≤p A",
+        "B": "A ≤p B",
+        "C": "A=B",
+        "D": "B∈P"
+      },
+      "answer": "B",
+      "explanation": "La réduction A ≤p B transfère la difficulté de A vers B."
+    },
+    {
+      "id": "COM-003",
+      "track": "COMMUN",
+      "topic": "Analyse amortie",
+      "prompt": "Avec la méthode du potentiel, le coût amorti est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "cᵢ − ΔΦ",
+        "B": "cᵢ + Φᵢ − Φᵢ₋₁",
+        "C": "Le coût maximal multiplié par n",
+        "D": "La moyenne empirique"
+      },
+      "answer": "B",
+      "explanation": "Le coût amorti vaut le coût réel plus la variation du potentiel."
+    },
+    {
+      "id": "COM-004",
+      "track": "COMMUN",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice réelle symétrique est diagonalisable :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Par une matrice orthogonale",
+        "B": "Seulement si inversible",
+        "C": "Seulement si définie positive",
+        "D": "Seulement si triangulaire"
+      },
+      "answer": "A",
+      "explanation": "Le théorème spectral garantit une base orthonormée de vecteurs propres."
+    },
+    {
+      "id": "COM-005",
+      "track": "COMMUN",
+      "topic": "Probabilités",
+      "prompt": "Si X et Y sont indépendantes et intégrables :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "E[XY]=E[X]E[Y]",
+        "B": "Cov(X,Y)=1",
+        "C": "X=Y p.s.",
+        "D": "Var(X+Y)=Var(X)-Var(Y)"
+      },
+      "answer": "A",
+      "explanation": "L'indépendance permet de factoriser l'espérance du produit sous les conditions d'intégrabilité."
+    },
+    {
+      "id": "COM-006",
+      "track": "COMMUN",
+      "topic": "Statistiques",
+      "prompt": "Le théorème central limite affirme sous hypothèses usuelles que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Toute variable est normale",
+        "B": "La somme centrée-réduite converge en loi vers une normale",
+        "C": "La moyenne est exacte à taille finie",
+        "D": "La variance est nulle"
+      },
+      "answer": "B",
+      "explanation": "Pour des variables i.i.d. de variance finie non nulle, la somme standardisée converge vers N(0,1)."
+    },
+    {
+      "id": "COM-007",
+      "track": "COMMUN",
+      "topic": "Optimisation",
+      "prompt": "Pour f différentiable convexe, un point admissible avec gradient nul est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un minimum global",
+        "B": "Un maximum global",
+        "C": "Toujours un point selle",
+        "D": "Sans propriété"
+      },
+      "answer": "A",
+      "explanation": "Pour une fonction convexe différentiable, tout point stationnaire est un minimiseur global."
+    },
+    {
+      "id": "COM-008",
+      "track": "COMMUN",
+      "topic": "Algorithmique",
+      "prompt": "La recherche dichotomique dans un tableau trié est en :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "O(1)",
+        "B": "O(log n)",
+        "C": "O(n log n)",
+        "D": "O(n²)"
+      },
+      "answer": "B",
+      "explanation": "Chaque comparaison divise l'intervalle de recherche par environ deux."
+    },
+    {
+      "id": "COM-009",
+      "track": "COMMUN",
+      "topic": "Calcul numérique",
+      "prompt": "Un nombre de condition élevé indique :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Une stabilité parfaite",
+        "B": "Une forte sensibilité aux perturbations",
+        "C": "Une exactitude flottante",
+        "D": "Une complexité constante"
+      },
+      "answer": "B",
+      "explanation": "Le conditionnement mesure la sensibilité intrinsèque de la solution aux perturbations des données."
+    },
+    {
+      "id": "COM-010",
+      "track": "COMMUN",
+      "topic": "Logique",
+      "prompt": "La contraposée de P ⇒ Q est :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Q ⇒ P",
+        "B": "¬P ⇒ ¬Q",
+        "C": "¬Q ⇒ ¬P",
+        "D": "P ⇔ Q"
+      },
+      "answer": "C",
+      "explanation": "Une implication est équivalente à sa contraposée."
+    }
+  ]
+}
