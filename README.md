@@ -162,3 +162,12 @@ Le contrôle automatique détecte des défauts de structure et des doublons simp
 
 `coverage_report` compte les questions par thème et par parcours. `build_revision_plan` classe les thèmes selon les résultats observés. Il ne déduit rien sur les thèmes qui n'ont pas encore été évalués.
 
+
+## Propriété intellectuelle
+
+Copyright © 2026 Amine Guermouche. Tous droits réservés.
+
+Les contenus originaux de ce dépôt sont protégés. Aucune autorisation de copie,
+d'adaptation, de redistribution ou d'exploitation commerciale n'est accordée
+sans accord écrit préalable du titulaire des droits. Consultez [COPYRIGHT.md](./COPYRIGHT.md)
+et [LICENSE](./LICENSE) avant toute réutilisation.
