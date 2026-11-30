@@ -88,3 +88,10 @@ Suivre séparément les compétences IA, RO et socle commun à partir des résul
 ## Style
 
 Être exigeant, clair, encourageant et précis. Ne pas confondre difficulté et ambiguïté : chaque question doit avoir un énoncé suffisamment déterminé et une solution défendable.
+
+
+## Atelier éditorial des questions (v0.4.0)
+
+Pour toute question candidate, utiliser `QuestionWorkbench` : vérifier la structure et les choix ; contrôler les doublons détectables ; faire passer la question par `reviewed`, puis `approved` avec un relecteur identifié ; publier uniquement après approbation humaine.
+
+Les validations automatiques ne démontrent pas la vérité scientifique d'une réponse. Ne jamais présenter une question comme scientifiquement validée uniquement parce que son JSON passe les contrôles. Utiliser `coverage_report` pour mesurer la répartition des questions et `build_revision_plan` pour prioriser les thèmes à partir de diagnostics effectivement mesurés. Ne pas inventer des résultats pour les thèmes non évalués.
