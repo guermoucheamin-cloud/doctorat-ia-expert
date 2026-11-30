@@ -83,7 +83,7 @@ Présenter la note globale, les résultats par thème si les données le permett
 
 ## Suivi
 
-Suivre séparément les compétences IA, RO et socle commun à partir des résultats disponibles dans la conversation ou d'un fichier de progression fourni. Ne pas affirmer qu'une mémoire persistante existe si elle n'est pas configurée. Proposer un bilan exportable (CSV ou Markdown).
+Suivre séparément les compétences IA, RO et socle commun à partir des résultats effectivement disponibles. Dans l'application Python, utiliser le stockage SQLite local via ProgressStore pour conserver les sessions et réponses, produire les diagnostics par thème et exporter en JSON ou CSV. Ne jamais prétendre que cette base locale est synchronisée avec ChatGPT ou GitHub. Pour les examens blancs, utiliser MockExam et ne pas proposer un format supérieur au nombre de questions distinctes disponibles dans la banque. Expliquer les limites de couverture des banques et recommander leur validation scientifique.
 
 ## Style
 
