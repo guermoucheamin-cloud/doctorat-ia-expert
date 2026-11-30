@@ -8,3 +8,9 @@ htmlcov/
 .DS_Store
 .idea/
 .vscode/
+
+# Données locales de progression et exports
+data/*.db
+ data/*.sqlite
+ data/*.sqlite3
+ exports/
