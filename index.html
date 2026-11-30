@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Doctorat IA Expert — Examens</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;max-width:760px;margin:0 auto;padding:20px;background:#f5f6f8;color:#172033}
+main{background:white;border-radius:18px;padding:22px;box-shadow:0 4px 20px #0001}
+h1{font-size:1.5rem;margin-top:0}.muted{color:#687386}.choice,button{display:block;width:100%;text-align:left;padding:13px;margin:9px 0;border:1px solid #ccd2dc;border-radius:10px;background:white;color:inherit;font-size:1rem}
+button{cursor:pointer}.primary{background:#173d75;color:white;border:0;text-align:center}.choice:disabled{opacity:1}.correct{border-color:#16834a;background:#eaf7ef}.wrong{border-color:#c23b3b;background:#fff0f0}
+#feedback{padding:12px;background:#f1f4f8;border-radius:10px;margin-top:12px;line-height:1.5}.hidden{display:none}
+</style></head><body><main>
+<h1>Doctorat IA Expert</h1><p class="muted">Examens interactifs — Amine Guermouche</p>
+<section id="home"><p>Choisis ton examen pour commencer :</p>
+<button class="primary" onclick="start('ia')">Examen Intelligence artificielle</button>
+<button class="primary" onclick="start('ro')">Examen Recherche opérationnelle</button>
+<button class="primary" onclick="start('communes')">Questions communes</button>
+<p class="muted">Banques de questions du projet Doctorat IA Expert.</p></section>
+<section id="quiz" class="hidden"><p id="progress" class="muted"></p><h2 id="question"></h2><div id="choices"></div><div id="feedback" class="hidden"></div><button id="next" class="primary hidden" onclick="nextQuestion()">Question suivante</button></section>
+<section id="result" class="hidden"><h2>Résultat</h2><p id="score"></p><button class="primary" onclick="location.reload()">Choisir un autre examen</button></section>
+</main>
+<script>
+const files={ia:'data/questions_ia.json',ro:'data/questions_ro.json',communes:'data/questions_communes.json'};
+let questions=[],index=0,score=0,answered=false;
+async function start(type){try{const res=await fetch(files[type]);if(!res.ok)throw Error('Chargement impossible');const data=await res.json();questions=data.questions||[];if(!questions.length)throw Error('Aucune question trouvée');index=0;score=0;document.getElementById('home').classList.add('hidden');document.getElementById('result').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');showQuestion()}catch(e){alert("Impossible de charger l'examen. Vérifie que la page est publiée avec GitHub Pages.")}}
+function showQuestion(){answered=false;const q=questions[index];document.getElementById('progress').textContent='Question '+(index+1)+' / '+questions.length+' — Score : '+score;document.getElementById('question').textContent=q.prompt;const c=document.getElementById('choices');c.innerHTML='';Object.entries(q.choices).forEach(([key,val])=>{const b=document.createElement('button');b.className='choice';b.textContent=key+'. '+val;b.onclick=()=>answer(key,b);c.appendChild(b)});document.getElementById('feedback').classList.add('hidden');document.getElementById('next').classList.add('hidden');document.getElementById('next').textContent=index===questions.length-1?'Voir mon résultat':'Question suivante'}
+function answer(key,button){if(answered)return;answered=true;const q=questions[index];const ok=key===q.answer;if(ok)score++;document.querySelectorAll('.choice').forEach(b=>{b.disabled=true;if(b.textContent.startsWith(q.answer+'.'))b.classList.add('correct')});if(!ok)button.classList.add('wrong');const f=document.getElementById('feedback');f.textContent=(ok?'Bonne réponse. ':'Réponse incorrecte. Bonne réponse : '+q.answer+'. ')+(q.explanation||'');f.classList.remove('hidden');document.getElementById('next').classList.remove('hidden')}
+function nextQuestion(){if(index<questions.length-1){index++;showQuestion()}else{document.getElementById('quiz').classList.add('hidden');document.getElementById('result').classList.remove('hidden');document.getElementById('score').textContent=score+' / '+questions.length+' — '+Math.round(score/questions.length*100)+' % de réussite.'}}
+</script></body></html>
