@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "language": "fr",
+  "title": "Banque initiale — Recherche opérationnelle",
+  "track": "RO",
+  "question_count": 10,
+  "questions": [
+    {
+      "id": "RO-001",
+      "track": "RO",
+      "topic": "Dualité",
+      "prompt": "Pour min cᵀx sous Ax ≥ b, x ≥ 0, le dual usuel est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "max bᵀy, Aᵀy ≤ c, y ≥ 0",
+        "B": "min bᵀy, Aᵀy ≥ c",
+        "C": "max cᵀy, Ay ≥ b",
+        "D": "min cᵀy sans contraintes"
+      },
+      "answer": "A",
+      "explanation": "Le dual du primal de minimisation donné maximise bᵀy avec Aᵀy ≤ c et y ≥ 0."
+    },
+    {
+      "id": "RO-002",
+      "track": "RO",
+      "topic": "Simplexe",
+      "prompt": "Avec les coûts réduits c_j-z_j, un maximum est optimal lorsque :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Tous sont positifs",
+        "B": "Tous sont ≤ 0",
+        "C": "Toutes les variables hors base sont positives",
+        "D": "La base est composée d'écarts"
+      },
+      "answer": "B",
+      "explanation": "Pour cette convention de maximisation, un coût réduit positif permet une amélioration."
+    },
+    {
+      "id": "RO-003",
+      "track": "RO",
+      "topic": "Voyageur de commerce",
+      "prompt": "La version décisionnelle du TSP est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Dans P",
+        "B": "NP-complète",
+        "C": "Hors NP",
+        "D": "Un flot maximal"
+      },
+      "answer": "B",
+      "explanation": "La version décisionnelle est dans NP et NP-difficile, donc NP-complète."
+    },
+    {
+      "id": "RO-004",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Dijkstra exige classiquement :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Des poids non négatifs",
+        "B": "Un graphe complet",
+        "C": "Un graphe acyclique",
+        "D": "Des poids négatifs"
+      },
+      "answer": "A",
+      "explanation": "Les poids négatifs peuvent invalider la sélection définitive du sommet de distance minimale."
+    },
+    {
+      "id": "RO-005",
+      "track": "RO",
+      "topic": "Relaxation entière",
+      "prompt": "La relaxation linéaire consiste à :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Supprimer les contraintes",
+        "B": "Remplacer l'intégralité par la continuité",
+        "C": "Arrondir la solution",
+        "D": "Ajouter des binaires"
+      },
+      "answer": "B",
+      "explanation": "Les variables entières deviennent réelles ; pour une minimisation, l'optimum relaxé fournit une borne inférieure."
+    },
+    {
+      "id": "RO-006",
+      "track": "RO",
+      "topic": "Arbres couvrants",
+      "prompt": "La propriété de coupe indique qu'une arête légère traversant une coupe appropriée :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Peut être sûre pour un ACM",
+        "B": "Est toujours interdite",
+        "C": "Est toujours unique",
+        "D": "Crée nécessairement un cycle"
+      },
+      "answer": "A",
+      "explanation": "Une arête de poids minimal traversant une coupe respectée par un ensemble sûr peut être ajoutée à un ACM."
+    },
+    {
+      "id": "RO-007",
+      "track": "RO",
+      "topic": "Ordonnancement",
+      "prompt": "La durée minimale d'un projet CPM est donnée par :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Le chemin de durée maximale",
+        "B": "Le chemin avec le moins d'activités",
+        "C": "La moyenne",
+        "D": "Le nombre de ressources"
+      },
+      "answer": "A",
+      "explanation": "Le chemin critique est le chemin de durée cumulée maximale ; ses activités ont une marge nulle."
+    },
+    {
+      "id": "RO-008",
+      "track": "RO",
+      "topic": "Programmation dynamique",
+      "prompt": "Le principe d'optimalité de Bellman repose sur :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des sous-problèmes optimaux",
+        "B": "Des décisions toujours indépendantes",
+        "C": "Une fonction toujours linéaire",
+        "D": "Un nombre infini d'états"
+      },
+      "answer": "A",
+      "explanation": "Une solution optimale se construit à partir de décisions optimales pour les sous-problèmes pertinents."
+    },
+    {
+      "id": "RO-009",
+      "track": "RO",
+      "topic": "Flots",
+      "prompt": "Le théorème flot maximal-coupe minimale affirme :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Valeur du flot maximal = capacité de coupe minimale",
+        "B": "Le flot maximal est unique",
+        "C": "Toute coupe a capacité nulle",
+        "D": "La coupe minimale est unique"
+      },
+      "answer": "A",
+      "explanation": "Dans un réseau capacitaire, les deux valeurs sont égales."
+    },
+    {
+      "id": "RO-010",
+      "track": "RO",
+      "topic": "Files d'attente",
+      "prompt": "La condition de stabilité d'une file M/M/1 est :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "λ > μ",
+        "B": "λ = μ",
+        "C": "λ < μ",
+        "D": "μ = 0"
+      },
+      "answer": "C",
+      "explanation": "Le taux d'arrivée doit être inférieur au taux de service : ρ=λ/μ<1."
+    }
+  ]
+}
