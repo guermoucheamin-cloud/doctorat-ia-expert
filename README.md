@@ -2,17 +2,16 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
-> Version : `0.2.0` — moteur adaptatif initial, prototype pédagogique non affilié à une université.
+> Version : `0.3.0` — moteur adaptatif, historique SQLite et examens blancs.
 
 ## Objectifs
 
 - Proposer des cours, QCM, exercices et examens blancs de niveau avancé.
 - Couvrir les parcours IA et RO ainsi qu'un socle scientifique commun.
-- Corriger les réponses avec explications.
-- Évaluer les résultats sur 20 et identifier les notions à retravailler.
-- Adapter la difficulté selon les trois dernières réponses.
-- Éviter les répétitions au cours d'une même session.
-- Favoriser le raisonnement scientifique plutôt que la mémorisation.
+- Corriger les réponses avec explications et noter sur 20.
+- Adapter la difficulté et cibler les thèmes fragiles.
+- Conserver les sessions et réponses dans une base SQLite locale.
+- Produire des diagnostics par thème et exporter les résultats en JSON ou CSV.
 
 ## Parcours
 
@@ -27,20 +26,21 @@ doctorat-ia-expert/
 ├── data/
 │   ├── questions_ia.json
 │   ├── questions_ro.json
-│   └── questions_communes.json
+│   ├── questions_communes.json
+│   └── progress.db             # créé localement à la première utilisation
 ├── src/
 │   ├── evaluation.py
 │   ├── quiz_generator.py
 │   ├── question_bank.py
-│   └── adaptive_engine.py
+│   ├── adaptive_engine.py
+│   ├── progress.py
+│   └── exam.py
 └── tests/
-    ├── test_evaluation.py
-    └── test_adaptive_engine.py
 ```
 
-## Démarrage
+## Installation et tests
 
-Python 3.10 ou supérieur recommandé. Aucune dépendance externe n'est nécessaire pour le moteur de quiz.
+Python 3.10 ou supérieur. Le moteur utilise uniquement la bibliothèque standard.
 
 ```bash
 python -m venv .venv
@@ -52,62 +52,90 @@ source .venv/bin/activate
 python -m unittest discover -s tests -v
 ```
 
-## Utiliser le moteur adaptatif
+Les tests sont également lancés automatiquement par GitHub Actions à chaque push sur `main` et à chaque pull request vers `main`.
 
-Exemple pour démarrer un quiz IA de 10 questions :
+## Quiz adaptatif avec historique persistant
 
 ```python
 from src.adaptive_engine import AdaptiveQuiz
+from src.progress import ProgressStore
 
+store = ProgressStore("data/progress.db")
 quiz = AdaptiveQuiz(
-    track="ia",                 # "ia", "ro", "communes" ou "all"
-    question_count=10,
+    track="ia", question_count=10,
     initial_difficulty="intermédiaire",
+    progress_store=store,
 )
 
 while not quiz.finished:
     question = quiz.next_question()
     if question is None:
         break
-
     print(question["prompt"])
     for key, value in question["choices"].items():
         print(f"{key}. {value}")
-
     answer = input("Votre réponse : ").strip().upper()
     correction = quiz.submit_answer(answer)
-    print("Correct !" if correction["correct"] else
-          f"Incorrect. Réponse attendue : {correction['expected']}")
-    print(correction["explanation"])
-    print("Difficulté suivante :", correction["next_difficulty"])
+    print(correction["correct"], correction["explanation"])
 
 print(quiz.report())
+print(store.topic_diagnostics(track="ia"))
 ```
 
-### Logique adaptative
+Les réponses sont enregistrées après chaque correction. Une session est marquée terminée lorsque le nombre demandé de questions est atteint ou que la banque disponible est épuisée. La base reste locale à la machine où le programme est exécuté ; elle n'est pas synchronisée automatiquement avec GitHub ou ChatGPT.
 
-- Deux ou trois bonnes réponses récentes avec une réussite d'au moins 80 % : montée d'un niveau.
-- Réussite récente inférieure à 50 % : baisse d'un niveau.
-- Entre les deux : maintien du niveau.
-- Les notions où les résultats sont les plus faibles peuvent être davantage ciblées.
-- Une question déjà posée n'est pas reposée dans la même session.
+## Examens blancs
 
-Niveaux reconnus : `débutant`, `intermédiaire`, `avancé`, `doctoral`. Si la banque ne contient aucune question au niveau demandé, le moteur utilise les questions restantes disponibles.
+```python
+from src.exam import MockExam
+from src.progress import ProgressStore
 
-### Rapport
+store = ProgressStore("data/progress.db")
+exam = MockExam(track="all", question_count=30, progress_store=store)
+for question in exam.public_questions():
+    print(question["id"], question["prompt"], question["choices"])
+    # Après la réponse du candidat :
+    # exam.submit(question["id"], "B")
 
-`quiz.report()` retourne le parcours, le nombre de réponses, le nombre de bonnes réponses, la note sur 20, une appréciation indicative et un diagnostic par thème.
+# Après avoir répondu à toutes les questions :
+# print(exam.grade())
+```
 
-## Limites actuelles et prochaines évolutions
+Les formats proposés sont 30, 60 ou 100 questions. **La banque actuelle contient 30 questions au total** : seul l'examen de 30 questions est donc réalisable pour le moment. Les formats 60 et 100 seront activés dès que les banques auront suffisamment de questions distinctes pour éviter les répétitions.
 
-- Le suivi des résultats est conservé en mémoire pendant la session ; l'export et la reprise entre sessions restent à développer.
-- Les banques actuelles sont des premières séries d'entraînement ; elles doivent être enrichies, relues scientifiquement et accompagnées de références.
-- L'adaptation est une règle heuristique simple, pas encore un modèle psychométrique calibré.
-- Les examens blancs chronométrés et les rapports exportables sont prévus dans une prochaine version.
+La correction fournit la note sur 20, l'appréciation et le détail des réponses avec justification. Les résultats des examens peuvent aussi être enregistrés dans SQLite.
+
+## Historique et export
+
+```python
+from src.progress import ProgressStore
+
+store = ProgressStore("data/progress.db")
+print(store.sessions())                         # sessions récentes
+print(store.topic_diagnostics())                # thèmes les plus fragiles
+store.export_json("exports/progression.json")
+store.export_csv("exports/reponses.csv")
+```
+
+## Adaptation pédagogique
+
+- Montée d'un niveau lorsque les dernières réponses indiquent une maîtrise élevée.
+- Baisse d'un niveau lorsque les réponses récentes révèlent une difficulté.
+- Priorité aux thèmes présentant le taux de réussite le plus faible.
+- Pas de répétition d'une même question au cours d'une session.
+- Niveaux : `débutant`, `intermédiaire`, `avancé`, `doctoral`.
+
+L'adaptation actuelle est heuristique et indicative ; elle ne constitue pas une mesure psychométrique validée.
+
+## Limites et qualité scientifique
+
+Les banques sont des séries initiales d'entraînement. Elles doivent être enrichies, relues scientifiquement et accompagnées de références fiables. Les questions générées ou ajoutées doivent être contrôlées avant d'être utilisées dans une évaluation de préparation.
+
+Le suivi SQLite est local et n'est pas chiffré par défaut : ne pas y enregistrer de données personnelles sensibles. Le dépôt ne contient pas la base de progression locale.
 
 ## Utiliser le Skill
 
-Le fichier `SKILL.md` décrit le comportement pédagogique attendu de l'assistant. Sa présence dans GitHub ne l'installe pas automatiquement dans ChatGPT.
+Le fichier `SKILL.md` décrit le comportement pédagogique attendu. Sa présence dans GitHub ne l'installe pas automatiquement dans ChatGPT.
 
 ## Avertissement
 
