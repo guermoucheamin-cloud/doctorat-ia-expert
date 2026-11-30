@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "language": "fr",
+  "title": "Banque initiale — Intelligence artificielle",
+  "track": "IA",
+  "question_count": 10,
+  "questions": [
+    {
+      "id": "IA-001",
+      "track": "IA",
+      "topic": "Arbres de décision",
+      "prompt": "Quelle grandeur mesure la réduction d'impureté d'une coupure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Profondeur",
+        "B": "Gain d'information",
+        "C": "Taux d'apprentissage",
+        "D": "Marge géométrique"
+      },
+      "answer": "B",
+      "explanation": "Le gain d'information est l'impureté du parent moins l'impureté pondérée des fils."
+    },
+    {
+      "id": "IA-002",
+      "track": "IA",
+      "topic": "SVM",
+      "prompt": "Augmenter C dans un SVM à marge souple tend à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Pénaliser davantage les violations de marge",
+        "B": "Élargir toujours la marge",
+        "C": "Supprimer les vecteurs support",
+        "D": "Imposer un noyau linéaire"
+      },
+      "answer": "A",
+      "explanation": "Un C élevé pénalise fortement les erreurs d'entraînement et peut réduire la marge."
+    },
+    {
+      "id": "IA-003",
+      "track": "IA",
+      "topic": "DBSCAN",
+      "prompt": "Un point est cœur lorsque :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Il est le centroïde",
+        "B": "Son voisinage epsilon contient au moins MinPts points",
+        "C": "Il est isolé",
+        "D": "Il est le plus proche du bruit"
+      },
+      "answer": "B",
+      "explanation": "Un point cœur possède une densité locale suffisante dans son voisinage de rayon epsilon."
+    },
+    {
+      "id": "IA-004",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "La première composante principale maximise :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La variance projetée",
+        "B": "La variance résiduelle",
+        "C": "Le nombre de variables",
+        "D": "La moyenne"
+      },
+      "answer": "A",
+      "explanation": "Elle est le vecteur propre associé à la plus grande valeur propre de la covariance."
+    },
+    {
+      "id": "IA-005",
+      "track": "IA",
+      "topic": "Validation",
+      "prompt": "Quel cas constitue une fuite de données ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Stratifier les plis",
+        "B": "Ajuster la normalisation sur train et test avant séparation",
+        "C": "Augmenter le train",
+        "D": "Mélanger les données du train"
+      },
+      "answer": "B",
+      "explanation": "Les statistiques du test ne doivent pas intervenir dans l'ajustement des transformations."
+    },
+    {
+      "id": "IA-006",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Pour une classe positive rare, quelle mesure complète utilement l'accuracy ?",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "F1-score",
+        "B": "Nombre de paramètres",
+        "C": "Temps d'inférence uniquement",
+        "D": "Perte d'entraînement seule"
+      },
+      "answer": "A",
+      "explanation": "Le F1 combine précision et rappel et rend visibles les performances sur la classe minoritaire."
+    },
+    {
+      "id": "IA-007",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Le dropout sert principalement à :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Augmenter les labels",
+        "B": "Désactiver aléatoirement des activations à l'entraînement",
+        "C": "Remplacer la loss",
+        "D": "Garantir un optimum global"
+      },
+      "answer": "B",
+      "explanation": "Il réduit la co-adaptation des unités et agit comme régularisation stochastique."
+    },
+    {
+      "id": "IA-008",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Pourquoi diviser QKᵀ par √d_k dans l'attention ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Contrôler l'échelle des scores avant softmax",
+        "B": "Réduire le nombre de têtes",
+        "C": "Rendre les poids uniformes",
+        "D": "Supprimer les positions"
+      },
+      "answer": "A",
+      "explanation": "La mise à l'échelle limite les logits trop grands et la saturation du softmax."
+    },
+    {
+      "id": "IA-009",
+      "track": "IA",
+      "topic": "Biais-variance",
+      "prompt": "Un modèle trop complexe et très sensible aux échantillons présente souvent :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un biais élevé seulement",
+        "B": "Une variance élevée",
+        "C": "Une erreur nulle garantie",
+        "D": "Une meilleure généralisation certaine"
+      },
+      "answer": "B",
+      "explanation": "Une forte sensibilité aux variations des données correspond à une variance élevée."
+    },
+    {
+      "id": "IA-010",
+      "track": "IA",
+      "topic": "VAE",
+      "prompt": "Dans un VAE, le terme KL régularise :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Le nombre de couches",
+        "B": "La distribution latente approchée vers le prior",
+        "C": "La taille du lot",
+        "D": "La fonction d'activation"
+      },
+      "answer": "B",
+      "explanation": "La divergence KL entre q(z|x) et p(z) structure l'espace latent dans l'ELBO."
+    }
+  ]
+}
