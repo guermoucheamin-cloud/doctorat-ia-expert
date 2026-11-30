@@ -69,8 +69,9 @@ class AdaptiveQuiz:
         if self.current is None:
             raise RuntimeError("Aucune question active. Appelez next_question().")
         q = self.current
-        valid = choice in q["choices"]
-        correct = valid and choice == q["answer"]
+        if choice not in q["choices"]:
+            raise ValueError("Choix invalide. Valeurs autorisées : " + ", ".join(q["choices"]))
+        correct = choice == q["answer"]
         topic = q["topic"]
         self.topic_stats[topic]["total"] += 1
         self.topic_stats[topic]["correct"] += int(correct)
