@@ -1,0 +1,3 @@
+# Le prototype initial utilise uniquement la bibliothèque standard Python.
+# Dépendances de développement facultatives :
+# pytest>=8.0
