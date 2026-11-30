@@ -1,10 +1,12 @@
 """Moteur de quiz adaptatif pour Doctorat IA Expert."""
 from __future__ import annotations
 import random
+import uuid
 from collections import defaultdict
 from typing import Any
 from src.evaluation import calculate_score, performance_level
 from src.question_bank import load_bank
+from src.progress import ProgressStore
 
 DIFFICULTY_ORDER = ["débutant", "intermédiaire", "avancé", "doctoral"]
 
@@ -14,12 +16,17 @@ class AdaptiveQuiz:
     def __init__(self, track: str = "all", question_count: int = 10,
                  initial_difficulty: str = "intermédiaire",
                  bank: list[dict[str, Any]] | None = None,
-                 seed: int | None = None):
+                 seed: int | None = None,
+                 progress_store: ProgressStore | None = None):
         if question_count <= 0:
             raise ValueError("question_count doit être positif.")
         if initial_difficulty not in DIFFICULTY_ORDER:
             raise ValueError(f"Difficulté invalide : {initial_difficulty}")
         self.track = track
+        self.session_id = str(uuid.uuid4())
+        self.progress_store = progress_store
+        if self.progress_store is not None:
+            self.progress_store.start_session(self.session_id, track)
         self.bank = list(bank if bank is not None else load_bank(track))
         self.rng = random.Random(seed)
         self.target_count = question_count
@@ -75,8 +82,11 @@ class AdaptiveQuiz:
         topic = q["topic"]
         self.topic_stats[topic]["total"] += 1
         self.topic_stats[topic]["correct"] += int(correct)
-        self.history.append({"id": q["id"], "topic": topic, "choice": choice,
-                             "correct": correct, "difficulty": q.get("difficulty", self.difficulty)})
+        history_item = {"id": q["id"], "topic": topic, "choice": choice,
+                        "correct": correct, "difficulty": q.get("difficulty", self.difficulty)}
+        self.history.append(history_item)
+        if self.progress_store is not None:
+            self.progress_store.record_answer(self.session_id, {**history_item, "expected": q["answer"]})
         self._recent.append(bool(correct))
         self._recent = self._recent[-3:]
         self._adapt()
@@ -85,6 +95,8 @@ class AdaptiveQuiz:
                   "topic": topic, "next_difficulty": self.difficulty,
                   "progress": f"{len(self.history)}/{self.target_count}"}
         self.current = None
+        if self.progress_store is not None and self.finished:
+            self.progress_store.finish_session(self.session_id)
         return result
 
     def _adapt(self) -> None:
