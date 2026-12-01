@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "language": "fr",
-  "title": "Banque initiale — Socle scientifique commun",
+  "title": "Banque version 0.5.0 — Socle scientifique commun",
   "track": "COMMUN",
-  "question_count": 10,
+  "question_count": 100,
   "questions": [
     {
       "id": "COM-001",
@@ -154,6 +154,1356 @@
       },
       "answer": "C",
       "explanation": "Une implication est équivalente à sa contraposée."
+    },
+    {
+      "id": "COM-011",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 2 et 3. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "-1",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-012",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 3 et 4. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "12",
+        "B": "7",
+        "C": "-1",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-013",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 4 et 5. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "20",
+        "C": "9",
+        "D": "-1"
+      },
+      "answer": "B",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-014",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 5 et 6. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-1",
+        "B": "6",
+        "C": "30",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-015",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 6 et 7. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "13",
+        "B": "-1",
+        "C": "7",
+        "D": "42"
+      },
+      "answer": "D",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-016",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 7 et 8. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "56",
+        "B": "15",
+        "C": "-1",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-017",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 8 et 9. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9",
+        "B": "72",
+        "C": "17",
+        "D": "-1"
+      },
+      "answer": "B",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-018",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 9 et 10. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-1",
+        "B": "10",
+        "C": "90",
+        "D": "19"
+      },
+      "answer": "C",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-019",
+      "track": "COM",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice diagonale 2×2 a pour éléments diagonaux 10 et 11. Quel est son déterminant ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "21",
+        "B": "-1",
+        "C": "11",
+        "D": "110"
+      },
+      "answer": "D",
+      "explanation": "Le déterminant d'une matrice diagonale est le produit de ses éléments diagonaux."
+    },
+    {
+      "id": "COM-020",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 2, 4, 6, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4.00",
+        "B": "12.00",
+        "C": "3.00",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-021",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 3, 5, 7, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "5.00",
+        "C": "15.00",
+        "D": "4.00"
+      },
+      "answer": "B",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-022",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 4, 6, 8, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5.00",
+        "B": "6",
+        "C": "6.00",
+        "D": "18.00"
+      },
+      "answer": "C",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-023",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 5, 7, 9, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "21.00",
+        "B": "6.00",
+        "C": "7",
+        "D": "7.00"
+      },
+      "answer": "D",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-024",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 6, 8, 10, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "8.00",
+        "B": "24.00",
+        "C": "7.00",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-025",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 7, 9, 11, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9",
+        "B": "9.00",
+        "C": "27.00",
+        "D": "8.00"
+      },
+      "answer": "B",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-026",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 8, 10, 12, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9.00",
+        "B": "10",
+        "C": "10.00",
+        "D": "30.00"
+      },
+      "answer": "C",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-027",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 9, 11, 13, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "33.00",
+        "B": "10.00",
+        "C": "11",
+        "D": "11.00"
+      },
+      "answer": "D",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-028",
+      "track": "COM",
+      "topic": "Statistiques",
+      "prompt": "Pour l'échantillon 10, 12, 14, quelle est la moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "12.00",
+        "B": "36.00",
+        "C": "11.00",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur nombre."
+    },
+    {
+      "id": "COM-029",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.10 et 0.15. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.0300",
+        "B": "0.0150",
+        "C": "0.25",
+        "D": "0.1"
+      },
+      "answer": "B",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-030",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.15 et 0.20. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.15",
+        "B": "0.0600",
+        "C": "0.0300",
+        "D": "0.35"
+      },
+      "answer": "C",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-031",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.20 et 0.25. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.45",
+        "B": "0.2",
+        "C": "0.1000",
+        "D": "0.0500"
+      },
+      "answer": "D",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-032",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.25 et 0.30. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.0750",
+        "B": "0.55",
+        "C": "0.25",
+        "D": "0.1500"
+      },
+      "answer": "A",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-033",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.30 et 0.35. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.2100",
+        "B": "0.1050",
+        "C": "0.65",
+        "D": "0.3"
+      },
+      "answer": "B",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-034",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.35 et 0.40. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.35",
+        "B": "0.2800",
+        "C": "0.1400",
+        "D": "0.75"
+      },
+      "answer": "C",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-035",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.40 et 0.45. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.85",
+        "B": "0.4",
+        "C": "0.3600",
+        "D": "0.1800"
+      },
+      "answer": "D",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-036",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.45 et 0.50. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.2250",
+        "B": "0.95",
+        "C": "0.45",
+        "D": "0.4500"
+      },
+      "answer": "A",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-037",
+      "track": "COM",
+      "topic": "Probabilités",
+      "prompt": "Deux événements indépendants ont des probabilités 0.50 et 0.55. Quelle est la probabilité de leur intersection ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.5500",
+        "B": "0.2750",
+        "C": "1.05",
+        "D": "0.5"
+      },
+      "answer": "B",
+      "explanation": "Pour des événements indépendants, P(A∩B)=P(A)P(B)."
+    },
+    {
+      "id": "COM-038",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 16 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(1)",
+        "B": "O(n log n)",
+        "C": "O(log n)",
+        "D": "O(n)"
+      },
+      "answer": "C",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-039",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 32 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(n)",
+        "B": "O(1)",
+        "C": "O(n log n)",
+        "D": "O(log n)"
+      },
+      "answer": "D",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-040",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 64 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(log n)",
+        "B": "O(n)",
+        "C": "O(1)",
+        "D": "O(n log n)"
+      },
+      "answer": "A",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-041",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 128 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(n log n)",
+        "B": "O(log n)",
+        "C": "O(n)",
+        "D": "O(1)"
+      },
+      "answer": "B",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-042",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 256 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(1)",
+        "B": "O(n log n)",
+        "C": "O(log n)",
+        "D": "O(n)"
+      },
+      "answer": "C",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-043",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 512 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(n)",
+        "B": "O(1)",
+        "C": "O(n log n)",
+        "D": "O(log n)"
+      },
+      "answer": "D",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-044",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 1024 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(log n)",
+        "B": "O(n)",
+        "C": "O(1)",
+        "D": "O(n log n)"
+      },
+      "answer": "A",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-045",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 2048 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(n log n)",
+        "B": "O(log n)",
+        "C": "O(n)",
+        "D": "O(1)"
+      },
+      "answer": "B",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-046",
+      "track": "COM",
+      "topic": "Algorithmique",
+      "prompt": "Un tableau trié contient 4096 éléments. Quelle est la complexité asymptotique en temps d'une recherche dichotomique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(1)",
+        "B": "O(n log n)",
+        "C": "O(log n)",
+        "D": "O(n)"
+      },
+      "answer": "C",
+      "explanation": "À chaque comparaison, l'intervalle de recherche est divisé approximativement par deux."
+    },
+    {
+      "id": "COM-047",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=2 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2",
+        "B": "8",
+        "C": "Aucune des propositions précédentes",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-048",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=3 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6",
+        "B": "9",
+        "C": "3",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-049",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=4 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aucune des propositions précédentes",
+        "B": "8",
+        "C": "16",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-050",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=5 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "20",
+        "C": "10",
+        "D": "25"
+      },
+      "answer": "C",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-051",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=6 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "36",
+        "B": "6",
+        "C": "24",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-052",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=7 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "14",
+        "B": "49",
+        "C": "7",
+        "D": "28"
+      },
+      "answer": "A",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-053",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=8 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "32",
+        "B": "16",
+        "C": "64",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-054",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=9 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9",
+        "B": "36",
+        "C": "18",
+        "D": "81"
+      },
+      "answer": "C",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-055",
+      "track": "COM",
+      "topic": "Calcul différentiel",
+      "prompt": "Pour f(x)=x², quelle est la dérivée f'(x) évaluée en x=10 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "100",
+        "B": "10",
+        "C": "40",
+        "D": "20"
+      },
+      "answer": "D",
+      "explanation": "La dérivée de x² est 2x ; on évalue ensuite en x donné."
+    },
+    {
+      "id": "COM-056",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 5 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "Aucune des propositions précédentes"
+      },
+      "answer": "A",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-057",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 8 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aucune des propositions précédentes",
+        "B": "7",
+        "C": "8",
+        "D": "15"
+      },
+      "answer": "B",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-058",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 11 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "28",
+        "B": "Aucune des propositions précédentes",
+        "C": "10",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-059",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 14 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "14",
+        "B": "45",
+        "C": "Aucune des propositions précédentes",
+        "D": "13"
+      },
+      "answer": "D",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-060",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 17 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16",
+        "B": "17",
+        "C": "66",
+        "D": "Aucune des propositions précédentes"
+      },
+      "answer": "A",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-061",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 20 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aucune des propositions précédentes",
+        "B": "19",
+        "C": "20",
+        "D": "91"
+      },
+      "answer": "B",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-062",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 23 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "120",
+        "B": "Aucune des propositions précédentes",
+        "C": "22",
+        "D": "23"
+      },
+      "answer": "C",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-063",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 26 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "26",
+        "B": "153",
+        "C": "Aucune des propositions précédentes",
+        "D": "25"
+      },
+      "answer": "D",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-064",
+      "track": "COM",
+      "topic": "Théorie des graphes",
+      "prompt": "Un arbre non orienté possède 29 sommets. Combien possède-t-il d'arêtes ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "28",
+        "B": "29",
+        "C": "190",
+        "D": "Aucune des propositions précédentes"
+      },
+      "answer": "A",
+      "explanation": "Tout arbre fini connexe à n sommets possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-065",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(log n)",
+        "B": "Θ(n log n)",
+        "C": "Θ(n)",
+        "D": "Θ(n²)"
+      },
+      "answer": "B",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-066",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(n²)",
+        "B": "Θ(log n)",
+        "C": "Θ(n log n)",
+        "D": "Θ(n)"
+      },
+      "answer": "C",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-067",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(n)",
+        "B": "Θ(n²)",
+        "C": "Θ(log n)",
+        "D": "Θ(n log n)"
+      },
+      "answer": "D",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-068",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(n log n)",
+        "B": "Θ(n)",
+        "C": "Θ(n²)",
+        "D": "Θ(log n)"
+      },
+      "answer": "A",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-069",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(log n)",
+        "B": "Θ(n log n)",
+        "C": "Θ(n)",
+        "D": "Θ(n²)"
+      },
+      "answer": "B",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-070",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(n²)",
+        "B": "Θ(log n)",
+        "C": "Θ(n log n)",
+        "D": "Θ(n)"
+      },
+      "answer": "C",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-071",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(n)",
+        "B": "Θ(n²)",
+        "C": "Θ(log n)",
+        "D": "Θ(n log n)"
+      },
+      "answer": "D",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-072",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(n log n)",
+        "B": "Θ(n)",
+        "C": "Θ(n²)",
+        "D": "Θ(log n)"
+      },
+      "answer": "A",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-073",
+      "track": "COM",
+      "topic": "Complexité",
+      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Θ(log n)",
+        "B": "Θ(n log n)",
+        "C": "Θ(n)",
+        "D": "Θ(n²)"
+      },
+      "answer": "B",
+      "explanation": "Par le théorème maître, a=2, b=2 et n^(log_b a)=n ; le terme f(n)=n donne Θ(n log n)."
+    },
+    {
+      "id": "COM-074",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=10 et une moyenne μ=2 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-8",
+        "B": "20",
+        "C": "8",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-075",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=20 et une moyenne μ=3 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "23",
+        "B": "-17",
+        "C": "60",
+        "D": "17"
+      },
+      "answer": "D",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-076",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=30 et une moyenne μ=4 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "26",
+        "B": "34",
+        "C": "-26",
+        "D": "120"
+      },
+      "answer": "A",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-077",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=40 et une moyenne μ=5 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "200",
+        "B": "35",
+        "C": "45",
+        "D": "-35"
+      },
+      "answer": "B",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-078",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=50 et une moyenne μ=6 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-44",
+        "B": "300",
+        "C": "44",
+        "D": "56"
+      },
+      "answer": "C",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-079",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=60 et une moyenne μ=7 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "67",
+        "B": "-53",
+        "C": "420",
+        "D": "53"
+      },
+      "answer": "D",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-080",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=70 et une moyenne μ=8 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "62",
+        "B": "78",
+        "C": "-62",
+        "D": "560"
+      },
+      "answer": "A",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-081",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=80 et une moyenne μ=9 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "720",
+        "B": "71",
+        "C": "89",
+        "D": "-71"
+      },
+      "answer": "B",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-082",
+      "track": "COM",
+      "topic": "Probabilités et statistiques",
+      "prompt": "Une observation x=90 et une moyenne μ=10 sont données. Quel est l'écart centré x−μ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-80",
+        "B": "900",
+        "C": "80",
+        "D": "100"
+      },
+      "answer": "C",
+      "explanation": "L'écart centré est la différence entre l'observation et la moyenne."
+    },
+    {
+      "id": "COM-083",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 3 éléments et j dans un ensemble de 4 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7",
+        "B": "6",
+        "C": "81",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-084",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 4 éléments et j dans un ensemble de 5 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "9",
+        "C": "8",
+        "D": "1024"
+      },
+      "answer": "A",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-085",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 5 éléments et j dans un ensemble de 6 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15625",
+        "B": "30",
+        "C": "11",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-086",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 6 éléments et j dans un ensemble de 7 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "12",
+        "B": "279936",
+        "C": "42",
+        "D": "13"
+      },
+      "answer": "C",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-087",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 7 éléments et j dans un ensemble de 8 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15",
+        "B": "14",
+        "C": "5764801",
+        "D": "56"
+      },
+      "answer": "D",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-088",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 8 éléments et j dans un ensemble de 9 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "72",
+        "B": "17",
+        "C": "16",
+        "D": "134217728"
+      },
+      "answer": "A",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-089",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 9 éléments et j dans un ensemble de 10 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3486784401",
+        "B": "90",
+        "C": "19",
+        "D": "18"
+      },
+      "answer": "B",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-090",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 10 éléments et j dans un ensemble de 11 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "100000000000",
+        "C": "110",
+        "D": "21"
+      },
+      "answer": "C",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-091",
+      "track": "COM",
+      "topic": "Combinatoire",
+      "prompt": "Combien de couples (i,j) peut-on former avec i dans un ensemble de 11 éléments et j dans un ensemble de 12 éléments ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "23",
+        "B": "22",
+        "C": "3138428376721",
+        "D": "132"
+      },
+      "answer": "D",
+      "explanation": "Le principe multiplicatif donne a×b couples ordonnés."
+    },
+    {
+      "id": "COM-092",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 2 est observée pour une grandeur de référence 5. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.400",
+        "B": "2.500",
+        "C": "0.286",
+        "D": "7"
+      },
+      "answer": "A",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-093",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 3 est observée pour une grandeur de référence 7. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "10",
+        "B": "0.429",
+        "C": "2.333",
+        "D": "0.300"
+      },
+      "answer": "B",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-094",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 4 est observée pour une grandeur de référence 9. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.308",
+        "B": "13",
+        "C": "0.444",
+        "D": "2.250"
+      },
+      "answer": "C",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-095",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 5 est observée pour une grandeur de référence 11. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2.200",
+        "B": "0.313",
+        "C": "16",
+        "D": "0.455"
+      },
+      "answer": "D",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-096",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 6 est observée pour une grandeur de référence 13. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.462",
+        "B": "2.167",
+        "C": "0.316",
+        "D": "19"
+      },
+      "answer": "A",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-097",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 7 est observée pour une grandeur de référence 15. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "22",
+        "B": "0.467",
+        "C": "2.143",
+        "D": "0.318"
+      },
+      "answer": "B",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-098",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 8 est observée pour une grandeur de référence 17. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.320",
+        "B": "25",
+        "C": "0.471",
+        "D": "2.125"
+      },
+      "answer": "C",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-099",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 9 est observée pour une grandeur de référence 19. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2.111",
+        "B": "0.321",
+        "C": "28",
+        "D": "0.474"
+      },
+      "answer": "D",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-100",
+      "track": "COM",
+      "topic": "Analyse numérique",
+      "prompt": "Une erreur absolue de 10 est observée pour une grandeur de référence 21. Quel est le rapport erreur/référence ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.476",
+        "B": "2.100",
+        "C": "0.323",
+        "D": "31"
+      },
+      "answer": "A",
+      "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
     }
   ]
 }
