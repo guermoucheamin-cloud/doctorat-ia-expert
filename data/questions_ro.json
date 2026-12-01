@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "language": "fr",
-  "title": "Banque initiale — Recherche opérationnelle",
+  "title": "Banque version 0.5.0 — Recherche opérationnelle",
   "track": "RO",
-  "question_count": 10,
+  "question_count": 100,
   "questions": [
     {
       "id": "RO-001",
@@ -154,6 +154,1356 @@
       },
       "answer": "C",
       "explanation": "Le taux d'arrivée doit être inférieur au taux de service : ρ=λ/μ<1."
+    },
+    {
+      "id": "RO-011",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 100 unités, le coût de commande 100 DA et le coût annuel de possession 20 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3.16",
+        "B": "1000.00",
+        "C": "5",
+        "D": "31.62"
+      },
+      "answer": "D",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-012",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 120 unités, le coût de commande 100 DA et le coût annuel de possession 30 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "28.28",
+        "B": "4.24",
+        "C": "800.00",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-013",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 150 unités, le coût de commande 100 DA et le coût annuel de possession 25 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6",
+        "B": "34.64",
+        "C": "4.33",
+        "D": "1200.00"
+      },
+      "answer": "B",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-014",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 200 unités, le coût de commande 100 DA et le coût annuel de possession 40 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1000.00",
+        "B": "5",
+        "C": "31.62",
+        "D": "6.32"
+      },
+      "answer": "C",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-015",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 80 unités, le coût de commande 100 DA et le coût annuel de possession 10 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2.00",
+        "B": "1600.00",
+        "C": "8",
+        "D": "40.00"
+      },
+      "answer": "D",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-016",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 180 unités, le coût de commande 100 DA et le coût annuel de possession 20 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "42.43",
+        "B": "4.24",
+        "C": "1800.00",
+        "D": "9"
+      },
+      "answer": "A",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-017",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 250 unités, le coût de commande 100 DA et le coût annuel de possession 50 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "31.62",
+        "C": "7.91",
+        "D": "1000.00"
+      },
+      "answer": "B",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-018",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 90 unités, le coût de commande 100 DA et le coût annuel de possession 15 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1200.00",
+        "B": "6",
+        "C": "34.64",
+        "D": "2.60"
+      },
+      "answer": "C",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-019",
+      "track": "RO",
+      "topic": "Gestion des stocks",
+      "prompt": "La demande annuelle vaut 160 unités, le coût de commande 100 DA et le coût annuel de possession 32 DA/unité. Quelle est la quantité économique (EOQ) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5.06",
+        "B": "1000.00",
+        "C": "5",
+        "D": "31.62"
+      },
+      "answer": "D",
+      "explanation": "La formule de Wilson est Q* = √(2DS/H)."
+    },
+    {
+      "id": "RO-020",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=2, la plus probable m=4 et pessimiste b=6. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4.00",
+        "B": "4",
+        "C": "6.00",
+        "D": "Aucune des propositions précédentes"
+      },
+      "answer": "A",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-021",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=3, la plus probable m=5 et pessimiste b=7. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aucune des propositions précédentes",
+        "B": "5.00",
+        "C": "5",
+        "D": "7.50"
+      },
+      "answer": "B",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-022",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=4, la plus probable m=6 et pessimiste b=8. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9.00",
+        "B": "Aucune des propositions précédentes",
+        "C": "6.00",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-023",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=5, la plus probable m=7 et pessimiste b=9. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7",
+        "B": "10.50",
+        "C": "Aucune des propositions précédentes",
+        "D": "7.00"
+      },
+      "answer": "D",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-024",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=2, la plus probable m=3 et pessimiste b=8. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3.67",
+        "B": "4.333333333333333",
+        "C": "3",
+        "D": "6.50"
+      },
+      "answer": "A",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-025",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=1, la plus probable m=4 et pessimiste b=7. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aucune des propositions précédentes",
+        "B": "4.00",
+        "C": "4",
+        "D": "6.00"
+      },
+      "answer": "B",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-026",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=3, la plus probable m=6 et pessimiste b=9. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9.00",
+        "B": "Aucune des propositions précédentes",
+        "C": "6.00",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-027",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=4, la plus probable m=5 et pessimiste b=10. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6.333333333333333",
+        "B": "5",
+        "C": "9.50",
+        "D": "5.67"
+      },
+      "answer": "D",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-028",
+      "track": "RO",
+      "topic": "PERT",
+      "prompt": "Une activité possède les durées optimiste a=2, la plus probable m=7 et pessimiste b=11. Quelle est sa durée espérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6.83",
+        "B": "6.666666666666667",
+        "C": "7",
+        "D": "10.00"
+      },
+      "answer": "A",
+      "explanation": "En PERT, tₑ = (a+4m+b)/6."
+    },
+    {
+      "id": "RO-029",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 2, 3, 4 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "24",
+        "B": "9",
+        "C": "4",
+        "D": "3.0"
+      },
+      "answer": "B",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-030",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 3, 4, 5 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4.0",
+        "B": "60",
+        "C": "12",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-031",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 4, 5, 6 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6",
+        "B": "5.0",
+        "C": "120",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-032",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 5, 6, 7 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "18",
+        "B": "7",
+        "C": "6.0",
+        "D": "210"
+      },
+      "answer": "A",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-033",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 2, 5, 3 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "30",
+        "B": "10",
+        "C": "5",
+        "D": "3.3"
+      },
+      "answer": "B",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-034",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 1, 6, 2 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3.0",
+        "B": "12",
+        "C": "9",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-035",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 3, 7, 4 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7",
+        "B": "4.7",
+        "C": "84",
+        "D": "14"
+      },
+      "answer": "D",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-036",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 4, 8, 5 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "17",
+        "B": "8",
+        "C": "5.7",
+        "D": "160"
+      },
+      "answer": "A",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-037",
+      "track": "RO",
+      "topic": "Ordonnancement CPM",
+      "prompt": "Sur un chemin du réseau, trois activités successives durent 5, 9, 6 jours. Quelle est la durée du chemin ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "270",
+        "B": "20",
+        "C": "9",
+        "D": "6.7"
+      },
+      "answer": "B",
+      "explanation": "La durée d'un chemin est la somme des durées de ses activités."
+    },
+    {
+      "id": "RO-038",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [2, 3] / [5, 7] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "17",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "C",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-039",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [1, 4] / [3, 8] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9",
+        "B": "16",
+        "C": "4",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-040",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [5, 2] / [6, 1] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6",
+        "B": "8",
+        "C": "14",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-041",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [3, 7] / [2, 9] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "9",
+        "C": "12",
+        "D": "21"
+      },
+      "answer": "B",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-042",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [4, 6] / [1, 5] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "answer": "C",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-043",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [8, 3] / [4, 2] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "10",
+        "B": "17",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-044",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [6, 5] / [2, 7] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7",
+        "B": "13",
+        "C": "20",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-045",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [2, 8] / [3, 6] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "8",
+        "C": "11",
+        "D": "19"
+      },
+      "answer": "B",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-046",
+      "track": "RO",
+      "topic": "Affectation",
+      "prompt": "Pour une affectation 2×2 de coûts [7, 1] / [5, 4] , quel est le coût minimal total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "17",
+        "B": "5",
+        "C": "6",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "Les deux affectations possibles ont pour coûts a+d et b+c ; on retient le minimum."
+    },
+    {
+      "id": "RO-047",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=2 et un taux de service μ=10. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5.000",
+        "B": "0.167",
+        "C": "12",
+        "D": "0.200"
+      },
+      "answer": "D",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-048",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=3 et un taux de service μ=12. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.250",
+        "B": "4.000",
+        "C": "0.200",
+        "D": "15"
+      },
+      "answer": "A",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-049",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=4 et un taux de service μ=20. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "24",
+        "B": "0.200",
+        "C": "5.000",
+        "D": "0.167"
+      },
+      "answer": "B",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-050",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=5 et un taux de service μ=25. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.167",
+        "B": "30",
+        "C": "0.200",
+        "D": "5.000"
+      },
+      "answer": "C",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-051",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=6 et un taux de service μ=30. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5.000",
+        "B": "0.167",
+        "C": "36",
+        "D": "0.200"
+      },
+      "answer": "D",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-052",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=7 et un taux de service μ=28. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.250",
+        "B": "4.000",
+        "C": "0.200",
+        "D": "35"
+      },
+      "answer": "A",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-053",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=8 et un taux de service μ=40. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "48",
+        "B": "0.200",
+        "C": "5.000",
+        "D": "0.167"
+      },
+      "answer": "B",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-054",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=9 et un taux de service μ=45. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.167",
+        "B": "54",
+        "C": "0.200",
+        "D": "5.000"
+      },
+      "answer": "C",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-055",
+      "track": "RO",
+      "topic": "Files d'attente M/M/1",
+      "prompt": "Une file M/M/1 a un taux d'arrivée λ=10 et un taux de service μ=50. Quel est son taux d'utilisation ρ ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5.000",
+        "B": "0.167",
+        "C": "60",
+        "D": "0.200"
+      },
+      "answer": "D",
+      "explanation": "Le taux d'utilisation est ρ = λ/μ ; la stabilité exige ρ < 1."
+    },
+    {
+      "id": "RO-056",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 10 unités est acheminée sur la route 1 au coût unitaire 3 ; 90 unités sur la route 2 au coût 4. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "390",
+        "B": "310",
+        "C": "70",
+        "D": "700"
+      },
+      "answer": "A",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-057",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 12 unités est acheminée sur la route 1 au coût unitaire 4 ; 88 unités sur la route 2 au coût 5. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "900",
+        "B": "488",
+        "C": "412",
+        "D": "108"
+      },
+      "answer": "B",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-058",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 15 unités est acheminée sur la route 1 au coût unitaire 5 ; 85 unités sur la route 2 au coût 6. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "165",
+        "B": "1100",
+        "C": "585",
+        "D": "515"
+      },
+      "answer": "C",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-059",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 20 unités est acheminée sur la route 1 au coût unitaire 2 ; 80 unités sur la route 2 au coût 7. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "300",
+        "B": "180",
+        "C": "900",
+        "D": "600"
+      },
+      "answer": "D",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-060",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 18 unités est acheminée sur la route 1 au coût unitaire 3 ; 82 unités sur la route 2 au coût 9. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "792",
+        "B": "408",
+        "C": "216",
+        "D": "1200"
+      },
+      "answer": "A",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-061",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 24 unités est acheminée sur la route 1 au coût unitaire 6 ; 76 unités sur la route 2 au coût 8. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1400",
+        "B": "752",
+        "C": "648",
+        "D": "336"
+      },
+      "answer": "B",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-062",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 30 unités est acheminée sur la route 1 au coût unitaire 5 ; 70 unités sur la route 2 au coût 10. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "450",
+        "B": "1500",
+        "C": "850",
+        "D": "650"
+      },
+      "answer": "C",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-063",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 16 unités est acheminée sur la route 1 au coût unitaire 4 ; 84 unités sur la route 2 au coût 6. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "432",
+        "B": "160",
+        "C": "1000",
+        "D": "568"
+      },
+      "answer": "D",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-064",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Une quantité de 25 unités est acheminée sur la route 1 au coût unitaire 5 ; 75 unités sur la route 2 au coût 7. Quel est le coût total ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "650",
+        "B": "550",
+        "C": "300",
+        "D": "1200"
+      },
+      "answer": "A",
+      "explanation": "Le coût total est la somme des quantités multipliées par leurs coûts unitaires."
+    },
+    {
+      "id": "RO-065",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 11, 16, 13. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "11",
+        "C": "16",
+        "D": "13.333333333333334"
+      },
+      "answer": "B",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-066",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 13, 20, 17. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16.666666666666668",
+        "B": "25",
+        "C": "13",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-067",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 9, 16, 13. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16",
+        "B": "12.666666666666666",
+        "C": "19",
+        "D": "9"
+      },
+      "answer": "D",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-068",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 16, 22, 20. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16",
+        "B": "22",
+        "C": "19.333333333333332",
+        "D": "29"
+      },
+      "answer": "A",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-069",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 7, 13, 10. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15",
+        "B": "7",
+        "C": "13",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-070",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 16, 24, 20. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "30",
+        "C": "16",
+        "D": "24"
+      },
+      "answer": "C",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-071",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 15, 26, 19. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "26",
+        "B": "20",
+        "C": "30",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-072",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 20, 29, 25. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "29",
+        "C": "24.666666666666668",
+        "D": "37"
+      },
+      "answer": "A",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-073",
+      "track": "RO",
+      "topic": "Plus courts chemins",
+      "prompt": "Trois itinéraires entre deux sommets ont pour coûts 14, 25, 21. Quelle est la distance minimale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "30",
+        "B": "14",
+        "C": "25",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "Le plus court chemin est celui dont la somme des poids d'arêtes est minimale."
+    },
+    {
+      "id": "RO-074",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 4 unités par jour et le délai d'approvisionnement est de 8 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16",
+        "B": "2",
+        "C": "32",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-075",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 5 unités par jour et le délai d'approvisionnement est de 10 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15",
+        "B": "25",
+        "C": "2",
+        "D": "50"
+      },
+      "answer": "D",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-076",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 6 unités par jour et le délai d'approvisionnement est de 12 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "72",
+        "B": "18",
+        "C": "36",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-077",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 7 unités par jour et le délai d'approvisionnement est de 14 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2",
+        "B": "98",
+        "C": "21",
+        "D": "49"
+      },
+      "answer": "B",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-078",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 8 unités par jour et le délai d'approvisionnement est de 16 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "64",
+        "B": "2",
+        "C": "128",
+        "D": "24"
+      },
+      "answer": "C",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-079",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 9 unités par jour et le délai d'approvisionnement est de 18 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "27",
+        "B": "81",
+        "C": "2",
+        "D": "162"
+      },
+      "answer": "D",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-080",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 10 unités par jour et le délai d'approvisionnement est de 20 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "200",
+        "B": "30",
+        "C": "100",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-081",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 3 unités par jour et le délai d'approvisionnement est de 9 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3",
+        "B": "27",
+        "C": "12",
+        "D": "13.5"
+      },
+      "answer": "B",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-082",
+      "track": "RO",
+      "topic": "Planification des besoins",
+      "prompt": "La consommation moyenne est de 12 unités par jour et le délai d'approvisionnement est de 24 jours. Sans stock de sécurité, quel est le point de commande ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "144",
+        "B": "2",
+        "C": "288",
+        "D": "36"
+      },
+      "answer": "C",
+      "explanation": "Le point de commande sans stock de sécurité vaut demande pendant le délai : d×L."
+    },
+    {
+      "id": "RO-083",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 20 et le flot actuel qui la traverse vaut 5. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "25",
+        "B": "5",
+        "C": "20",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-084",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 30 et le flot actuel qui la traverse vaut 10. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "40",
+        "C": "10",
+        "D": "30"
+      },
+      "answer": "A",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-085",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 40 et le flot actuel qui la traverse vaut 15. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "40",
+        "B": "25",
+        "C": "55",
+        "D": "15"
+      },
+      "answer": "B",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-086",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 50 et le flot actuel qui la traverse vaut 20. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20",
+        "B": "50",
+        "C": "30",
+        "D": "70"
+      },
+      "answer": "C",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-087",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 60 et le flot actuel qui la traverse vaut 25. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "85",
+        "B": "25",
+        "C": "60",
+        "D": "35"
+      },
+      "answer": "D",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-088",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 70 et le flot actuel qui la traverse vaut 30. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "40",
+        "B": "100",
+        "C": "30",
+        "D": "70"
+      },
+      "answer": "A",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-089",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 80 et le flot actuel qui la traverse vaut 35. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "80",
+        "B": "45",
+        "C": "115",
+        "D": "35"
+      },
+      "answer": "B",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-090",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 90 et le flot actuel qui la traverse vaut 40. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "40",
+        "B": "90",
+        "C": "50",
+        "D": "130"
+      },
+      "answer": "C",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-091",
+      "track": "RO",
+      "topic": "Flots et coupes",
+      "prompt": "Une coupe possède une capacité totale de 100 et le flot actuel qui la traverse vaut 45. Quelle capacité résiduelle reste-t-il sur cette coupe ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "145",
+        "B": "45",
+        "C": "100",
+        "D": "55"
+      },
+      "answer": "D",
+      "explanation": "La capacité résiduelle est la capacité disponible moins le flot déjà envoyé."
+    },
+    {
+      "id": "RO-092",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=40 et une borne supérieure valide vaut 10 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "30",
+        "B": "50",
+        "C": "4",
+        "D": "25"
+      },
+      "answer": "A",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-093",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=50 et une borne supérieure valide vaut 20 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "35",
+        "B": "30",
+        "C": "70",
+        "D": "2.5"
+      },
+      "answer": "B",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-094",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=60 et une borne supérieure valide vaut 15 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4",
+        "B": "37.5",
+        "C": "45",
+        "D": "75"
+      },
+      "answer": "C",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-095",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=70 et une borne supérieure valide vaut 25 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "95",
+        "B": "2.8",
+        "C": "47.5",
+        "D": "45"
+      },
+      "answer": "D",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-096",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=80 et une borne supérieure valide vaut 30 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "50",
+        "B": "110",
+        "C": "2.6666666666666665",
+        "D": "55"
+      },
+      "answer": "A",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-097",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=90 et une borne supérieure valide vaut 35 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "62.5",
+        "B": "55",
+        "C": "125",
+        "D": "2.5714285714285716"
+      },
+      "answer": "B",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-098",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=100 et une borne supérieure valide vaut 40 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2.5",
+        "B": "70",
+        "C": "60",
+        "D": "140"
+      },
+      "answer": "C",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-099",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=110 et une borne supérieure valide vaut 45 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "155",
+        "B": "2.4444444444444446",
+        "C": "77.5",
+        "D": "65"
+      },
+      "answer": "D",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-100",
+      "track": "RO",
+      "topic": "Programmation linéaire",
+      "prompt": "Dans un problème de maximisation, une solution réalisable donne z=120 et une borne supérieure valide vaut 50 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "70",
+        "B": "170",
+        "C": "2.4",
+        "D": "85"
+      },
+      "answer": "A",
+      "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
     }
   ]
 }
