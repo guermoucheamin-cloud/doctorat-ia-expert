@@ -3,7 +3,7 @@
   "language": "fr",
   "title": "Banque version 0.5.0 — Intelligence artificielle",
   "track": "IA",
-  "question_count": 91,
+  "question_count": 100,
   "questions": [
     {
       "id": "IA-001",
@@ -1369,6 +1369,141 @@
       },
       "answer": "D",
       "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-092",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 12 entrées et possède 5 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "60",
+        "B": "17",
+        "C": "12",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-093",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 20 entrées et possède 8 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "8",
+        "B": "160",
+        "C": "28",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-094",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 16 entrées et possède 4 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "16",
+        "B": "4",
+        "C": "64",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-095",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 25 entrées et possède 6 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "31",
+        "B": "25",
+        "C": "6",
+        "D": "150"
+      },
+      "answer": "D",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-096",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 32 entrées et possède 10 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "320",
+        "B": "42",
+        "C": "32",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-097",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 7 entrées et possède 9 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "9",
+        "B": "63",
+        "C": "16",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-098",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 14 entrées et possède 12 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "14",
+        "B": "12",
+        "C": "168",
+        "D": "26"
+      },
+      "answer": "C",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-099",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 18 entrées et possède 15 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "33",
+        "B": "18",
+        "C": "15",
+        "D": "270"
+      },
+      "answer": "D",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-100",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Une couche reçoit 11 entrées et possède 13 neurones, sans biais. Combien de poids contient sa matrice ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "143",
+        "B": "24",
+        "C": "11",
+        "D": "13"
+      },
+      "answer": "A",
+      "explanation": "Une couche dense possède n_entrée × n_sortie poids."
     }
   ]
 }
