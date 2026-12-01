@@ -162,12 +162,12 @@
       "prompt": "Un classifieur obtient une précision de 0.2 et un rappel de 0.3. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "0.25",
-        "B": "0.06",
-        "C": "0.1",
-        "D": "2.40"
+        "A": "0.1",
+        "B": "NaN",
+        "C": "0.25",
+        "D": "0.06"
       },
-      "answer": "D",
+      "answer": "B",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -177,12 +177,12 @@
       "prompt": "Un classifieur obtient une précision de 0.3 et un rappel de 0.4. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "3.43",
-        "B": "0.35",
-        "C": "0.12",
-        "D": "0.1"
+        "A": "0.12",
+        "B": "0.1",
+        "C": "NaN",
+        "D": "0.35"
       },
-      "answer": "A",
+      "answer": "C",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -193,11 +193,11 @@
       "difficulty": "Avancé",
       "choices": {
         "A": "0.1",
-        "B": "4.44",
-        "C": "0.45",
-        "D": "0.20"
+        "B": "0.45",
+        "C": "0.20",
+        "D": "NaN"
       },
-      "answer": "B",
+      "answer": "D",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -207,12 +207,12 @@
       "prompt": "Un classifieur obtient une précision de 0.5 et un rappel de 0.6. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "0.30",
-        "B": "0.1",
-        "C": "5.45",
+        "A": "NaN",
+        "B": "0.30",
+        "C": "0.1",
         "D": "0.55"
       },
-      "answer": "C",
+      "answer": "A",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -222,12 +222,12 @@
       "prompt": "Un classifieur obtient une précision de 0.2 et un rappel de 0.5. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "0.35",
-        "B": "0.10",
-        "C": "0.3",
-        "D": "2.86"
+        "A": "0.3",
+        "B": "NaN",
+        "C": "0.35",
+        "D": "0.10"
       },
-      "answer": "D",
+      "answer": "B",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -237,12 +237,12 @@
       "prompt": "Un classifieur obtient une précision de 0.3 et un rappel de 0.7. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "4.20",
-        "B": "0.50",
-        "C": "0.21",
-        "D": "0.4"
+        "A": "0.21",
+        "B": "0.4",
+        "C": "NaN",
+        "D": "0.50"
       },
-      "answer": "A",
+      "answer": "C",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -253,11 +253,11 @@
       "difficulty": "Avancé",
       "choices": {
         "A": "0.3",
-        "B": "5.09",
-        "C": "0.55",
-        "D": "0.28"
+        "B": "0.55",
+        "C": "0.28",
+        "D": "NaN"
       },
-      "answer": "B",
+      "answer": "D",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -267,12 +267,12 @@
       "prompt": "Un classifieur obtient une précision de 0.5 et un rappel de 0.8. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "0.40",
-        "B": "0.3",
-        "C": "6.15",
+        "A": "NaN",
+        "B": "0.40",
+        "C": "0.3",
         "D": "0.65"
       },
-      "answer": "C",
+      "answer": "A",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
@@ -282,12 +282,12 @@
       "prompt": "Un classifieur obtient une précision de 0.6 et un rappel de 0.9. Quel est son F1-score ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "0.75",
-        "B": "0.54",
-        "C": "0.3",
-        "D": "7.20"
+        "A": "0.3",
+        "B": "NaN",
+        "C": "0.75",
+        "D": "0.54"
       },
-      "answer": "D",
+      "answer": "B",
       "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
     },
     {
