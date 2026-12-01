@@ -969,7 +969,7 @@
       "id": "COM-065",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+1n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(log n)",
@@ -984,7 +984,7 @@
       "id": "COM-066",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+2n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(n²)",
@@ -999,7 +999,7 @@
       "id": "COM-067",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+3n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(n)",
@@ -1014,7 +1014,7 @@
       "id": "COM-068",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+4n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(n log n)",
@@ -1029,7 +1029,7 @@
       "id": "COM-069",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+5n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(log n)",
@@ -1044,7 +1044,7 @@
       "id": "COM-070",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+6n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(n²)",
@@ -1059,7 +1059,7 @@
       "id": "COM-071",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+7n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(n)",
@@ -1074,7 +1074,7 @@
       "id": "COM-072",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+8n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(n log n)",
@@ -1089,7 +1089,7 @@
       "id": "COM-073",
       "track": "COM",
       "topic": "Complexité",
-      "prompt": "La récurrence T(n)=2T(n/2)+n relève de quelle classe asymptotique ?",
+      "prompt": "La récurrence T(n)=2T(n/2)+9n relève de quelle classe asymptotique ?",
       "difficulty": "Doctoral",
       "choices": {
         "A": "Θ(log n)",
