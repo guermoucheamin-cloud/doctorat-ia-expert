@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "language": "fr",
-  "title": "Banque initiale — Intelligence artificielle",
+  "title": "Banque version 0.5.0 — Intelligence artificielle",
   "track": "IA",
-  "question_count": 10,
+  "question_count": 91,
   "questions": [
     {
       "id": "IA-001",
@@ -154,6 +154,1221 @@
       },
       "answer": "B",
       "explanation": "La divergence KL entre q(z|x) et p(z) structure l'espace latent dans l'ELBO."
+    },
+    {
+      "id": "IA-011",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.2 et un rappel de 0.3. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.25",
+        "B": "0.06",
+        "C": "0.1",
+        "D": "2.40"
+      },
+      "answer": "D",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-012",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.3 et un rappel de 0.4. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3.43",
+        "B": "0.35",
+        "C": "0.12",
+        "D": "0.1"
+      },
+      "answer": "A",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-013",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.4 et un rappel de 0.5. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.1",
+        "B": "4.44",
+        "C": "0.45",
+        "D": "0.20"
+      },
+      "answer": "B",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-014",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.5 et un rappel de 0.6. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.30",
+        "B": "0.1",
+        "C": "5.45",
+        "D": "0.55"
+      },
+      "answer": "C",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-015",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.2 et un rappel de 0.5. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.35",
+        "B": "0.10",
+        "C": "0.3",
+        "D": "2.86"
+      },
+      "answer": "D",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-016",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.3 et un rappel de 0.7. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4.20",
+        "B": "0.50",
+        "C": "0.21",
+        "D": "0.4"
+      },
+      "answer": "A",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-017",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.4 et un rappel de 0.7. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.3",
+        "B": "5.09",
+        "C": "0.55",
+        "D": "0.28"
+      },
+      "answer": "B",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-018",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.5 et un rappel de 0.8. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.40",
+        "B": "0.3",
+        "C": "6.15",
+        "D": "0.65"
+      },
+      "answer": "C",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-019",
+      "track": "IA",
+      "topic": "Métriques",
+      "prompt": "Un classifieur obtient une précision de 0.6 et un rappel de 0.9. Quel est son F1-score ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.75",
+        "B": "0.54",
+        "C": "0.3",
+        "D": "7.20"
+      },
+      "answer": "D",
+      "explanation": "Le F1 est la moyenne harmonique : 2PR/(P+R)."
+    },
+    {
+      "id": "IA-020",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.1, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.469",
+        "B": "0.375",
+        "C": "0.649",
+        "D": "1.000"
+      },
+      "answer": "A",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-021",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.2, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1.000",
+        "B": "0.722",
+        "C": "0.578",
+        "D": "0.902"
+      },
+      "answer": "B",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-022",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.3, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1.000",
+        "B": "Aucune des propositions précédentes",
+        "C": "0.881",
+        "D": "0.705"
+      },
+      "answer": "C",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-023",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.4, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.777",
+        "B": "1.000",
+        "C": "Aucune des propositions précédentes",
+        "D": "0.971"
+      },
+      "answer": "D",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-024",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.6, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.971",
+        "B": "0.777",
+        "C": "1.000",
+        "D": "Aucune des propositions précédentes"
+      },
+      "answer": "A",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-025",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.7, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aucune des propositions précédentes",
+        "B": "0.881",
+        "C": "0.705",
+        "D": "1.000"
+      },
+      "answer": "B",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-026",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.8, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.902",
+        "B": "1.000",
+        "C": "0.722",
+        "D": "0.578"
+      },
+      "answer": "C",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-027",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.9, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.375",
+        "B": "0.649",
+        "C": "1.000",
+        "D": "0.469"
+      },
+      "answer": "D",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-028",
+      "track": "IA",
+      "topic": "Entropie",
+      "prompt": "Pour une variable binaire avec P(1) = 0.25, quelle est son entropie (en bits) ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.811",
+        "B": "0.649",
+        "C": "0.991",
+        "D": "1.000"
+      },
+      "answer": "A",
+      "explanation": "H(X) = -p log₂(p) -(1-p)log₂(1-p)."
+    },
+    {
+      "id": "IA-029",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 10, avec ∇f(x₀) = 2 et η = 0.1. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-10.00",
+        "B": "9.80",
+        "C": "10.20",
+        "D": "10.00"
+      },
+      "answer": "B",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-030",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 8, avec ∇f(x₀) = -3 et η = 0.2. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "8.00",
+        "B": "23.00",
+        "C": "8.60",
+        "D": "7.40"
+      },
+      "answer": "C",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-031",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 5, avec ∇f(x₀) = 4 et η = 0.25. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6.00",
+        "B": "5.00",
+        "C": "-11.00",
+        "D": "4.00"
+      },
+      "answer": "D",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-032",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 12, avec ∇f(x₀) = 2 et η = 0.5. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "11.00",
+        "B": "13.00",
+        "C": "12.00",
+        "D": "8.00"
+      },
+      "answer": "A",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-033",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 3, avec ∇f(x₀) = -2 et η = 0.1. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "23.00",
+        "B": "3.20",
+        "C": "2.80",
+        "D": "3.00"
+      },
+      "answer": "B",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-034",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 7, avec ∇f(x₀) = 3 et η = 0.2. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7.00",
+        "B": "-8.00",
+        "C": "6.40",
+        "D": "7.60"
+      },
+      "answer": "C",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-035",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 9, avec ∇f(x₀) = -4 et η = 0.25. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "8.00",
+        "B": "9.00",
+        "C": "25.00",
+        "D": "10.00"
+      },
+      "answer": "D",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-036",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 4, avec ∇f(x₀) = 6 et η = 0.5. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1.00",
+        "B": "7.00",
+        "C": "4.00",
+        "D": "-8.00"
+      },
+      "answer": "A",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-037",
+      "track": "IA",
+      "topic": "Optimisation",
+      "prompt": "Une étape de descente de gradient part de x₀ = 15, avec ∇f(x₀) = 5 et η = 0.1. Quelle est la nouvelle valeur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "-35.00",
+        "B": "14.50",
+        "C": "15.50",
+        "D": "15.00"
+      },
+      "answer": "B",
+      "explanation": "La mise à jour est x₁ = x₀ − η∇f(x₀)."
+    },
+    {
+      "id": "IA-038",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 12, 20 ) et ( 18, 30 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "18, 30",
+        "B": "16.0, 24.0",
+        "C": "15.0, 25.0",
+        "D": "12, 20"
+      },
+      "answer": "C",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-039",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 15, 30 ) et ( 25, 40 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15, 30",
+        "B": "25, 40",
+        "C": "22.5, 32.5",
+        "D": "20.0, 35.0"
+      },
+      "answer": "D",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-040",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 20, 40 ) et ( 30, 50 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "25.0, 45.0",
+        "B": "20, 40",
+        "C": "30, 50",
+        "D": "30.0, 40.0"
+      },
+      "answer": "A",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-041",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 10, 30 ) et ( 20, 40 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "20.0, 30.0",
+        "B": "15.0, 35.0",
+        "C": "10, 30",
+        "D": "20, 40"
+      },
+      "answer": "B",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-042",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 18, 28 ) et ( 22, 32 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "22, 32",
+        "B": "23.0, 27.0",
+        "C": "20.0, 30.0",
+        "D": "18, 28"
+      },
+      "answer": "C",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-043",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 14, 34 ) et ( 26, 46 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "14, 34",
+        "B": "26, 46",
+        "C": "24.0, 36.0",
+        "D": "20.0, 40.0"
+      },
+      "answer": "D",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-044",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 21, 41 ) et ( 29, 49 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "25.0, 45.0",
+        "B": "21, 41",
+        "C": "29, 49",
+        "D": "31.0, 39.0"
+      },
+      "answer": "A",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-045",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 16, 36 ) et ( 24, 44 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "26.0, 34.0",
+        "B": "20.0, 40.0",
+        "C": "16, 36",
+        "D": "24, 44"
+      },
+      "answer": "B",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-046",
+      "track": "IA",
+      "topic": "K-means",
+      "prompt": "Deux points ( 11, 31 ) et ( 19, 39 ) sont affectés au même cluster. Quel est le centroïde ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "19, 39",
+        "B": "21.0, 29.0",
+        "C": "15.0, 35.0",
+        "D": "11, 31"
+      },
+      "answer": "C",
+      "explanation": "Le centroïde est la moyenne coordonnée par coordonnée des observations du cluster."
+    },
+    {
+      "id": "IA-047",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=40, FP=30 et FN=20. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.667",
+        "B": "0.444",
+        "C": "0.429",
+        "D": "0.571"
+      },
+      "answer": "D",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-048",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=50, FP=20 et FN=10. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.714",
+        "B": "0.833",
+        "C": "0.625",
+        "D": "0.286"
+      },
+      "answer": "A",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-049",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=30, FP=40 et FN=15. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.571",
+        "B": "0.429",
+        "C": "0.667",
+        "D": "0.353"
+      },
+      "answer": "B",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-050",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=60, FP=25 et FN=15. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.600",
+        "B": "0.294",
+        "C": "0.706",
+        "D": "0.800"
+      },
+      "answer": "C",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-051",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=45, FP=35 et FN=20. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.692",
+        "B": "0.450",
+        "C": "0.438",
+        "D": "0.563"
+      },
+      "answer": "D",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-052",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=55, FP=30 et FN=15. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.647",
+        "B": "0.786",
+        "C": "0.550",
+        "D": "0.353"
+      },
+      "answer": "A",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-053",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=25, FP=50 et FN=25. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.667",
+        "B": "0.333",
+        "C": "0.500",
+        "D": "0.250"
+      },
+      "answer": "B",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-054",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=70, FP=20 et FN=10. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.700",
+        "B": "0.222",
+        "C": "0.778",
+        "D": "0.875"
+      },
+      "answer": "C",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-055",
+      "track": "IA",
+      "topic": "Classification",
+      "prompt": "Une matrice de confusion contient VP=35, FP=45 et FN=20. Quelle est la précision ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "0.636",
+        "B": "0.350",
+        "C": "0.563",
+        "D": "0.438"
+      },
+      "answer": "D",
+      "explanation": "La précision = VP/(VP+FP) ; le rappel = VP/(VP+FN)."
+    },
+    {
+      "id": "IA-056",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 80 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "80.0 %",
+        "B": "20.0 %",
+        "C": "66.7 %",
+        "D": "80 %"
+      },
+      "answer": "A",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-057",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 70 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "70 %",
+        "B": "70.0 %",
+        "C": "30.0 %",
+        "D": "58.3 %"
+      },
+      "answer": "B",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-058",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 90 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "75.0 %",
+        "B": "90 %",
+        "C": "90.0 %",
+        "D": "10.0 %"
+      },
+      "answer": "C",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-059",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 60 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "40.0 %",
+        "B": "50.0 %",
+        "C": "60 %",
+        "D": "60.0 %"
+      },
+      "answer": "D",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-060",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 75 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "75.0 %",
+        "B": "25.0 %",
+        "C": "62.5 %",
+        "D": "75 %"
+      },
+      "answer": "A",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-061",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 85 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "85 %",
+        "B": "85.0 %",
+        "C": "15.0 %",
+        "D": "70.8 %"
+      },
+      "answer": "B",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-062",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 65 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "54.2 %",
+        "B": "65 %",
+        "C": "65.0 %",
+        "D": "35.0 %"
+      },
+      "answer": "C",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-063",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 95 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5.0 %",
+        "B": "79.2 %",
+        "C": "95 %",
+        "D": "95.0 %"
+      },
+      "answer": "D",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-064",
+      "track": "IA",
+      "topic": "ACP",
+      "prompt": "Une ACP conserve une variance expliquée de 55 sur une variance totale de 100. Quel est le ratio expliqué ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "55.0 %",
+        "B": "45.0 %",
+        "C": "45.8 %",
+        "D": "55 %"
+      },
+      "answer": "A",
+      "explanation": "Le ratio de variance expliquée est la variance conservée divisée par la variance totale."
+    },
+    {
+      "id": "IA-065",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 2, 3, 4 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3.00",
+        "B": "9",
+        "C": "29",
+        "D": "5.39"
+      },
+      "answer": "B",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-066",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 3, 4, 5 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7.07",
+        "B": "4.00",
+        "C": "12",
+        "D": "50"
+      },
+      "answer": "C",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-067",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 4, 2, 6 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "56",
+        "B": "7.48",
+        "C": "4.00",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-068",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 5, 3, 7 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15",
+        "B": "83",
+        "C": "9.11",
+        "D": "5.00"
+      },
+      "answer": "A",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-069",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 6, 4, 8 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6.00",
+        "B": "18",
+        "C": "116",
+        "D": "10.77"
+      },
+      "answer": "B",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-070",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 2, 5, 7 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "8.83",
+        "B": "4.67",
+        "C": "14",
+        "D": "78"
+      },
+      "answer": "C",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-071",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 3, 6, 9 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "126",
+        "B": "11.22",
+        "C": "6.00",
+        "D": "18"
+      },
+      "answer": "D",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-072",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 4, 7, 10 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "21",
+        "B": "165",
+        "C": "12.85",
+        "D": "7.00"
+      },
+      "answer": "A",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-073",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Pour trois poids 5, 8, 11 et une pénalité L1, quelle est la norme L1 de ce vecteur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "8.00",
+        "B": "24",
+        "C": "210",
+        "D": "14.49"
+      },
+      "answer": "B",
+      "explanation": "La norme L1 est la somme des valeurs absolues des composantes."
+    },
+    {
+      "id": "IA-074",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 2, 4, 6. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6",
+        "B": "2",
+        "C": "4",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-075",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 3, 5, 7. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "15",
+        "B": "7",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-076",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 4, 6, 8. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "6",
+        "B": "18",
+        "C": "8",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-077",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 5, 7, 9. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "5",
+        "B": "7",
+        "C": "21",
+        "D": "9"
+      },
+      "answer": "B",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-078",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 6, 8, 10. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "10",
+        "B": "6",
+        "C": "8",
+        "D": "24"
+      },
+      "answer": "C",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-079",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 2, 6, 10. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "18",
+        "B": "10",
+        "C": "2",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-080",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 3, 7, 11. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "7",
+        "B": "21",
+        "C": "11",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-081",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 4, 8, 12. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "4",
+        "B": "8",
+        "C": "24",
+        "D": "12"
+      },
+      "answer": "B",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-082",
+      "track": "IA",
+      "topic": "Statistiques d'apprentissage",
+      "prompt": "Les activations observées sont 5, 9, 13. Quelle est leur moyenne empirique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "13",
+        "B": "5",
+        "C": "9",
+        "D": "27"
+      },
+      "answer": "C",
+      "explanation": "La moyenne empirique est la somme des observations divisée par leur effectif."
+    },
+    {
+      "id": "IA-083",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 32 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "32",
+        "B": "16",
+        "C": "5.00",
+        "D": "5.66"
+      },
+      "answer": "D",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-084",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 64 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "8.00",
+        "B": "64",
+        "C": "32",
+        "D": "6.00"
+      },
+      "answer": "A",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-085",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 128 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "7.00",
+        "B": "11.31",
+        "C": "128",
+        "D": "64"
+      },
+      "answer": "B",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-086",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 256 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "128",
+        "B": "8.00",
+        "C": "16.00",
+        "D": "256"
+      },
+      "answer": "C",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-087",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 512 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "512",
+        "B": "256",
+        "C": "9.00",
+        "D": "22.63"
+      },
+      "answer": "D",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-088",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 768 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "27.71",
+        "B": "768",
+        "C": "384",
+        "D": "9.58"
+      },
+      "answer": "A",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-089",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 1024 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "10.00",
+        "B": "32.00",
+        "C": "1024",
+        "D": "512"
+      },
+      "answer": "B",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-090",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 2048 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "1024",
+        "B": "11.00",
+        "C": "45.25",
+        "D": "2048"
+      },
+      "answer": "C",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
+    },
+    {
+      "id": "IA-091",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention à produits scalaires, le facteur de normalisation associé à dₖ = 4096 est :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "4096",
+        "B": "2048",
+        "C": "12.00",
+        "D": "64.00"
+      },
+      "answer": "D",
+      "explanation": "Le score QKᵀ est divisé par √dₖ pour contrôler son échelle avant softmax."
     }
   ]
 }
