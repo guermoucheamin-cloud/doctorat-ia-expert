@@ -1497,12 +1497,12 @@
       "prompt": "Dans un problème de maximisation, une solution réalisable donne z=120 et une borne supérieure valide vaut 50 unités au-dessus de cette valeur. Quelle est la borne supérieure ?",
       "difficulty": "Avancé",
       "choices": {
-        "A": "70",
-        "B": "170",
-        "C": "2.4",
-        "D": "85"
+        "A": "2.4",
+        "B": "85",
+        "C": "170",
+        "D": "170"
       },
-      "answer": "A",
+      "answer": "C",
       "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
     }
   ]
