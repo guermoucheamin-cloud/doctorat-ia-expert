@@ -2,7 +2,8 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
- > Version web : `0.6.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.\n> Le moteur Python et les outils d'atelier de questions restent disponibles.
+ > Version web : `0.6.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
+> Le moteur Python et les outils d'atelier de questions restent disponibles.
 
 ## Objectifs
 
