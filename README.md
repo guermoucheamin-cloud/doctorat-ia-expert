@@ -2,7 +2,7 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
-> Version : `0.4.0` — moteur adaptatif, historique SQLite et examens blancs.
+ > Version web : `0.6.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.\n> Le moteur Python et les outils d'atelier de questions restent disponibles.
 
 ## Objectifs
 
@@ -171,3 +171,21 @@ Les contenus originaux de ce dépôt sont protégés. Aucune autorisation de cop
 d'adaptation, de redistribution ou d'exploitation commerciale n'est accordée
 sans accord écrit préalable du titulaire des droits. Consultez [COPYRIGHT.md](./COPYRIGHT.md)
 et [LICENSE](./LICENSE) avant toute réutilisation.
+
+
+## Nouveautés v0.6.0 — plateforme web adaptative
+
+La page GitHub Pages `index.html` a été mise à niveau sans changer son adresse publique.
+
+- Profil candidat local avec sauvegarde dans le navigateur.
+- Tableau de bord : sessions, taux de réussite, questions traitées et thème à renforcer.
+- Quatre modes de session : entraînement corrigé, concours blanc, révision ciblée et concours mixte.
+- Formats de 10, 20, 30, 40 ou 60 questions et chronomètre configurable.
+- Adaptation indicative de la difficulté selon les résultats et les séries de réponses.
+- Questions ratées ajoutées à une file de révision.
+- Correction détaillée à la fin du concours blanc.
+- Export des résultats au format JSON.
+
+**Limite importante :** les données du profil sont stockées dans le navigateur et sur l'appareil utilisé. Elles ne sont pas synchronisées entre plusieurs appareils et ne constituent pas un compte en ligne. L'adaptation est pédagogique et heuristique, non une mesure psychométrique validée.
+
+La banque web contient actuellement 100 questions IA, 100 questions RO et 100 questions du socle commun. Les examens peuvent donc proposer jusqu'à 60 questions sans répétition dans une même session.
