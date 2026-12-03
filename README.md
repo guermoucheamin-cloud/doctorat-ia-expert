@@ -2,7 +2,7 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
- > Version web : `0.6.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
+ > Version web : `0.7.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
 > Le moteur Python et les outils d'atelier de questions restent disponibles.
 
 ## Objectifs
@@ -190,3 +190,14 @@ La page GitHub Pages `index.html` a été mise à niveau sans changer son adress
 **Limite importante :** les données du profil sont stockées dans le navigateur et sur l'appareil utilisé. Elles ne sont pas synchronisées entre plusieurs appareils et ne constituent pas un compte en ligne. L'adaptation est pédagogique et heuristique, non une mesure psychométrique validée.
 
 La banque web contient actuellement 100 questions IA, 100 questions RO et 100 questions du socle commun. Les examens peuvent donc proposer jusqu'à 60 questions sans répétition dans une même session.
+
+
+## Nouveautés v0.7.0 — comptes et synchronisation cloud
+
+- Authentification par e-mail et mot de passe via Supabase Auth, après configuration.
+- Sauvegarde de la progression dans une table privée par utilisateur.
+- Synchronisation manuelle entre appareils et restauration explicite.
+- Mode libre/local conservé sans configuration cloud.
+- Données locales v0.6.0 conservées : la clé de stockage du navigateur reste inchangée.
+
+**Configuration requise :** renseigner l’URL Supabase et la clé publique anon/publishable dans `index.html`, puis appliquer `supabase/schema.sql`. Ne jamais placer une clé `service_role` dans le navigateur. Sans cette configuration, le site reste utilisable en mode local. Voir [AUTH_SETUP.md](./AUTH_SETUP.md).
