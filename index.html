@@ -41,8 +41,8 @@ const labels={ia:'Intelligence artificielle',ro:'Recherche opérationnelle',comm
 const STORE='doctorat-ia-expert-v060';
 let state=loadState(),bank=[],session=[],idx=0,selected='',correct=0,answers=[],mode='training',track='ia',level=1,streak=0,timerId=null,secondsLeft=0,startedAt=null;
 
-const SUPABASE_URL='';
-const SUPABASE_ANON_KEY='';
+const SUPABASE_URL='https://qrnxtotodxewqlfglxqb.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_rALn5ulKkxLwVxlbukF7pw_ZHm58fvb';
 let authClient=null,authSession=null;
 function cloudConfigured(){return Boolean(SUPABASE_URL&&SUPABASE_ANON_KEY&&window.supabase)}
 function setAuthUI(user){const connected=!!user;document.getElementById('authState').textContent=connected?'Connecté : '+(user.email||'candidat'):(cloudConfigured()?'Non connecté':'Mode local');['signInBtn','signUpBtn'].forEach(id=>document.getElementById(id).classList.toggle('hidden',connected));document.getElementById('signOutBtn').classList.toggle('hidden',!connected);document.getElementById('syncBtn').disabled=!connected;document.getElementById('restoreBtn').disabled=!connected;document.getElementById('authMessage').textContent=connected?'Compte sécurisé actif. Synchronisation disponible.':(cloudConfigured()?'Connecte-toi ou crée ton compte.':'Mode libre actif. La connexion cloud nécessite la configuration Supabase décrite dans AUTH_SETUP.md.');}
