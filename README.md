@@ -102,7 +102,7 @@ for question in exam.public_questions():
 # print(exam.grade())
 ```
 
-Les formats proposés sont 30, 60 ou 100 questions. **La banque actuelle contient 30 questions au total** : seul l'examen de 30 questions est donc réalisable pour le moment. Les formats 60 et 100 seront activés dès que les banques auront suffisamment de questions distinctes pour éviter les répétitions.
+Les formats proposés sont 30, 60 ou 100 questions. **La banque actuelle contient 300 questions au total (100 en IA, 100 en RO et 100 dans le socle commun)** : seul l'examen de 30 questions est donc réalisable pour le moment. Les formats 60 et 100 seront activés dès que les banques auront suffisamment de questions distinctes pour éviter les répétitions.
 
 La correction fournit la note sur 20, l'appréciation et le détail des réponses avec justification. Les résultats des examens peuvent aussi être enregistrés dans SQLite.
 
