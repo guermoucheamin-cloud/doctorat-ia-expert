@@ -61,7 +61,7 @@ function showAuthUrlFeedback(){
  const hash=new URLSearchParams(window.location.hash.replace(/^#/,''));
  const error=params.get('error_description')||hash.get('error_description')||params.get('error')||hash.get('error');
  if(error){authStatus('Retour Supabase : '+decodeURIComponent(error.replace(/\+/g,' ')));return}
- if(hash.get('type')==='recovery'){authStatus('Lien de réinitialisation reconnu. Saisissez votre nouveau mot de passe après la mise à jour du compte.');return}
+ if(hash.get('type')==='recovery'){document.getElementById('recoveryPanel').classList.remove('hidden');authStatus('Lien de récupération reconnu. Saisissez votre nouveau mot de passe ci-dessous.');return}
  if(hash.has('access_token')||params.has('code'))authStatus('Lien de confirmation reçu. Vérification de votre session en cours…');
 }
 async function initAuth(){
