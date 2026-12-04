@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173d75"><meta name="description" content="Préparation intelligente aux concours de doctorat en IA et recherche opérationnelle."><title>Doctorat IA Expert 0.7.2</title>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173d75"><meta name="description" content="Préparation intelligente aux concours de doctorat en IA et recherche opérationnelle."><title>Doctorat IA Expert 0.8.0</title>
 <style>
 :root{color-scheme:light;--blue:#173d75;--blue2:#2456a0;--ink:#172033;--muted:#687386;--line:#dce2eb;--bg:#f3f5f8;--green:#16834a;--red:#b83232}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Arial,sans-serif;max-width:900px;margin:0 auto;padding:14px;background:var(--bg);color:var(--ink)}main{background:#fff;border-radius:20px;padding:clamp(16px,4vw,28px);box-shadow:0 5px 24px #0000000c}h1{font-size:1.6rem;margin:0}h2{font-size:1.25rem}.muted{color:var(--muted)}.small{font-size:.86rem}.tag{display:inline-block;background:#e9eef7;color:#24436f;padding:4px 10px;border-radius:20px;font-size:.78rem}.hero{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:15px 0}.metric,.panel{background:#f6f8fb;border:1px solid var(--line);border-radius:13px;padding:13px}.metric strong{display:block;font-size:1.45rem}.metric span{font-size:.8rem;color:var(--muted)}label{display:block;font-weight:600;margin:12px 0 6px}input,select{width:100%;padding:12px;border:1px solid #cbd3df;border-radius:10px;background:#fff;color:var(--ink);font:inherit}button{padding:12px 14px;border:1px solid #cbd3df;border-radius:10px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}.primary{background:var(--blue);border-color:var(--blue);color:white;font-weight:650}.secondary{background:#edf2f9;border-color:#d7e0ef;color:#1b3f75}.danger{color:var(--red)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.actions button{flex:1;min-width:150px}.hidden{display:none!important}.choice{display:block;width:100%;text-align:left;margin:9px 0;padding:14px;border:1px solid var(--line);border-radius:11px;background:#fff;line-height:1.45}.choice.selected{border:2px solid var(--blue2);background:#f0f5ff}.choice.correct{border-color:var(--green);background:#eaf7ef}.choice.wrong{border-color:var(--red);background:#fff0f0}.progress{height:8px;background:#e8edf4;border-radius:9px;overflow:hidden;margin:10px 0}.progress>div{height:100%;background:var(--blue2);width:0}.feedback{padding:14px;background:#f1f4f8;border-radius:11px;line-height:1.6;margin-top:12px}.topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.history{display:grid;gap:7px}.history article{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}footer{text-align:center;color:var(--muted);font-size:.78rem;margin:18px 0 4px}.pillrow{display:flex;gap:7px;flex-wrap:wrap}.pillrow span{background:#eef2f7;padding:5px 9px;border-radius:20px;font-size:.8rem}
 </style></head><body><main>
-<header class="hero"><div><h1>Doctorat IA Expert</h1><p class="muted" style="margin:5px 0">Plateforme intelligente de préparation doctorale · Amine Guermouche</p></div><span class="tag">VERSION 0.7.2</span></header>
+<header class="hero"><div><h1>Doctorat IA Expert</h1><p class="muted" style="margin:5px 0">Plateforme intelligente de préparation doctorale · Amine Guermouche</p></div><span class="tag">VERSION 0.8.0</span></header>
 
 <section id="home">
 <div class="panel" id="accountPanel">
@@ -11,7 +11,7 @@
 <p class="small muted" id="authMessage">Utilisation libre disponible. Pour activer les comptes sécurisés et la synchronisation entre appareils, configure Supabase selon AUTH_SETUP.md.</p>
 <label for="authEmail">Adresse e-mail</label><input id="authEmail" type="email" autocomplete="username" placeholder="nom@exemple.com">
 <label for="authPassword">Mot de passe</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 caractères minimum">
-<div class="actions"><button class="primary" id="signInBtn" onclick="signIn()">Se connecter</button><button class="secondary" id="signUpBtn" onclick="signUp()">Créer un compte</button><button onclick="signOut()" id="signOutBtn" class="hidden">Se déconnecter</button></div>
+<div class="actions"><button class="primary" id="signInBtn" onclick="signIn()">Se connecter</button><button class="secondary" id="signUpBtn" onclick="signUp()">Créer un compte</button><button type="button" onclick="resetPassword()">Mot de passe oublié ?</button><button onclick="signOut()" id="signOutBtn" class="hidden">Se déconnecter</button></div>
 <div class="actions"><button onclick="syncProgress()" id="syncBtn" disabled>Synchroniser ma progression</button><button onclick="restoreProgress()" id="restoreBtn" disabled>Restaurer depuis le cloud</button></div>
 <p class="small muted" id="syncStatus">Les résultats restent sur cet appareil tant que le cloud n’est pas configuré.</p>
 </div>
@@ -34,7 +34,7 @@
 </section>
 <section id="result" class="hidden"><span class="tag">Bilan de session</span><h2 id="resultTitle">Résultat</h2><div class="grid"><div class="metric"><strong id="rScore">0/0</strong><span>Réponses correctes</span></div><div class="metric"><strong id="rPct">0%</strong><span>Réussite</span></div><div class="metric"><strong id="rLevel">Intermédiaire</strong><span>Niveau estimé</span></div></div><div class="panel"><strong>Diagnostic et conseils</strong><p id="diagnosis" class="small"></p><div id="topicReview" class="small"></div></div><div class="actions"><button class="primary" onclick="startSession()">Nouvelle session</button><button onclick="goHome()">Accueil</button></div></section>
 <section id="dashboard" class="hidden"><div class="topline"><h2>Tableau de bord candidat</h2><button onclick="goHome()">Retour</button></div><div id="dashboardContent"></div></section>
-</main><footer>Doctorat IA Expert 0.7.2 · Questions mélangées · Adaptation indicative · Progression locale à cet appareil</footer>
+</main><footer>Doctorat IA Expert 0.8.0 · Questions mélangées · Adaptation indicative · Progression locale à cet appareil</footer>
 <script>
 const files={ia:'data/questions_ia.json',ro:'data/questions_ro.json',communes:'data/questions_communes.json'};
 const labels={ia:'Intelligence artificielle',ro:'Recherche opérationnelle',communes:'Socle scientifique commun',all:'Concours mixte'};
@@ -44,14 +44,130 @@ let state=loadState(),bank=[],session=[],idx=0,selected='',correct=0,answers=[],
 const SUPABASE_URL='https://qrnxtotodxewqlfglxqb.supabase.co';
 const SUPABASE_ANON_KEY='sb_publishable_rALn5ulKkxLwVxlbukF7pw_ZHm58fvb';
 let authClient=null,authSession=null;
+const SITE_REDIRECT_URL=window.location.origin+window.location.pathname;
 function cloudConfigured(){return Boolean(SUPABASE_URL&&SUPABASE_ANON_KEY&&window.supabase&&typeof window.supabase.createClient==='function')}
-function setAuthUI(user){const connected=!!user;document.getElementById('authState').textContent=connected?'Connecté : '+(user.email||'candidat'):(cloudConfigured()?'Non connecté':'Mode local');['signInBtn','signUpBtn'].forEach(id=>document.getElementById(id).classList.toggle('hidden',connected));document.getElementById('signOutBtn').classList.toggle('hidden',!connected);document.getElementById('syncBtn').disabled=!connected;document.getElementById('restoreBtn').disabled=!connected;document.getElementById('authMessage').textContent=connected?'Compte sécurisé actif. Synchronisation disponible.':(cloudConfigured()?'Connecte-toi ou crée ton compte.':'Mode libre actif. La connexion cloud nécessite la configuration Supabase décrite dans AUTH_SETUP.md.');}
-async function initAuth(){try{if(!cloudConfigured()){setAuthUI(null);document.getElementById('authMessage').textContent='Service de compte indisponible : la bibliothèque Supabase ne s’est pas chargée. Actualise la page ou réessaie plus tard.';return}authClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);const {data,error}=await authClient.auth.getSession();if(error)throw error;authSession=data.session;setAuthUI(authSession?.user);authClient.auth.onAuthStateChange((_event,session)=>{authSession=session;setAuthUI(session?.user)});}catch(e){authClient=null;setAuthUI(null);document.getElementById('authMessage').textContent='Initialisation du compte impossible : '+(e.message||'erreur inconnue');document.getElementById('syncStatus').textContent='Vérifie la connexion Internet puis actualise la page.';}}
-async function signUp(){const status=document.getElementById('syncStatus');if(!authClient){status.textContent='Le service de compte n’est pas initialisé. Actualise la page et vérifie ta connexion Internet.';return}const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;if(!email||password.length<8){status.textContent='Saisis une adresse e-mail valide et un mot de passe d’au moins 8 caractères.';return}const btn=document.getElementById('signUpBtn');btn.disabled=true;status.textContent='Création du compte en cours…';try{const {data,error}=await authClient.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin+window.location.pathname}});if(error)throw error;status.textContent=data.session?'Compte créé et connecté. Tu peux maintenant synchroniser ta progression.':'Demande de création envoyée. Consulte ta boîte e-mail pour confirmer ton adresse si la confirmation est activée.';}catch(e){status.textContent='Échec de création : '+(e.message||'erreur inconnue');}finally{btn.disabled=false}}
-async function signIn(){const status=document.getElementById('syncStatus');if(!authClient){status.textContent='Le service de compte n’est pas initialisé. Actualise la page et vérifie ta connexion Internet.';return}const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;if(!email||!password){status.textContent='Saisis ton adresse e-mail et ton mot de passe.';return}const btn=document.getElementById('signInBtn');btn.disabled=true;status.textContent='Connexion en cours…';try{const {data,error}=await authClient.auth.signInWithPassword({email,password});if(error)throw error;authSession=data.session;setAuthUI(data.user);status.textContent='Connexion réussie. Tu peux synchroniser ou restaurer tes résultats.';}catch(e){status.textContent='Échec de connexion : '+(e.message||'erreur inconnue');}finally{btn.disabled=false}}
-async function signOut(){if(!authClient)return;const {error}=await authClient.auth.signOut();if(error)return alert(error.message);authSession=null;setAuthUI(null);}
-async function syncProgress(){if(!authClient||!authSession)return;const payload={candidate:state.candidate,history:state.history,mistakes:state.mistakes,seen:state.seen};const {error}=await authClient.from('candidate_progress').upsert({user_id:authSession.user.id,payload,updated_at:new Date().toISOString()},{onConflict:'user_id'});document.getElementById('syncStatus').textContent=error?'Échec : '+error.message:'Progression synchronisée dans le cloud.';}
-async function restoreProgress(){if(!authClient||!authSession)return;const {data,error}=await authClient.from('candidate_progress').select('payload,updated_at').eq('user_id',authSession.user.id).maybeSingle();if(error)return alert('Restauration impossible : '+error.message);if(!data)return alert('Aucune sauvegarde cloud trouvée.');if(!confirm('Remplacer la progression locale par la sauvegarde cloud du '+new Date(data.updated_at).toLocaleString('fr-FR')+' ?'))return;state={...emptyState(),...data.payload};saveState();document.getElementById('candidate').value=state.candidate||'';stats();document.getElementById('syncStatus').textContent='Progression restaurée depuis le cloud.';}
+function authStatus(message){document.getElementById('syncStatus').textContent=message}
+function setAuthUI(user){
+ const connected=!!user;
+ document.getElementById('authState').textContent=connected?'Connecté : '+(user.email||'candidat'):(cloudConfigured()?'Non connecté':'Mode local');
+ ['signInBtn','signUpBtn'].forEach(id=>document.getElementById(id).classList.toggle('hidden',connected));
+ document.getElementById('signOutBtn').classList.toggle('hidden',!connected);
+ document.getElementById('syncBtn').disabled=!connected;
+ document.getElementById('restoreBtn').disabled=!connected;
+ document.getElementById('authMessage').textContent=connected?'Compte candidat actif. Votre progression peut être synchronisée sur vos appareils.':(cloudConfigured()?'Connectez-vous ou créez un compte candidat.':'Mode libre actif. Le service de compte nécessite le chargement de Supabase JS.');
+}
+function showAuthUrlFeedback(){
+ const params=new URLSearchParams(window.location.search);
+ const hash=new URLSearchParams(window.location.hash.replace(/^#/,''));
+ const error=params.get('error_description')||hash.get('error_description')||params.get('error')||hash.get('error');
+ if(error){authStatus('Retour Supabase : '+decodeURIComponent(error.replace(/\+/g,' ')));return}
+ if(hash.get('type')==='recovery'){authStatus('Lien de réinitialisation reconnu. Saisissez votre nouveau mot de passe après la mise à jour du compte.');return}
+ if(hash.has('access_token')||params.has('code'))authStatus('Lien de confirmation reçu. Vérification de votre session en cours…');
+}
+async function initAuth(){
+ showAuthUrlFeedback();
+ try{
+  if(!cloudConfigured()){
+   setAuthUI(null);
+   document.getElementById('authMessage').textContent='Service de compte indisponible : la bibliothèque Supabase ne s’est pas chargée. Vérifiez Internet puis actualisez la page.';
+   return;
+  }
+  authClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{
+   auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:'implicit'}
+  });
+  const {data,error}=await authClient.auth.getSession();
+  if(error)throw error;
+  authSession=data.session;
+  setAuthUI(authSession?.user);
+  if(authSession?.user){
+   authStatus('Session active : '+(authSession.user.email||'compte candidat')+'. Vous pouvez synchroniser votre progression.');
+   if(window.location.hash.includes('access_token')||window.location.search.includes('code=')){
+    window.history.replaceState({},document.title,SITE_REDIRECT_URL);
+    authStatus('Adresse e-mail confirmée et session ouverte. Votre compte candidat est prêt.');
+   }
+  }
+  authClient.auth.onAuthStateChange((event,session)=>{
+   authSession=session;
+   setAuthUI(session?.user);
+   if(event==='SIGNED_IN')authStatus('Connexion réussie. Votre compte candidat est actif.');
+   if(event==='SIGNED_OUT')authStatus('Déconnexion effectuée. Vos résultats locaux sont conservés.');
+   if(event==='PASSWORD_RECOVERY')authStatus('Lien de récupération validé. Vous pouvez définir un nouveau mot de passe.');
+  });
+ }catch(e){
+  authClient=null;setAuthUI(null);
+  document.getElementById('authMessage').textContent='Initialisation du compte impossible : '+(e.message||'erreur inconnue');
+  authStatus('Vérifiez la connexion et les paramètres URL de redirection Supabase.');
+ }
+}
+async function signUp(){
+ if(!authClient){authStatus('Service de compte non initialisé. Actualisez la page puis réessayez.');return}
+ const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;
+ if(!email||password.length<8){authStatus('Saisissez une adresse e-mail valide et un mot de passe d’au moins 8 caractères.');return}
+ const btn=document.getElementById('signUpBtn');btn.disabled=true;authStatus('Création du compte en cours…');
+ try{
+  const displayName=(document.getElementById('candidate').value||email.split('@')[0]).trim().slice(0,40);
+  const {data,error}=await authClient.auth.signUp({email,password,options:{emailRedirectTo:SITE_REDIRECT_URL,data:{display_name:displayName}}});
+  if(error)throw error;
+  if(data.session){
+   authSession=data.session;setAuthUI(data.user);
+   authStatus('Compte créé et connecté. Vous pouvez synchroniser votre progression.');
+  }else{
+   authStatus('Compte créé. Ouvrez le message de confirmation envoyé à '+email+'. Après validation, vous serez redirigé vers cette application ; revenez ensuite ici pour vous connecter si nécessaire.');
+  }
+ }catch(e){authStatus('Création impossible : '+(e.message||'erreur inconnue'))}
+ finally{btn.disabled=false}
+}
+async function signIn(){
+ if(!authClient){authStatus('Service de compte non initialisé. Actualisez la page puis réessayez.');return}
+ const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;
+ if(!email||!password){authStatus('Saisissez votre adresse e-mail et votre mot de passe.');return}
+ const btn=document.getElementById('signInBtn');btn.disabled=true;authStatus('Connexion en cours…');
+ try{
+  const {data,error}=await authClient.auth.signInWithPassword({email,password});
+  if(error)throw error;
+  authSession=data.session;setAuthUI(data.user);
+  authStatus('Connexion réussie. Votre compte candidat est actif ; synchronisez ou restaurez vos résultats.');
+ }catch(e){authStatus('Connexion impossible : '+(e.message||'erreur inconnue'))}
+ finally{btn.disabled=false}
+}
+async function resetPassword(){
+ if(!authClient){authStatus('Service de compte non initialisé. Actualisez la page puis réessayez.');return}
+ const email=document.getElementById('authEmail').value.trim();
+ if(!email){authStatus('Saisissez votre adresse e-mail dans le champ prévu avant de demander la réinitialisation.');return}
+ try{
+  const {error}=await authClient.auth.resetPasswordForEmail(email,{redirectTo:SITE_REDIRECT_URL});
+  if(error)throw error;
+  authStatus('Un lien de réinitialisation a été envoyé à '+email+'. Consultez votre boîte de réception.');
+ }catch(e){authStatus('Réinitialisation impossible : '+(e.message||'erreur inconnue'))}
+}
+async function signOut(){
+ if(!authClient)return;
+ const {error}=await authClient.auth.signOut();
+ if(error){authStatus('Déconnexion impossible : '+error.message);return}
+ authSession=null;setAuthUI(null);authStatus('Déconnexion effectuée. Vos résultats locaux restent disponibles.');
+}
+async function syncProgress(){
+ if(!authClient||!authSession){authStatus('Connectez-vous avant de synchroniser.');return}
+ const payload={candidate:state.candidate,history:state.history,mistakes:state.mistakes,seen:state.seen};
+ authStatus('Synchronisation sécurisée en cours…');
+ try{
+  const {error}=await authClient.from('candidate_progress').upsert({user_id:authSession.user.id,payload,updated_at:new Date().toISOString()},{onConflict:'user_id'});
+  if(error)throw error;
+  authStatus('Progression synchronisée dans le compte '+(authSession.user.email||'candidat')+'.');
+ }catch(e){authStatus('Synchronisation impossible : '+e.message+'. Vérifiez que supabase/schema.sql a été exécuté et que les politiques RLS sont actives.')}
+}
+async function restoreProgress(){
+ if(!authClient||!authSession){authStatus('Connectez-vous avant de restaurer.');return}
+ try{
+  const {data,error}=await authClient.from('candidate_progress').select('payload,updated_at').eq('user_id',authSession.user.id).maybeSingle();
+  if(error)throw error;
+  if(!data){authStatus('Aucune sauvegarde cloud trouvée pour ce compte.');return}
+  if(!confirm('Remplacer la progression locale par la sauvegarde cloud du '+new Date(data.updated_at).toLocaleString('fr-FR')+' ?'))return;
+  state={...emptyState(),...(data.payload||{})};saveState();
+  document.getElementById('candidate').value=state.candidate||'';
+  stats();authStatus('Progression restaurée depuis le cloud.');
+ }catch(e){authStatus('Restauration impossible : '+e.message+'. Vérifiez la table candidate_progress et les politiques RLS.')}
+}
 
 function emptyState(){return {candidate:'',history:[],mistakes:[],seen:{}}}
 function loadState(){try{return {...emptyState(),...(JSON.parse(localStorage.getItem(STORE))||{})}}catch(e){return emptyState()}}
