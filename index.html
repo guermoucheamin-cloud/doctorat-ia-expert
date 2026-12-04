@@ -294,6 +294,22 @@ function setLanguage(lang){
  const noTimer=document.querySelector('#minutes option[value="0"]');if(noTimer)noTimer.textContent=t.noTimer;
  const exportBtn=document.querySelector("#dashboardContent button.secondary");if(exportBtn)exportBtn.textContent=t.export;
  const clearBtn=document.querySelector("#dashboardContent button.danger");if(clearBtn)clearBtn.textContent=t.clear;
+
+ const trackNames={
+ en:["Artificial intelligence","Operations research","Common scientific foundation","Applied mathematics","Algorithms and data structures","Databases","Computer networks","Software engineering","Operating systems","Biology","Chemistry","Physics","Mathematics","Electronics","Mixed exam — all subjects"],
+ ar:["الذكاء الاصطناعي","بحوث العمليات","القاعدة العلمية المشتركة","الرياضيات التطبيقية","الخوارزميات وهياكل البيانات","قواعد البيانات","الشبكات المعلوماتية","هندسة البرمجيات","أنظمة التشغيل","علم الأحياء","الكيمياء","الفيزياء","الرياضيات","الإلكترونيات","اختبار شامل — جميع المواد"]
+ };
+ if(lang!=="fr")document.querySelectorAll("#track option").forEach((o,i)=>{if(trackNames[lang][i])o.textContent=trackNames[lang][i]});
+ const authHelp=document.getElementById("authMessage");
+ if(authHelp&&lang!=="fr")authHelp.textContent=lang==="ar"?"يمكنك الاستخدام الحر. قم بإعداد Supabase وفق ملف AUTH_SETUP.md لتفعيل الحسابات الآمنة والمزامنة بين الأجهزة.":"Free access is available. Configure Supabase using AUTH_SETUP.md to enable secure accounts and cross-device synchronization.";
+ const candidateHelp=document.querySelector("#home .panel:nth-of-type(2) .small");
+ if(candidateHelp&&lang!=="fr")candidateHelp.textContent=lang==="ar"?"يتم حفظ ملفك ونتائجك محلياً في هذا المتصفح. عند إعداد الحساب السحابي يمكنك مزامنة تقدمك يدوياً.":"Your profile and results are saved locally in this browser. If cloud access is configured, you can also sync your progress manually.";
+ const subtitle=document.querySelector(".title-line + p");
+ if(subtitle&&lang!=="fr")subtitle.textContent=lang==="ar"?"منصة ذكية للتحضير لمسابقة الدكتوراه · أمين قرموش":"Intelligent doctoral exam preparation platform · Amine Guermouche";
+ const resultsTitle=document.querySelector("#result h2");
+ if(resultsTitle)resultsTitle.textContent=lang==="ar"?"ملخص الاختبار":lang==="en"?"Session summary":"Résultat";
+ const dashboardTitle=document.querySelector("#dashboard h2");
+ if(dashboardTitle)dashboardTitle.textContent=lang==="ar"?"لوحة تحكم المترشح":lang==="en"?"Candidate dashboard":"Tableau de bord candidat";
  window.currentUiLanguage=lang;
 }
 
