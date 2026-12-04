@@ -10,7 +10,7 @@
 <div class="topline"><strong>Compte candidat et synchronisation</strong><span class="tag" id="authState">Mode local</span></div>
 <p class="small muted" id="authMessage">Utilisation libre disponible. Pour activer les comptes sécurisés et la synchronisation entre appareils, configure Supabase selon AUTH_SETUP.md.</p>
 <label for="authEmail">Adresse e-mail</label><input id="authEmail" type="email" autocomplete="username" placeholder="nom@exemple.com">
-<label for="authPassword">Mot de passe</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 caractères minimum">
+<label for="authPassword">Mot de passe</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 caractères minimum"><div id="recoveryPanel" class="hidden"><label for="newPassword">Nouveau mot de passe</label><input id="newPassword" type="password" autocomplete="new-password" minlength="8" placeholder="8 caractères minimum"><div class="actions"><button class="primary" type="button" onclick="updatePassword()">Enregistrer le nouveau mot de passe</button></div></div>
 <div class="actions"><button class="primary" id="signInBtn" onclick="signIn()">Se connecter</button><button class="secondary" id="signUpBtn" onclick="signUp()">Créer un compte</button><button type="button" onclick="resetPassword()">Mot de passe oublié ?</button><button onclick="signOut()" id="signOutBtn" class="hidden">Se déconnecter</button></div>
 <div class="actions"><button onclick="syncProgress()" id="syncBtn" disabled>Synchroniser ma progression</button><button onclick="restoreProgress()" id="restoreBtn" disabled>Restaurer depuis le cloud</button></div>
 <p class="small muted" id="syncStatus">Les résultats restent sur cet appareil tant que le cloud n’est pas configuré.</p>
@@ -91,7 +91,7 @@ async function initAuth(){
    setAuthUI(session?.user);
    if(event==='SIGNED_IN')authStatus('Connexion réussie. Votre compte candidat est actif.');
    if(event==='SIGNED_OUT')authStatus('Déconnexion effectuée. Vos résultats locaux sont conservés.');
-   if(event==='PASSWORD_RECOVERY')authStatus('Lien de récupération validé. Vous pouvez définir un nouveau mot de passe.');
+   if(event==='PASSWORD_RECOVERY'){document.getElementById('recoveryPanel').classList.remove('hidden');authStatus('Lien de récupération validé. Saisissez votre nouveau mot de passe ci-dessous.');}
   });
  }catch(e){
   authClient=null;setAuthUI(null);
@@ -139,6 +139,18 @@ async function resetPassword(){
   if(error)throw error;
   authStatus('Un lien de réinitialisation a été envoyé à '+email+'. Consultez votre boîte de réception.');
  }catch(e){authStatus('Réinitialisation impossible : '+(e.message||'erreur inconnue'))}
+}
+async function updatePassword(){
+ if(!authClient){authStatus('Service de compte non initialisé.');return}
+ const password=document.getElementById('newPassword').value;
+ if(password.length<8){authStatus('Le nouveau mot de passe doit contenir au moins 8 caractères.');return}
+ try{
+  const {error}=await authClient.auth.updateUser({password});
+  if(error)throw error;
+  document.getElementById('recoveryPanel').classList.add('hidden');
+  document.getElementById('newPassword').value='';
+  authStatus('Mot de passe modifié avec succès. Vous pouvez utiliser votre compte candidat.');
+ }catch(e){authStatus('Modification du mot de passe impossible : '+e.message)}
 }
 async function signOut(){
  if(!authClient)return;
