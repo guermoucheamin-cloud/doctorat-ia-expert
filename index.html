@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173d75"><meta name="description" content="Préparation intelligente aux concours de doctorat en IA et recherche opérationnelle."><title>Doctorat IA Expert 0.8.0</title>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173d75"><meta name="description" content="Préparation intelligente aux concours de doctorat en IA et recherche opérationnelle."><title>Doctorat IA Expert 0.9.0</title>
 <style>
 :root{color-scheme:light;--blue:#173d75;--blue2:#2456a0;--ink:#172033;--muted:#687386;--line:#dce2eb;--bg:#f3f5f8;--green:#16834a;--red:#b83232}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Arial,sans-serif;max-width:900px;margin:0 auto;padding:14px;background:var(--bg);color:var(--ink)}main{background:#fff;border-radius:20px;padding:clamp(16px,4vw,28px);box-shadow:0 5px 24px #0000000c}h1{font-size:1.6rem;margin:0}h2{font-size:1.25rem}.muted{color:var(--muted)}.small{font-size:.86rem}.tag{display:inline-block;background:#e9eef7;color:#24436f;padding:4px 10px;border-radius:20px;font-size:.78rem}.hero{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:15px 0}.metric,.panel{background:#f6f8fb;border:1px solid var(--line);border-radius:13px;padding:13px}.metric strong{display:block;font-size:1.45rem}.metric span{font-size:.8rem;color:var(--muted)}label{display:block;font-weight:600;margin:12px 0 6px}input,select{width:100%;padding:12px;border:1px solid #cbd3df;border-radius:10px;background:#fff;color:var(--ink);font:inherit}button{padding:12px 14px;border:1px solid #cbd3df;border-radius:10px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}.primary{background:var(--blue);border-color:var(--blue);color:white;font-weight:650}.secondary{background:#edf2f9;border-color:#d7e0ef;color:#1b3f75}.danger{color:var(--red)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.actions button{flex:1;min-width:150px}.hidden{display:none!important}.choice{display:block;width:100%;text-align:left;margin:9px 0;padding:14px;border:1px solid var(--line);border-radius:11px;background:#fff;line-height:1.45}.choice.selected{border:2px solid var(--blue2);background:#f0f5ff}.choice.correct{border-color:var(--green);background:#eaf7ef}.choice.wrong{border-color:var(--red);background:#fff0f0}.progress{height:8px;background:#e8edf4;border-radius:9px;overflow:hidden;margin:10px 0}.progress>div{height:100%;background:var(--blue2);width:0}.feedback{padding:14px;background:#f1f4f8;border-radius:11px;line-height:1.6;margin-top:12px}.topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.history{display:grid;gap:7px}.history article{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}footer{text-align:center;color:var(--muted);font-size:.78rem;margin:18px 0 4px}.pillrow{display:flex;gap:7px;flex-wrap:wrap}.pillrow span{background:#eef2f7;padding:5px 9px;border-radius:20px;font-size:.8rem}
 </style></head><body><main>
-<header class="hero"><div><h1>Doctorat IA Expert</h1><p class="muted" style="margin:5px 0">Plateforme intelligente de préparation doctorale · Amine Guermouche</p></div><span class="tag">VERSION 0.8.0</span></header>
+<header class="hero"><div><h1>Doctorat IA Expert</h1><p class="muted" style="margin:5px 0">Plateforme intelligente de préparation doctorale · Amine Guermouche</p></div><span class="tag">VERSION 0.9.0</span></header>
 
 <section id="home">
 <div class="panel" id="accountPanel">
@@ -12,7 +12,7 @@
 <label for="authEmail">Adresse e-mail</label><input id="authEmail" type="email" autocomplete="username" placeholder="nom@exemple.com">
 <label for="authPassword">Mot de passe</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 caractères minimum"><div id="recoveryPanel" class="hidden"><label for="newPassword">Nouveau mot de passe</label><input id="newPassword" type="password" autocomplete="new-password" minlength="8" placeholder="8 caractères minimum"><div class="actions"><button class="primary" type="button" onclick="updatePassword()">Enregistrer le nouveau mot de passe</button></div></div>
 <div class="actions"><button class="primary" id="signInBtn" onclick="signIn()">Se connecter</button><button class="secondary" id="signUpBtn" onclick="signUp()">Créer un compte</button><button type="button" onclick="resetPassword()">Mot de passe oublié ?</button><button onclick="signOut()" id="signOutBtn" class="hidden">Se déconnecter</button></div>
-<div class="actions"><button onclick="syncProgress()" id="syncBtn" disabled>Synchroniser ma progression</button><button onclick="restoreProgress()" id="restoreBtn" disabled>Restaurer depuis le cloud</button></div>
+<div class="actions"><button onclick="syncProgress()" id="syncBtn" disabled>Synchroniser ma progression</button><button onclick="restoreProgress()" id="restoreBtn" disabled>Restaurer depuis le cloud</button><button onclick="loadAdminDashboard()" id="adminBtn" class="secondary hidden">Espace administrateur</button></div>
 <p class="small muted" id="syncStatus">Les résultats restent sur cet appareil tant que le cloud n’est pas configuré.</p>
 </div>
 <div class="panel"><label for="candidate">Profil candidat</label><input id="candidate" maxlength="40" placeholder="Ton nom ou pseudonyme"><p class="small muted">Ton profil et tes résultats sont enregistrés localement dans ce navigateur. Si le compte cloud est configuré, tu peux aussi synchroniser manuellement ta progression.</p></div>
@@ -34,7 +34,8 @@
 </section>
 <section id="result" class="hidden"><span class="tag">Bilan de session</span><h2 id="resultTitle">Résultat</h2><div class="grid"><div class="metric"><strong id="rScore">0/0</strong><span>Réponses correctes</span></div><div class="metric"><strong id="rPct">0%</strong><span>Réussite</span></div><div class="metric"><strong id="rLevel">Intermédiaire</strong><span>Niveau estimé</span></div></div><div class="panel"><strong>Diagnostic et conseils</strong><p id="diagnosis" class="small"></p><div id="topicReview" class="small"></div></div><div class="actions"><button class="primary" onclick="startSession()">Nouvelle session</button><button onclick="goHome()">Accueil</button></div></section>
 <section id="dashboard" class="hidden"><div class="topline"><h2>Tableau de bord candidat</h2><button onclick="goHome()">Retour</button></div><div id="dashboardContent"></div></section>
-</main><footer>Doctorat IA Expert 0.8.0 · Questions mélangées · Adaptation indicative · Progression locale à cet appareil</footer>
+<section id="admin" class="hidden"><div class="topline"><h2>Espace administrateur</h2><button onclick="goHome()">Retour à l’accueil</button></div><p class="small muted">Données issues des comptes candidats synchronisés. Les résultats affichés sont protégés par les règles d’accès Supabase.</p><div id="adminContent"><p class="muted">Chargement…</p></div><div class="actions"><button class="secondary" onclick="loadAdminDashboard()">Actualiser les données</button></div></section>
+</main><footer>Doctorat IA Expert 0.9.0 · Espace candidat et administration sécurisée · Adaptation indicative · Progression locale à cet appareil</footer>
 <script>
 const files={ia:'data/questions_ia.json',ro:'data/questions_ro.json',communes:'data/questions_communes.json'};
 const labels={ia:'Intelligence artificielle',ro:'Recherche opérationnelle',communes:'Socle scientifique commun',all:'Concours mixte'};
@@ -43,12 +44,15 @@ let state=loadState(),bank=[],session=[],idx=0,selected='',correct=0,answers=[],
 
 const SUPABASE_URL='https://qrnxtotodxewqlfglxqb.supabase.co';
 const SUPABASE_ANON_KEY='sb_publishable_rALn5ulKkxLwVxlbukF7pw_ZHm58fvb';
-let authClient=null,authSession=null;
+let authClient=null,authSession=null,isAdmin=false;
 const SITE_REDIRECT_URL=window.location.origin+window.location.pathname;
 function cloudConfigured(){return Boolean(SUPABASE_URL&&SUPABASE_ANON_KEY&&window.supabase&&typeof window.supabase.createClient==='function')}
 function authStatus(message){document.getElementById('syncStatus').textContent=message}
 function setAuthUI(user){
  const connected=!!user;
+ isAdmin=false;
+ const adminBtn=document.getElementById('adminBtn');if(adminBtn)adminBtn.classList.add('hidden');
+ if(connected&&authClient)refreshAdminAccess(user);
  document.getElementById('authState').textContent=connected?'Connecté : '+(user.email||'candidat'):(cloudConfigured()?'Non connecté':'Mode local');
  ['signInBtn','signUpBtn'].forEach(id=>document.getElementById(id).classList.toggle('hidden',connected));
  document.getElementById('signOutBtn').classList.toggle('hidden',!connected);
@@ -98,6 +102,34 @@ async function initAuth(){
   document.getElementById('authMessage').textContent='Initialisation du compte impossible : '+(e.message||'erreur inconnue');
   authStatus('Vérifiez la connexion et les paramètres URL de redirection Supabase.');
  }
+}
+async function refreshAdminAccess(user){
+ const btn=document.getElementById('adminBtn');
+ if(!btn||!user||!authClient)return;
+ try{
+  const {data,error}=await authClient.from('admin_users').select('user_id').eq('user_id',user.id).maybeSingle();
+  if(error)throw error;
+  isAdmin=!!data;btn.classList.toggle('hidden',!isAdmin);
+ }catch(e){isAdmin=false;btn.classList.add('hidden');console.warn('Vérification du rôle administrateur :',e.message)}
+}
+async function loadAdminDashboard(){
+ if(!authClient||!authSession){authStatus('Connectez-vous avec le compte administrateur.');return}
+ try{
+  const {data:role,error:roleError}=await authClient.from('admin_users').select('user_id').eq('user_id',authSession.user.id).maybeSingle();
+  if(roleError)throw roleError;
+  if(!role){isAdmin=false;document.getElementById('adminBtn').classList.add('hidden');throw new Error('Ce compte ne possède pas le rôle administrateur.');}
+  isAdmin=true;
+  const {data,error}=await authClient.from('candidate_progress').select('user_id,payload,updated_at').order('updated_at',{ascending:false}).limit(500);
+  if(error)throw error;
+  const rows=data||[];
+  const sessions=rows.reduce((n,r)=>n+((r.payload&&Array.isArray(r.payload.history))?r.payload.history.length:0),0);
+  const candidates=rows.length;
+  const scores=rows.flatMap(r=>(r.payload&&Array.isArray(r.payload.history)?r.payload.history:[]).filter(s=>Number(s.total)>0));
+  const right=scores.reduce((n,s)=>n+(Number(s.score)||0),0),total=scores.reduce((n,s)=>n+(Number(s.total)||0),0);
+  const content=document.getElementById('adminContent');
+  content.innerHTML='<div class="grid"><div class="metric"><strong>'+candidates+'</strong><span>Comptes avec progression synchronisée</span></div><div class="metric"><strong>'+sessions+'</strong><span>Examens enregistrés</span></div><div class="metric"><strong>'+(total?Math.round(right/total*100)+'%':'—')+'</strong><span>Réussite globale pondérée</span></div></div><h3>Comptes candidats</h3>'+(rows.length?rows.map(r=>{const p=r.payload||{},h=Array.isArray(p.history)?p.history:[],n=h.reduce((a,s)=>a+(Number(s.total)||0),0),c=h.reduce((a,s)=>a+(Number(s.score)||0),0);return '<article class="panel" style="margin:8px 0"><strong>'+escapeHtml(p.candidate||'Candidat sans nom')+'</strong><p class="small">Identifiant : '+escapeHtml(r.user_id)+'</p><p class="small">Examens : '+h.length+' · Questions : '+n+' · Réussite : '+(n?Math.round(c/n*100)+'%':'—')+'</p><p class="small muted">Dernière synchronisation : '+new Date(r.updated_at).toLocaleString('fr-FR')+'</p></article>'}).join(''):'<p class="muted">Aucune progression synchronisée pour le moment.</p>')+'<p class="small muted">Affichage limité aux 500 dernières progressions synchronisées. Les comptes qui ne se sont jamais synchronisés ne figurent pas dans cette liste.</p>';
+  show('admin');authStatus('Espace administrateur chargé.');
+ }catch(e){authStatus('Accès administrateur impossible : '+e.message);if(!isAdmin)show('home')}
 }
 async function signUp(){
  if(!authClient){authStatus('Service de compte non initialisé. Actualisez la page puis réessayez.');return}
@@ -189,7 +221,7 @@ function norm(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/
 function key(q){return norm(q.prompt)}
 function levelName(n){return ['Débutant','Intermédiaire','Avancé','Doctoral'][Math.max(0,Math.min(3,n-1))]}
 function difficultyRank(s){const x=norm(s);if(x.includes('doctoral')||x.includes('expert'))return 4;if(x.includes('avance'))return 3;if(x.includes('debut'))return 1;return 2}
-function show(id){['home','quiz','result','dashboard'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))}
+function show(id){['home','quiz','result','dashboard','admin'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))}
 function stats(){const h=state.history;const total=h.reduce((a,x)=>a+x.total,0),right=h.reduce((a,x)=>a+x.score,0);document.getElementById('mSessions').textContent=h.length;document.getElementById('mAverage').textContent=total?Math.round(100*right/total)+'%':'—';document.getElementById('mAnswered').textContent=total;const topics={};h.forEach(s=>(s.topics||[]).forEach(t=>{topics[t.name]??={n:0,c:0};topics[t.name].n+=t.n;topics[t.name].c+=t.c}));const weak=Object.entries(topics).filter(([,v])=>v.n).sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n)[0];document.getElementById('mWeak').textContent=weak?weak[0]:'—';document.getElementById('mistakeCount').textContent=state.mistakes.length+' erreur(s)';document.getElementById('revisionHint').textContent=state.mistakes.length?'Une session de révision ciblera tes questions ratées.':'Les réponses incorrectes alimenteront automatiquement cette liste.';document.getElementById('trackStats').innerHTML=['ia','ro','communes'].map(t=>{const a=h.filter(x=>x.track===t),n=a.reduce((s,x)=>s+x.total,0),c=a.reduce((s,x)=>s+x.score,0);return '<article><span>'+labels[t]+'</span><strong>'+(n?Math.round(c/n*100)+'% · '+a.length+' session(s)':'—')+'</strong></article>'}).join('');}
 async function loadBank(t){const types=t==='all'?['ia','ro','communes']:[t];const all=[];for(const k of types){const r=await fetch(files[k]+'?v=070');if(!r.ok)throw Error('Chargement '+k+' impossible');const d=await r.json();all.push(...(d.questions||[]).map(q=>({...q,_track:k})));}return all}
 function selectQuestions(source,count){
