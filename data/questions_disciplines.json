@@ -4,7 +4,7 @@
   "title": "Banque complémentaire — disciplines scientifiques et informatiques",
   "questions": [
     {
-      "id": "MA-001",
+      "id": "MAP-001",
       "track": "maths_appliquees",
       "topic": "Algèbre numérique",
       "prompt": "Pour résoudre Ax=b par factorisation de Cholesky, quelle propriété de A est requise ?",
@@ -19,7 +19,7 @@
       "explanation": "La factorisation A=LLᵀ avec L triangulaire réelle est garantie lorsque A est symétrique définie positive."
     },
     {
-      "id": "MA-002",
+      "id": "MAP-002",
       "track": "maths_appliquees",
       "topic": "Probabilités",
       "prompt": "Si X et Y sont indépendantes et de variances finies, Var(X+Y) vaut :",
@@ -34,7 +34,7 @@
       "explanation": "L'indépendance implique Cov(X,Y)=0 ; le terme croisé disparaît dans la variance de la somme."
     },
     {
-      "id": "MA-003",
+      "id": "MAP-003",
       "track": "maths_appliquees",
       "topic": "Analyse numérique",
       "prompt": "Quel est l'ordre de convergence local de la méthode de Newton près d'une racine simple, sous hypothèses régulières ?",
@@ -94,7 +94,7 @@
       "explanation": "La mémorisation des sous-problèmes récurrents évite de recalculer plusieurs fois les mêmes états."
     },
     {
-      "id": "BD-001",
+      "id": "BDD-001",
       "track": "bases_donnees",
       "topic": "Normalisation",
       "prompt": "Une relation est en troisième forme normale si, pour toute dépendance fonctionnelle non triviale X→A :",
@@ -109,7 +109,7 @@
       "explanation": "La 3FN autorise une dépendance si le déterminant est super-clé ou si l'attribut dépendant est premier."
     },
     {
-      "id": "BD-002",
+      "id": "BDD-002",
       "track": "bases_donnees",
       "topic": "Transactions",
       "prompt": "Quelle propriété ACID garantit qu'une transaction est exécutée entièrement ou pas du tout ?",
@@ -124,7 +124,7 @@
       "explanation": "L'atomicité évite qu'une transaction partiellement exécutée laisse la base dans un état intermédiaire."
     },
     {
-      "id": "BD-003",
+      "id": "BDD-003",
       "track": "bases_donnees",
       "topic": "Indexation",
       "prompt": "Un index B-arbre est particulièrement utile pour :",
@@ -184,7 +184,7 @@
       "explanation": "Il reste 6 bits d'hôte, soit 64 adresses ; en usage classique, réseau et broadcast ne sont pas attribuables."
     },
     {
-      "id": "GL-001",
+      "id": "GEN-001",
       "track": "genie_logiciel",
       "topic": "Conception",
       "prompt": "En UML, un diagramme de séquence représente principalement :",
@@ -199,7 +199,7 @@
       "explanation": "Le diagramme de séquence décrit les messages échangés et leur ordre temporel."
     },
     {
-      "id": "GL-002",
+      "id": "GEN-002",
       "track": "genie_logiciel",
       "topic": "Tests",
       "prompt": "Un test unitaire vise principalement à vérifier :",
@@ -214,7 +214,7 @@
       "explanation": "Le test unitaire cible une fonction, méthode ou composant avec des dépendances contrôlées."
     },
     {
-      "id": "GL-003",
+      "id": "GEN-003",
       "track": "genie_logiciel",
       "topic": "Architecture",
       "prompt": "Le principe d'inversion des dépendances recommande que :",
@@ -409,7 +409,7 @@
       "explanation": "L'énergie interne d'un gaz parfait ne dépend que de la température ; elle reste constante si T est constante."
     },
     {
-      "id": "MATH-001",
+      "id": "MAT-001",
       "track": "maths",
       "topic": "Algèbre linéaire",
       "prompt": "Une matrice carrée possède un inverse si et seulement si :",
@@ -424,7 +424,7 @@
       "explanation": "L'inversibilité équivaut à un déterminant non nul, ou encore à un rang égal à la dimension."
     },
     {
-      "id": "MATH-002",
+      "id": "MAT-002",
       "track": "maths",
       "topic": "Calcul différentiel",
       "prompt": "Si f est différentiable et atteint un extremum local en un point intérieur, alors :",
@@ -439,7 +439,7 @@
       "explanation": "La condition ∇f=0 est nécessaire pour un extremum local intérieur d'une fonction différentiable."
     },
     {
-      "id": "MATH-003",
+      "id": "MAT-003",
       "track": "maths",
       "topic": "Probabilités",
       "prompt": "Pour deux événements A et B indépendants, on a :",
@@ -454,7 +454,7 @@
       "explanation": "L'indépendance signifie que la probabilité de l'intersection est le produit des probabilités."
     },
     {
-      "id": "ELEC-001",
+      "id": "ELE-001",
       "track": "electronique",
       "topic": "Semi-conducteurs",
       "prompt": "Dans une diode idéale polarisée en direct, le courant conventionnel circule :",
@@ -469,7 +469,7 @@
       "explanation": "En polarisation directe, l'anode est à un potentiel supérieur à la cathode et la diode conduit."
     },
     {
-      "id": "ELEC-002",
+      "id": "ELE-002",
       "track": "electronique",
       "topic": "Amplificateurs",
       "prompt": "Pour un amplificateur opérationnel idéal en régime linéaire avec contre-réaction négative, les tensions d'entrée sont :",
@@ -484,7 +484,7 @@
       "explanation": "Le gain en boucle ouverte très élevé impose une différence de tension quasi nulle entre les entrées en régime linéaire."
     },
     {
-      "id": "ELEC-003",
+      "id": "ELE-003",
       "track": "electronique",
       "topic": "Logique numérique",
       "prompt": "Une bascule D mémorise la valeur de D :",
@@ -499,7 +499,7 @@
       "explanation": "La bascule D échantillonne l'entrée D au front actif de l'horloge et conserve ensuite l'état."
     },
     {
-      "id": "MATH-004",
+      "id": "MAP-004",
       "track": "maths_appliquees",
       "topic": "Optimisation convexe",
       "prompt": "Une fonction strictement convexe sur un ensemble convexe admet au plus :",
@@ -514,7 +514,7 @@
       "explanation": "La stricte convexité garantit l'unicité du minimiseur lorsqu'il existe."
     },
     {
-      "id": "MATH-005",
+      "id": "MAP-005",
       "track": "maths_appliquees",
       "topic": "Méthodes numériques",
       "prompt": "La méthode de bissection nécessite sur [a,b] :",
@@ -529,7 +529,7 @@
       "explanation": "Le théorème des valeurs intermédiaires garantit une racine dans l'intervalle."
     },
     {
-      "id": "MATH-006",
+      "id": "MAP-006",
       "track": "maths_appliquees",
       "topic": "Statistiques",
       "prompt": "Un estimateur sans biais vérifie :",
@@ -544,7 +544,7 @@
       "explanation": "L'absence de biais signifie que l'espérance de l'estimateur est égale au paramètre."
     },
     {
-      "id": "MATH-007",
+      "id": "MAP-007",
       "track": "maths_appliquees",
       "topic": "Algèbre",
       "prompt": "Le rang d'une matrice est égal :",
@@ -559,7 +559,7 @@
       "explanation": "Le rang mesure le nombre maximal de colonnes linéairement indépendantes."
     },
     {
-      "id": "MATH-008",
+      "id": "MAP-008",
       "track": "maths_appliquees",
       "topic": "Probabilités",
       "prompt": "La loi de Poisson modélise classiquement :",
@@ -574,7 +574,7 @@
       "explanation": "La loi de Poisson décrit un comptage d'événements rares indépendants sous hypothèses usuelles."
     },
     {
-      "id": "MATH-009",
+      "id": "MAP-009",
       "track": "maths_appliquees",
       "topic": "Analyse",
       "prompt": "Une suite de Cauchy dans R est :",
@@ -589,7 +589,7 @@
       "explanation": "R est complet : toute suite de Cauchy réelle converge."
     },
     {
-      "id": "MATH-010",
+      "id": "MAP-010",
       "track": "maths_appliquees",
       "topic": "Optimisation",
       "prompt": "Les conditions KKT généralisent les conditions de Lagrange en intégrant :",
@@ -604,7 +604,7 @@
       "explanation": "Les conditions KKT ajoutent multiplicateurs, faisabilité et complémentarité pour les inégalités."
     },
     {
-      "id": "MATH-011",
+      "id": "MAP-011",
       "track": "maths_appliquees",
       "topic": "Calcul matriciel",
       "prompt": "La norme spectrale d'une matrice correspond :",
@@ -619,7 +619,7 @@
       "explanation": "La norme induite 2 est la plus grande valeur singulière de la matrice."
     },
     {
-      "id": "MATH-012",
+      "id": "MAP-012",
       "track": "maths_appliquees",
       "topic": "Statistiques",
       "prompt": "Une p-valeur est :",
@@ -634,7 +634,7 @@
       "explanation": "La p-valeur est calculée sous l'hypothèse nulle et ne donne pas directement P(H0 vraie)."
     },
     {
-      "id": "MATH-013",
+      "id": "MAP-013",
       "track": "maths_appliquees",
       "topic": "Analyse numérique",
       "prompt": "La stabilité numérique d'un algorithme concerne notamment :",
@@ -649,7 +649,7 @@
       "explanation": "Un algorithme stable limite l'amplification des perturbations dues aux erreurs numériques."
     },
     {
-      "id": "ALGO-004",
+      "id": "ALG-004",
       "track": "algorithmique",
       "topic": "Tri",
       "prompt": "La complexité moyenne du tri rapide est :",
@@ -664,7 +664,7 @@
       "explanation": "Avec des pivots raisonnablement équilibrés en moyenne, quicksort effectue un travail Θ(n log n)."
     },
     {
-      "id": "ALGO-005",
+      "id": "ALG-005",
       "track": "algorithmique",
       "topic": "Structures",
       "prompt": "Une table de hachage offre en moyenne une recherche en :",
@@ -679,7 +679,7 @@
       "explanation": "Sous une fonction de hachage adaptée et un facteur de charge maîtrisé, l'accès moyen est constant."
     },
     {
-      "id": "ALGO-006",
+      "id": "ALG-006",
       "track": "algorithmique",
       "topic": "Graphes",
       "prompt": "Un parcours en largeur (BFS) trouve les plus courts chemins :",
@@ -694,7 +694,7 @@
       "explanation": "BFS explore par couches et minimise le nombre d'arêtes dans un graphe non pondéré."
     },
     {
-      "id": "ALGO-007",
+      "id": "ALG-007",
       "track": "algorithmique",
       "topic": "Arbres",
       "prompt": "Dans un tas binaire max, la racine contient :",
@@ -709,7 +709,7 @@
       "explanation": "La propriété de tas max impose que chaque parent soit supérieur ou égal à ses enfants."
     },
     {
-      "id": "ALGO-008",
+      "id": "ALG-008",
       "track": "algorithmique",
       "topic": "Complexité",
       "prompt": "Un algorithme en O(n²) devient, pour n doublé, approximativement :",
@@ -724,7 +724,7 @@
       "explanation": "Le terme dominant quadratique est multiplié par 2² lorsque la taille double."
     },
     {
-      "id": "ALGO-009",
+      "id": "ALG-009",
       "track": "algorithmique",
       "topic": "Récursivité",
       "prompt": "Une récursion correcte doit notamment comporter :",
@@ -739,7 +739,7 @@
       "explanation": "Le cas de base arrête la décomposition et évite une récursion infinie."
     },
     {
-      "id": "ALGO-010",
+      "id": "ALG-010",
       "track": "algorithmique",
       "topic": "Graphes",
       "prompt": "Une liste d'adjacence est particulièrement économe en espace pour :",
@@ -754,7 +754,7 @@
       "explanation": "Elle stocke les voisins existants, avec un espace proportionnel à V+E."
     },
     {
-      "id": "ALGO-011",
+      "id": "ALG-011",
       "track": "algorithmique",
       "topic": "Programmation",
       "prompt": "La mémoïsation consiste à :",
@@ -769,7 +769,7 @@
       "explanation": "La mémoïsation évite de recalculer un même sous-problème en conservant son résultat."
     },
     {
-      "id": "ALGO-012",
+      "id": "ALG-012",
       "track": "algorithmique",
       "topic": "Structures",
       "prompt": "Une pile respecte le principe :",
@@ -784,7 +784,7 @@
       "explanation": "Le dernier élément empilé est le premier dépilé."
     },
     {
-      "id": "ALGO-013",
+      "id": "ALG-013",
       "track": "algorithmique",
       "topic": "Algorithmes",
       "prompt": "La complexité amortie analyse :",
@@ -799,7 +799,7 @@
       "explanation": "Elle répartit le coût de certaines opérations coûteuses sur une séquence complète."
     },
     {
-      "id": "BASE-004",
+      "id": "BDD-004",
       "track": "bases_donnees",
       "topic": "SQL",
       "prompt": "Quelle clause filtre les groupes après agrégation ?",
@@ -814,7 +814,7 @@
       "explanation": "HAVING s'applique aux groupes formés par GROUP BY, contrairement à WHERE qui filtre les lignes avant agrégation."
     },
     {
-      "id": "BASE-005",
+      "id": "BDD-005",
       "track": "bases_donnees",
       "topic": "Transactions",
       "prompt": "L'isolation sérialisable vise à garantir un résultat équivalent :",
@@ -829,7 +829,7 @@
       "explanation": "La sérialisabilité garantit l'équivalence à une exécution séquentielle."
     },
     {
-      "id": "BASE-006",
+      "id": "BDD-006",
       "track": "bases_donnees",
       "topic": "Modélisation",
       "prompt": "Une clé étrangère sert principalement à :",
@@ -844,7 +844,7 @@
       "explanation": "La clé étrangère matérialise une contrainte référentielle."
     },
     {
-      "id": "BASE-007",
+      "id": "BDD-007",
       "track": "bases_donnees",
       "topic": "SQL",
       "prompt": "COUNT(*) retourne :",
@@ -859,7 +859,7 @@
       "explanation": "COUNT(*) compte les lignes, y compris celles contenant des valeurs NULL."
     },
     {
-      "id": "BASE-008",
+      "id": "BDD-008",
       "track": "bases_donnees",
       "topic": "Index",
       "prompt": "Un index supplémentaire peut pénaliser :",
@@ -874,7 +874,7 @@
       "explanation": "Les index doivent être maintenus lors des modifications, ce qui ajoute du coût d'écriture."
     },
     {
-      "id": "BASE-009",
+      "id": "BDD-009",
       "track": "bases_donnees",
       "topic": "Normalisation",
       "prompt": "Une dépendance partielle sur une clé composée est éliminée en :",
@@ -889,7 +889,7 @@
       "explanation": "La 2FN exige l'absence de dépendance d'un attribut non premier sur une partie propre d'une clé candidate."
     },
     {
-      "id": "BASE-010",
+      "id": "BDD-010",
       "track": "bases_donnees",
       "topic": "Transactions",
       "prompt": "Un journal WAL impose généralement que :",
@@ -904,7 +904,7 @@
       "explanation": "Write-ahead logging écrit les enregistrements du journal avant les pages modifiées."
     },
     {
-      "id": "BASE-011",
+      "id": "BDD-011",
       "track": "bases_donnees",
       "topic": "SQL",
       "prompt": "Une jointure LEFT JOIN conserve :",
@@ -919,7 +919,7 @@
       "explanation": "Les lignes de gauche sans correspondance sont conservées avec des colonnes droites NULL."
     },
     {
-      "id": "BASE-012",
+      "id": "BDD-012",
       "track": "bases_donnees",
       "topic": "Conception",
       "prompt": "La décomposition sans perte garantit :",
@@ -934,7 +934,7 @@
       "explanation": "Une décomposition sans perte ne crée pas de tuples parasites lors de la recomposition."
     },
     {
-      "id": "BASE-013",
+      "id": "BDD-013",
       "track": "bases_donnees",
       "topic": "Bases distribuées",
       "prompt": "La réplication synchrone privilégie généralement :",
@@ -949,7 +949,7 @@
       "explanation": "La confirmation attend la synchronisation requise, ce qui renforce la cohérence mais peut augmenter la latence."
     },
     {
-      "id": "RESE-004",
+      "id": "RES-004",
       "track": "reseaux",
       "topic": "Adressage",
       "prompt": "Combien de bits comporte une adresse IPv6 ?",
@@ -964,7 +964,7 @@
       "explanation": "IPv6 utilise des adresses de 128 bits, contre 32 bits pour IPv4."
     },
     {
-      "id": "RESE-005",
+      "id": "RES-005",
       "track": "reseaux",
       "topic": "Transport",
       "prompt": "UDP se distingue de TCP notamment par :",
@@ -979,7 +979,7 @@
       "explanation": "UDP est un protocole sans connexion et ne garantit ni livraison ni ordre."
     },
     {
-      "id": "RESE-006",
+      "id": "RES-006",
       "track": "reseaux",
       "topic": "DNS",
       "prompt": "Le rôle principal du DNS est de :",
@@ -994,7 +994,7 @@
       "explanation": "Le DNS associe des noms de domaine à des enregistrements, notamment A et AAAA."
     },
     {
-      "id": "RESE-007",
+      "id": "RES-007",
       "track": "reseaux",
       "topic": "Ethernet",
       "prompt": "Un commutateur Ethernet apprend ses tables à partir :",
@@ -1009,7 +1009,7 @@
       "explanation": "Le switch associe l'adresse MAC source au port d'arrivée de la trame."
     },
     {
-      "id": "RESE-008",
+      "id": "RES-008",
       "track": "reseaux",
       "topic": "Sécurité",
       "prompt": "TLS sert principalement à fournir :",
@@ -1024,7 +1024,7 @@
       "explanation": "TLS protège les échanges applicatifs par chiffrement et mécanismes d'authentification/intégrité."
     },
     {
-      "id": "RESE-009",
+      "id": "RES-009",
       "track": "reseaux",
       "topic": "Routage",
       "prompt": "BGP est principalement un protocole de routage :",
@@ -1039,7 +1039,7 @@
       "explanation": "BGP échange des routes entre systèmes autonomes et utilise des attributs de chemin."
     },
     {
-      "id": "RESE-010",
+      "id": "RES-010",
       "track": "reseaux",
       "topic": "Réseaux",
       "prompt": "Le MTU désigne :",
@@ -1054,7 +1054,7 @@
       "explanation": "Le MTU limite la taille des unités de données transmises sur un lien."
     },
     {
-      "id": "RESE-011",
+      "id": "RES-011",
       "track": "reseaux",
       "topic": "Wi-Fi",
       "prompt": "CSMA/CA est utilisé pour :",
@@ -1069,7 +1069,7 @@
       "explanation": "Le Wi-Fi utilise l'évitement de collision car la détection de collision est difficile en radio."
     },
     {
-      "id": "RESE-012",
+      "id": "RES-012",
       "track": "reseaux",
       "topic": "Sécurité",
       "prompt": "Un pare-feu à états suit notamment :",
@@ -1084,7 +1084,7 @@
       "explanation": "Un firewall stateful tient compte du contexte et de l'état des sessions réseau."
     },
     {
-      "id": "RESE-013",
+      "id": "RES-013",
       "track": "reseaux",
       "topic": "Qualité de service",
       "prompt": "La gigue réseau correspond à :",
@@ -1099,7 +1099,7 @@
       "explanation": "La gigue mesure la variation temporelle des délais, importante pour la voix et la vidéo."
     },
     {
-      "id": "GENI-004",
+      "id": "GEN-004",
       "track": "genie_logiciel",
       "topic": "Agilité",
       "prompt": "Dans Scrum, le Product Backlog est :",
@@ -1114,7 +1114,7 @@
       "explanation": "Le Product Backlog est la source ordonnée des travaux à réaliser pour améliorer le produit."
     },
     {
-      "id": "GENI-005",
+      "id": "GEN-005",
       "track": "genie_logiciel",
       "topic": "Qualité",
       "prompt": "La dette technique désigne :",
@@ -1129,7 +1129,7 @@
       "explanation": "La dette technique peut accélérer à court terme mais augmente les coûts de maintenance et d'évolution."
     },
     {
-      "id": "GENI-006",
+      "id": "GEN-006",
       "track": "genie_logiciel",
       "topic": "Tests",
       "prompt": "Un test de régression vérifie que :",
@@ -1144,7 +1144,7 @@
       "explanation": "Les tests de régression rejouent des vérifications après modification du logiciel."
     },
     {
-      "id": "GENI-007",
+      "id": "GEN-007",
       "track": "genie_logiciel",
       "topic": "UML",
       "prompt": "Un diagramme de cas d'utilisation décrit :",
@@ -1159,7 +1159,7 @@
       "explanation": "Il représente les acteurs et les fonctionnalités offertes par le système."
     },
     {
-      "id": "GENI-008",
+      "id": "GEN-008",
       "track": "genie_logiciel",
       "topic": "Architecture",
       "prompt": "Une architecture en couches vise notamment à :",
@@ -1174,7 +1174,7 @@
       "explanation": "La séparation en couches limite le couplage et clarifie les responsabilités."
     },
     {
-      "id": "GENI-009",
+      "id": "GEN-009",
       "track": "genie_logiciel",
       "topic": "Maintenance",
       "prompt": "La maintenabilité mesure la facilité :",
@@ -1189,7 +1189,7 @@
       "explanation": "La maintenabilité concerne l'effort nécessaire pour comprendre et modifier le système."
     },
     {
-      "id": "GENI-010",
+      "id": "GEN-010",
       "track": "genie_logiciel",
       "topic": "Conception",
       "prompt": "Le patron Observer permet :",
@@ -1204,7 +1204,7 @@
       "explanation": "Observer définit une dépendance un-à-plusieurs pour diffuser automatiquement les changements."
     },
     {
-      "id": "GENI-011",
+      "id": "GEN-011",
       "track": "genie_logiciel",
       "topic": "DevOps",
       "prompt": "L'intégration continue consiste à :",
@@ -1219,7 +1219,7 @@
       "explanation": "La CI automatise construction et tests à chaque intégration pour détecter tôt les défauts."
     },
     {
-      "id": "GENI-012",
+      "id": "GEN-012",
       "track": "genie_logiciel",
       "topic": "Exigences",
       "prompt": "Une exigence vérifiable doit être :",
@@ -1234,7 +1234,7 @@
       "explanation": "Des critères observables permettent de déterminer objectivement si l'exigence est satisfaite."
     },
     {
-      "id": "GENI-013",
+      "id": "GEN-013",
       "track": "genie_logiciel",
       "topic": "Conception",
       "prompt": "Le couplage faible est généralement recherché car il :",
@@ -1249,7 +1249,7 @@
       "explanation": "Des composants faiblement couplés peuvent évoluer avec moins d'effets en cascade."
     },
     {
-      "id": "SYST-004",
+      "id": "SYS-004",
       "track": "systemes",
       "topic": "Ordonnancement",
       "prompt": "L'algorithme Round Robin attribue :",
@@ -1264,7 +1264,7 @@
       "explanation": "Round Robin partage le processeur en tranches de temps successives."
     },
     {
-      "id": "SYST-005",
+      "id": "SYS-005",
       "track": "systemes",
       "topic": "Mémoire",
       "prompt": "Un défaut de page survient lorsque :",
@@ -1279,7 +1279,7 @@
       "explanation": "Le système doit alors charger la page ou traiter l'accès invalide."
     },
     {
-      "id": "SYST-006",
+      "id": "SYS-006",
       "track": "systemes",
       "topic": "Synchronisation",
       "prompt": "Une section critique est :",
@@ -1294,7 +1294,7 @@
       "explanation": "L'accès concurrent à une section critique doit être synchronisé pour éviter les courses."
     },
     {
-      "id": "SYST-007",
+      "id": "SYS-007",
       "track": "systemes",
       "topic": "Systèmes",
       "prompt": "Le mode noyau permet notamment :",
@@ -1309,7 +1309,7 @@
       "explanation": "Le noyau dispose de privilèges nécessaires à la gestion des périphériques et de la mémoire."
     },
     {
-      "id": "SYST-008",
+      "id": "SYS-008",
       "track": "systemes",
       "topic": "Fichiers",
       "prompt": "Un inode Unix stocke principalement :",
@@ -1324,7 +1324,7 @@
       "explanation": "Le nom est porté par une entrée de répertoire ; l'inode décrit le fichier et ses blocs."
     },
     {
-      "id": "SYST-009",
+      "id": "SYS-009",
       "track": "systemes",
       "topic": "Virtualisation",
       "prompt": "Un hyperviseur de type 1 s'exécute :",
@@ -1339,7 +1339,7 @@
       "explanation": "Le type 1 est dit bare-metal et s'exécute directement sur la plateforme matérielle."
     },
     {
-      "id": "SYST-010",
+      "id": "SYS-010",
       "track": "systemes",
       "topic": "Concurrence",
       "prompt": "Une condition de course apparaît lorsque :",
@@ -1354,7 +1354,7 @@
       "explanation": "Une race condition survient lorsque l'ordonnancement concurrent influence le résultat."
     },
     {
-      "id": "SYST-011",
+      "id": "SYS-011",
       "track": "systemes",
       "topic": "Mémoire",
       "prompt": "Le principe de localité temporelle signifie que :",
@@ -1369,7 +1369,7 @@
       "explanation": "La localité temporelle justifie l'efficacité des caches et de certaines politiques de remplacement."
     },
     {
-      "id": "SYST-012",
+      "id": "SYS-012",
       "track": "systemes",
       "topic": "Ordonnancement",
       "prompt": "Un ordonnanceur préemptif peut :",
@@ -1384,7 +1384,7 @@
       "explanation": "La préemption permet de reprendre le CPU à un processus selon les règles d'ordonnancement."
     },
     {
-      "id": "SYST-013",
+      "id": "SYS-013",
       "track": "systemes",
       "topic": "Systèmes distribués",
       "prompt": "La tolérance aux pannes vise à :",
@@ -1399,7 +1399,7 @@
       "explanation": "Un système tolérant aux pannes continue à fournir un service défini malgré des défaillances prévues."
     },
     {
-      "id": "BIOL-004",
+      "id": "BIO-004",
       "track": "biologie",
       "topic": "Génétique",
       "prompt": "La réplication de l'ADN est dite semi-conservative car :",
@@ -1414,7 +1414,7 @@
       "explanation": "Chaque ADN fils conserve un brin parental et comporte un brin néoformé."
     },
     {
-      "id": "BIOL-005",
+      "id": "BIO-005",
       "track": "biologie",
       "topic": "Cellule",
       "prompt": "Les ribosomes assurent principalement :",
@@ -1429,7 +1429,7 @@
       "explanation": "Les ribosomes décodent les codons de l'ARNm pour assembler les acides aminés."
     },
     {
-      "id": "BIOL-006",
+      "id": "BIO-006",
       "track": "biologie",
       "topic": "Génétique",
       "prompt": "Un allèle est :",
@@ -1444,7 +1444,7 @@
       "explanation": "Les allèles sont des variantes de séquence d'un gène ou locus."
     },
     {
-      "id": "BIOL-007",
+      "id": "BIO-007",
       "track": "biologie",
       "topic": "Écologie",
       "prompt": "Dans une chaîne trophique, les producteurs primaires sont généralement :",
@@ -1459,7 +1459,7 @@
       "explanation": "Les producteurs convertissent une source d'énergie en matière organique."
     },
     {
-      "id": "BIOL-008",
+      "id": "BIO-008",
       "track": "biologie",
       "topic": "Immunologie",
       "prompt": "Les lymphocytes B différenciés en plasmocytes sécrètent :",
@@ -1474,7 +1474,7 @@
       "explanation": "Les plasmocytes sont spécialisés dans la production et la sécrétion d'immunoglobulines."
     },
     {
-      "id": "BIOL-009",
+      "id": "BIO-009",
       "track": "biologie",
       "topic": "Métabolisme",
       "prompt": "La glycolyse se déroule dans :",
@@ -1489,7 +1489,7 @@
       "explanation": "La glycolyse transforme le glucose en pyruvate dans le cytosol."
     },
     {
-      "id": "BIOL-010",
+      "id": "BIO-010",
       "track": "biologie",
       "topic": "Microbiologie",
       "prompt": "Les bactéries Gram positives possèdent typiquement :",
@@ -1504,7 +1504,7 @@
       "explanation": "La paroi des Gram positives est riche en peptidoglycane et retient le violet de cristal."
     },
     {
-      "id": "BIOL-011",
+      "id": "BIO-011",
       "track": "biologie",
       "topic": "Biologie moléculaire",
       "prompt": "La PCR nécessite notamment :",
@@ -1519,7 +1519,7 @@
       "explanation": "La PCR amplifie une région d'ADN par cycles thermiques avec amorces et polymérase thermostable."
     },
     {
-      "id": "BIOL-012",
+      "id": "BIO-012",
       "track": "biologie",
       "topic": "Génétique",
       "prompt": "La méiose produit généralement :",
@@ -1534,7 +1534,7 @@
       "explanation": "La méiose comporte deux divisions et réduit de moitié le nombre de chromosomes."
     },
     {
-      "id": "BIOL-013",
+      "id": "BIO-013",
       "track": "biologie",
       "topic": "Physiologie",
       "prompt": "L'hémoglobine assure principalement :",
@@ -1549,7 +1549,7 @@
       "explanation": "L'hémoglobine des globules rouges fixe et transporte l'oxygène."
     },
     {
-      "id": "CHIM-004",
+      "id": "CHI-004",
       "track": "chimie",
       "topic": "Structure atomique",
       "prompt": "Le numéro atomique Z correspond au nombre de :",
@@ -1564,7 +1564,7 @@
       "explanation": "Le nombre de protons définit l'élément chimique."
     },
     {
-      "id": "CHIM-005",
+      "id": "CHI-005",
       "track": "chimie",
       "topic": "Liaisons",
       "prompt": "Une liaison covalente résulte principalement :",
@@ -1579,7 +1579,7 @@
       "explanation": "Les atomes mettent en commun une ou plusieurs paires électroniques."
     },
     {
-      "id": "CHIM-006",
+      "id": "CHI-006",
       "track": "chimie",
       "topic": "Thermochimie",
       "prompt": "Une réaction exothermique à pression constante présente généralement :",
@@ -1594,7 +1594,7 @@
       "explanation": "Une réaction exothermique libère de la chaleur et son enthalpie de réaction est négative."
     },
     {
-      "id": "CHIM-007",
+      "id": "CHI-007",
       "track": "chimie",
       "topic": "Solutions",
       "prompt": "La molarité correspond au nombre de moles de soluté par :",
@@ -1609,7 +1609,7 @@
       "explanation": "La concentration molaire s'exprime en mol·L⁻¹ de solution."
     },
     {
-      "id": "CHIM-008",
+      "id": "CHI-008",
       "track": "chimie",
       "topic": "Oxydoréduction",
       "prompt": "Une oxydation correspond à :",
@@ -1624,7 +1624,7 @@
       "explanation": "L'oxydation est une perte d'électrons, tandis que la réduction est un gain."
     },
     {
-      "id": "CHIM-009",
+      "id": "CHI-009",
       "track": "chimie",
       "topic": "Chimie organique",
       "prompt": "Un alcène contient au moins :",
@@ -1639,7 +1639,7 @@
       "explanation": "Les alcènes sont des hydrocarbures insaturés possédant une double liaison carbone-carbone."
     },
     {
-      "id": "CHIM-010",
+      "id": "CHI-010",
       "track": "chimie",
       "topic": "Équilibre",
       "prompt": "Un catalyseur modifie :",
@@ -1654,7 +1654,7 @@
       "explanation": "Le catalyseur accélère les voies directe et inverse sans changer K ni l'équilibre."
     },
     {
-      "id": "CHIM-011",
+      "id": "CHI-011",
       "track": "chimie",
       "topic": "Acide-base",
       "prompt": "Un tampon résiste aux variations de pH lors de l'ajout modéré :",
@@ -1669,7 +1669,7 @@
       "explanation": "Un tampon contient un couple acide faible/base conjuguée capable de neutraliser les ajouts."
     },
     {
-      "id": "CHIM-012",
+      "id": "CHI-012",
       "track": "chimie",
       "topic": "Cinétique",
       "prompt": "La vitesse d'une réaction chimique dépend notamment :",
@@ -1684,7 +1684,7 @@
       "explanation": "La loi de vitesse relie la vitesse aux concentrations et la constante dépend notamment de T."
     },
     {
-      "id": "CHIM-013",
+      "id": "CHI-013",
       "track": "chimie",
       "topic": "Chimie",
       "prompt": "La spectroscopie IR renseigne surtout sur :",
@@ -1699,7 +1699,7 @@
       "explanation": "Les bandes IR correspondent à des modes vibrationnels des liaisons et groupes fonctionnels."
     },
     {
-      "id": "PHYS-004",
+      "id": "PHY-004",
       "track": "physique",
       "topic": "Mécanique",
       "prompt": "Le travail d'une force constante est le produit scalaire :",
@@ -1714,7 +1714,7 @@
       "explanation": "Le travail vaut W=F·Δr et dépend de la composante de la force dans le déplacement."
     },
     {
-      "id": "PHYS-005",
+      "id": "PHY-005",
       "track": "physique",
       "topic": "Ondes",
       "prompt": "La relation fondamentale d'une onde périodique est :",
@@ -1729,7 +1729,7 @@
       "explanation": "La vitesse de propagation est le produit de la longueur d'onde par la fréquence."
     },
     {
-      "id": "PHYS-006",
+      "id": "PHY-006",
       "track": "physique",
       "topic": "Électricité",
       "prompt": "La loi d'Ohm s'écrit :",
@@ -1744,7 +1744,7 @@
       "explanation": "Pour un conducteur ohmique à température constante, la tension est proportionnelle au courant."
     },
     {
-      "id": "PHYS-007",
+      "id": "PHY-007",
       "track": "physique",
       "topic": "Optique",
       "prompt": "La diffraction devient notable lorsque l'ouverture est :",
@@ -1759,7 +1759,7 @@
       "explanation": "La diffraction est importante lorsque la dimension caractéristique de l'ouverture est comparable à λ."
     },
     {
-      "id": "PHYS-008",
+      "id": "PHY-008",
       "track": "physique",
       "topic": "Thermodynamique",
       "prompt": "Le premier principe exprime la conservation :",
@@ -1774,7 +1774,7 @@
       "explanation": "La variation d'énergie interne est liée aux échanges de chaleur et de travail."
     },
     {
-      "id": "PHYS-009",
+      "id": "PHY-009",
       "track": "physique",
       "topic": "Magnétisme",
       "prompt": "La force magnétique sur une charge en mouvement est perpendiculaire :",
@@ -1789,7 +1789,7 @@
       "explanation": "La force de Lorentz magnétique q(v×B) est orthogonale à v et à B."
     },
     {
-      "id": "PHYS-010",
+      "id": "PHY-010",
       "track": "physique",
       "topic": "Relativité",
       "prompt": "La vitesse de la lumière dans le vide est :",
@@ -1804,7 +1804,7 @@
       "explanation": "L'invariance de c dans le vide est un postulat fondamental de la relativité restreinte."
     },
     {
-      "id": "PHYS-011",
+      "id": "PHY-011",
       "track": "physique",
       "topic": "Quantique",
       "prompt": "Le principe d'incertitude de Heisenberg relie notamment :",
@@ -1819,7 +1819,7 @@
       "explanation": "Le produit des incertitudes Δx et Δp est borné inférieurement par ħ/2."
     },
     {
-      "id": "PHYS-012",
+      "id": "PHY-012",
       "track": "physique",
       "topic": "Électricité",
       "prompt": "Dans un circuit série, le courant est :",
@@ -1834,7 +1834,7 @@
       "explanation": "Un circuit série offre un seul chemin au courant."
     },
     {
-      "id": "PHYS-013",
+      "id": "PHY-013",
       "track": "physique",
       "topic": "Mécanique",
       "prompt": "La puissance instantanée d'une force est :",
@@ -1849,7 +1849,7 @@
       "explanation": "La puissance mécanique instantanée vaut P=F·v."
     },
     {
-      "id": "MATH-004",
+      "id": "MAT-004",
       "track": "maths",
       "topic": "Arithmétique",
       "prompt": "Un nombre premier possède exactement :",
@@ -1864,7 +1864,7 @@
       "explanation": "Un nombre premier supérieur à 1 a pour seuls diviseurs positifs 1 et lui-même."
     },
     {
-      "id": "MATH-005",
+      "id": "MAT-005",
       "track": "maths",
       "topic": "Fonctions",
       "prompt": "Une fonction continue sur un segment fermé et borné :",
@@ -1879,7 +1879,7 @@
       "explanation": "Le théorème des bornes atteintes garantit l'existence d'un minimum et d'un maximum."
     },
     {
-      "id": "MATH-006",
+      "id": "MAT-006",
       "track": "maths",
       "topic": "Suites",
       "prompt": "Une suite croissante et majorée dans R est :",
@@ -1894,7 +1894,7 @@
       "explanation": "Le théorème de convergence monotone assure la convergence d'une suite monotone bornée."
     },
     {
-      "id": "MATH-007",
+      "id": "MAT-007",
       "track": "maths",
       "topic": "Matrices",
       "prompt": "Le déterminant d'un produit AB vaut :",
@@ -1909,7 +1909,7 @@
       "explanation": "Le déterminant est multiplicatif pour les matrices carrées de même dimension."
     },
     {
-      "id": "MATH-008",
+      "id": "MAT-008",
       "track": "maths",
       "topic": "Intégration",
       "prompt": "La dérivée d'une primitive F de f est :",
@@ -1924,7 +1924,7 @@
       "explanation": "Par définition d'une primitive, F'=f sur l'intervalle considéré."
     },
     {
-      "id": "MATH-009",
+      "id": "MAT-009",
       "track": "maths",
       "topic": "Géométrie",
       "prompt": "La somme des angles intérieurs d'un triangle euclidien vaut :",
@@ -1939,7 +1939,7 @@
       "explanation": "Dans la géométrie euclidienne plane, la somme des angles d'un triangle est π radians."
     },
     {
-      "id": "MATH-010",
+      "id": "MAT-010",
       "track": "maths",
       "topic": "Logique",
       "prompt": "La contraposée de P⇒Q est :",
@@ -1954,7 +1954,7 @@
       "explanation": "Une implication et sa contraposée sont logiquement équivalentes."
     },
     {
-      "id": "MATH-011",
+      "id": "MAT-011",
       "track": "maths",
       "topic": "Dénombrement",
       "prompt": "Le nombre de permutations de n objets distincts est :",
@@ -1969,7 +1969,7 @@
       "explanation": "Chaque arrangement ordonné des n objets correspond à l'une des n! permutations."
     },
     {
-      "id": "MATH-012",
+      "id": "MAT-012",
       "track": "maths",
       "topic": "Analyse",
       "prompt": "Une fonction dérivable est nécessairement :",
@@ -1984,7 +1984,7 @@
       "explanation": "La dérivabilité implique la continuité au point, mais pas nécessairement les autres propriétés."
     },
     {
-      "id": "MATH-013",
+      "id": "MAT-013",
       "track": "maths",
       "topic": "Probabilités",
       "prompt": "La probabilité de l'événement contraire de A vaut :",
@@ -1999,7 +1999,7 @@
       "explanation": "A et son complémentaire forment une partition de l'univers."
     },
     {
-      "id": "ELEC-004",
+      "id": "ELE-004",
       "track": "electronique",
       "topic": "Composants",
       "prompt": "Un transistor bipolaire possède :",
@@ -2014,7 +2014,7 @@
       "explanation": "Le BJT comporte trois régions dopées et deux jonctions PN."
     },
     {
-      "id": "ELEC-005",
+      "id": "ELE-005",
       "track": "electronique",
       "topic": "Circuits",
       "prompt": "La constante de temps d'un circuit RC série vaut :",
@@ -2029,7 +2029,7 @@
       "explanation": "Le produit résistance-capacité détermine la constante de temps en secondes."
     },
     {
-      "id": "ELEC-006",
+      "id": "ELE-006",
       "track": "electronique",
       "topic": "Amplification",
       "prompt": "Le gain en tension en décibels est :",
@@ -2044,7 +2044,7 @@
       "explanation": "Pour un rapport d'amplitude de tension, le gain en dB utilise 20 log10."
     },
     {
-      "id": "ELEC-007",
+      "id": "ELE-007",
       "track": "electronique",
       "topic": "Numérique",
       "prompt": "Une porte NAND est :",
@@ -2059,7 +2059,7 @@
       "explanation": "La sortie NAND vaut zéro uniquement lorsque toutes les entrées valent un."
     },
     {
-      "id": "ELEC-008",
+      "id": "ELE-008",
       "track": "electronique",
       "topic": "Échantillonnage",
       "prompt": "Le théorème de Nyquist-Shannon impose une fréquence d'échantillonnage supérieure à :",
@@ -2074,7 +2074,7 @@
       "explanation": "Pour reconstruire idéalement un signal limité à fmax, fs doit dépasser 2 fmax."
     },
     {
-      "id": "ELEC-009",
+      "id": "ELE-009",
       "track": "electronique",
       "topic": "Mesures",
       "prompt": "L'impédance électrique s'exprime en :",
@@ -2089,7 +2089,7 @@
       "explanation": "L'impédance généralise la résistance en régime sinusoïdal et s'exprime en ohms."
     },
     {
-      "id": "ELEC-010",
+      "id": "ELE-010",
       "track": "electronique",
       "topic": "Convertisseurs",
       "prompt": "Un convertisseur analogique-numérique réalise :",
@@ -2104,7 +2104,7 @@
       "explanation": "Un CAN transforme un signal analogique en représentation numérique discrète."
     },
     {
-      "id": "ELEC-011",
+      "id": "ELE-011",
       "track": "electronique",
       "topic": "Électronique",
       "prompt": "Une diode Zener est souvent utilisée en :",
@@ -2119,7 +2119,7 @@
       "explanation": "En régime Zener, elle maintient une tension approximativement stable dans sa zone spécifiée."
     },
     {
-      "id": "ELEC-012",
+      "id": "ELE-012",
       "track": "electronique",
       "topic": "Filtres",
       "prompt": "Un filtre passe-bas idéal laisse passer :",
@@ -2134,7 +2134,7 @@
       "explanation": "Un passe-bas atténue les fréquences au-dessus de sa bande passante."
     },
     {
-      "id": "ELEC-013",
+      "id": "ELE-013",
       "track": "electronique",
       "topic": "Logique",
       "prompt": "Une bascule JK avec J=K=1 au front actif :",
