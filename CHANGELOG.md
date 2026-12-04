@@ -1,5 +1,17 @@
 # Journal des versions
 
+## 0.8.0 — 4 décembre 2026
+
+- Finalisation du parcours de création de compte candidat avec Supabase Auth.
+- Gestion du retour de confirmation d'e-mail et détection de session dans l'URL.
+- Messages d'état plus précis pour inscription, connexion et synchronisation.
+- Ajout de la récupération et de la modification du mot de passe.
+- Synchronisation et restauration avec gestion explicite des erreurs RLS/table.
+- Conservation du mode libre, de l'historique local et de l'URL GitHub Pages.
+- Guide AUTH_SETUP.md actualisé avec les URL de redirection exactes et le dépannage.
+
+Important : la configuration Supabase côté tableau de bord (URL autorisée, fournisseur Email et exécution du schéma SQL) doit être vérifiée dans le projet réel. Le déploiement GitHub ne peut pas modifier ces paramètres Supabase à distance.
+
 ## 0.7.0 — 3 décembre 2026
 
 - Interface de création de compte et de connexion par e-mail.
