@@ -1,43 +1,75 @@
-# Configuration des comptes — Doctorat IA Expert 0.7.0
+# Configuration des comptes — Doctorat IA Expert 0.8.0
 
-## Important
+## Projet Supabase déjà associé
 
-La version 0.7.0 conserve le mode libre. Les comptes en ligne et la synchronisation ne deviennent actifs qu'après configuration d'un projet Supabase. Aucun compte ni serveur n'est créé automatiquement par GitHub Pages.
+- Project URL : `https://qrnxtotodxewqlfglxqb.supabase.co`
+- Clé publique : publishable key (intégrée à la page web)
 
-## 1. Créer le projet Supabase
+La clé publishable peut être exposée dans le navigateur. **Ne jamais utiliser une clé `service_role` ou `secret` dans GitHub Pages.**
 
-1. Crée un projet sur https://supabase.com/.
-2. Dans **Project Settings → API**, récupère l'URL du projet et la clé publique **anon / publishable**.
-3. N'utilise jamais la clé **service_role / secret** dans le navigateur.
+## 1. Vérifier l'authentification par e-mail
 
-## 2. Créer la table protégée
+Dans le tableau de bord Supabase :
 
-Dans **SQL Editor** de Supabase, exécute le contenu de [supabase/schema.sql](./supabase/schema.sql). La table utilise Row Level Security : un utilisateur ne peut lire ou modifier que la ligne dont le user_id correspond à son propre identifiant Auth.
+1. Ouvrir **Authentication → Providers → Email** et vérifier que le fournisseur Email est activé.
+2. Choisir si la confirmation d'adresse e-mail est obligatoire. Elle est recommandée.
+3. Dans **Authentication → URL Configuration** :
+   - définir le **Site URL** sur `https://guermoucheamin-cloud.github.io/doctorat-ia-expert/`
+   - ajouter cette même adresse dans **Redirect URLs**.
+4. Vérifier que le modèle d'e-mail de confirmation utilise le lien Supabase prévu, généralement `{{ .ConfirmationURL }}`.
 
-## 3. Relier le site
+Le lien de confirmation doit revenir sur la page GitHub Pages du projet. Le site traite ensuite la session renvoyée par Supabase.
 
-Dans `index.html`, remplace les deux chaînes vides situées près du début du script :
+## 2. Vérifier la table et la sécurité RLS
 
-- `SUPABASE_URL` : URL de ton projet.
-- `SUPABASE_ANON_KEY` : clé publique anon/publishable.
+Dans **SQL Editor**, exécuter le contenu de [supabase/schema.sql](./supabase/schema.sql) si cela n'a pas déjà été fait.
 
-Enregistre puis publie les changements sur GitHub Pages. La bibliothèque Supabase JS v2 est chargée depuis jsDelivr.
+La table `public.candidate_progress` contient une ligne par compte Auth. Les politiques Row Level Security limitent la lecture, l'insertion et la modification à la ligne dont `user_id = auth.uid()`.
 
-## 4. Utilisation
+Ne désactivez pas RLS. Ne donnez jamais accès à la table au rôle `anon`.
 
-1. Ouvre la page web et crée un compte avec une adresse e-mail et un mot de passe d'au moins 8 caractères.
-2. Confirme l'adresse e-mail si la confirmation est activée dans Supabase.
-3. Connecte-toi.
-4. Choisis **Synchroniser ma progression** pour envoyer les données locales au compte.
-5. Sur un autre appareil, connecte-toi au même compte et choisis **Restaurer depuis le cloud**.
+## 3. Créer et confirmer un compte
 
-La restauration remplace les données locales après confirmation. Pour éviter d'écraser une sauvegarde plus récente, synchronise depuis l'appareil qui contient les données à conserver.
+1. Ouvrir [Doctorat IA Expert](https://guermoucheamin-cloud.github.io/doctorat-ia-expert/).
+2. Saisir une adresse e-mail et un mot de passe d'au moins 8 caractères.
+3. Cliquer sur **Créer un compte**.
+4. Ouvrir le message reçu et cliquer sur le lien de confirmation.
+5. Vérifier le retour vers l'application. Si Supabase exige une connexion après confirmation, saisir à nouveau l'e-mail et le mot de passe puis cliquer sur **Se connecter**.
+
+La version 0.8.0 active la détection de session dans l'URL de retour et affiche un message explicite en cas d'erreur de redirection.
+
+## 4. Connexion et récupération du mot de passe
+
+- **Se connecter** : authentification par e-mail et mot de passe avec Supabase Auth.
+- **Mot de passe oublié ?** : saisir l'adresse e-mail puis demander un lien de récupération.
+- À l'ouverture du lien, saisir un nouveau mot de passe (8 caractères minimum) dans le panneau qui apparaît.
+
+## 5. Synchroniser les résultats
+
+- Sur l'appareil contenant les résultats à conserver, se connecter puis choisir **Synchroniser ma progression**.
+- Sur un autre appareil, se connecter au même compte et choisir **Restaurer depuis le cloud**.
+- La restauration remplace les données locales après confirmation.
+
+La synchronisation est manuelle et la restauration ne fusionne pas deux historiques. Avant une restauration, synchronisez d'abord l'appareil qui contient la version la plus récente des résultats.
+
+## 6. Dépannage « non connecté » après confirmation
+
+Vérifier dans Supabase **Authentication → URL Configuration** que l'adresse suivante est autorisée exactement :
+
+`https://guermoucheamin-cloud.github.io/doctorat-ia-expert/`
+
+Puis vérifier :
+- que le lien d'e-mail n'est pas expiré ou déjà utilisé ;
+- que le fournisseur Email est activé ;
+- que la page se charge en HTTPS ;
+- que le navigateur autorise l'accès à Internet et au CDN jsDelivr.
+
+Après confirmation, si le site affiche encore « Non connecté », saisir l'adresse et le mot de passe sur la page puis cliquer sur **Se connecter**. La confirmation d'adresse et l'ouverture d'une session sont deux étapes distinctes selon les paramètres du projet.
 
 ## Sécurité et limites
 
-- Les mots de passe sont gérés par Supabase Auth, jamais enregistrés dans le stockage local de cette application.
-- La clé publique anon/publishable est destinée à être exposée au navigateur ; la sécurité des données repose sur les politiques RLS du schéma SQL.
-- Ne désactive pas RLS et ne publie jamais une clé service_role.
-- La synchronisation est manuelle dans cette version ; elle ne fusionne pas automatiquement des historiques concurrents.
-- Le profil local v0.6.0 reste conservé sur l'appareil. La première synchronisation envoie son contenu au compte connecté.
-- Les données d'un compte sont stockées chez le fournisseur Supabase choisi par l'administrateur du projet.
+- Les mots de passe sont gérés par Supabase Auth ; ils ne sont pas stockés dans le navigateur par cette application.
+- La clé publishable n'est pas un secret. La protection des données dépend des politiques RLS.
+- La progression locale existante est conservée. La première synchronisation envoie son contenu au compte connecté.
+- La synchronisation est manuelle ; il n'y a pas de fusion automatique entre appareils.
+- Les mots de passe et les paramètres Auth sont administrés dans Supabase, pas dans GitHub Pages.
