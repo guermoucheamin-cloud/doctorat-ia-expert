@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "language": "fr",
+  "title": "Banque complémentaire — disciplines scientifiques et informatiques",
+  "questions": [
+    {
+      "id": "MA-001",
+      "track": "maths_appliquees",
+      "topic": "Algèbre numérique",
+      "prompt": "Pour résoudre Ax=b par factorisation de Cholesky, quelle propriété de A est requise ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "A est symétrique définie positive",
+        "B": "A est nécessairement diagonale",
+        "C": "A est antisymétrique",
+        "D": "A est de rang nul"
+      },
+      "answer": "A",
+      "explanation": "La factorisation A=LLᵀ avec L triangulaire réelle est garantie lorsque A est symétrique définie positive."
+    },
+    {
+      "id": "MA-002",
+      "track": "maths_appliquees",
+      "topic": "Probabilités",
+      "prompt": "Si X et Y sont indépendantes et de variances finies, Var(X+Y) vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Var(X)+Var(Y)",
+        "B": "Var(X)-Var(Y)",
+        "C": "Var(X)Var(Y)",
+        "D": "Var(X)+Var(Y)+2"
+      },
+      "answer": "B",
+      "explanation": "L'indépendance implique Cov(X,Y)=0 ; le terme croisé disparaît dans la variance de la somme."
+    },
+    {
+      "id": "MA-003",
+      "track": "maths_appliquees",
+      "topic": "Analyse numérique",
+      "prompt": "Quel est l'ordre de convergence local de la méthode de Newton près d'une racine simple, sous hypothèses régulières ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Linéaire",
+        "B": "Cubique systématiquement",
+        "C": "Quadratique",
+        "D": "Aucun ordre garanti"
+      },
+      "answer": "C",
+      "explanation": "La méthode de Newton converge localement quadratiquement si la dérivée ne s'annule pas à la racine et si les hypothèses de régularité sont satisfaites."
+    },
+    {
+      "id": "ALG-001",
+      "track": "algorithmique",
+      "topic": "Complexité",
+      "prompt": "La recherche d'un élément dans un arbre binaire de recherche équilibré est en moyenne/au pire :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(1)",
+        "B": "O(log n)",
+        "C": "O(n²)",
+        "D": "O(2ⁿ)"
+      },
+      "answer": "B",
+      "explanation": "Un arbre équilibré a une hauteur Θ(log n), et la recherche suit un chemin de cette hauteur."
+    },
+    {
+      "id": "ALG-002",
+      "track": "algorithmique",
+      "topic": "Graphes",
+      "prompt": "Une file de priorité binaire permet classiquement d'extraire le minimum en :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(log n)",
+        "B": "O(1) garanti",
+        "C": "O(n)",
+        "D": "O(n log n)"
+      },
+      "answer": "A",
+      "explanation": "La suppression de la racine impose de rétablir la propriété de tas, opération logarithmique."
+    },
+    {
+      "id": "ALG-003",
+      "track": "algorithmique",
+      "topic": "Programmation dynamique",
+      "prompt": "La programmation dynamique est particulièrement adaptée lorsque le problème présente :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des sous-problèmes qui se recouvrent et une sous-structure optimale",
+        "B": "Uniquement des entrées triées",
+        "C": "Une solution forcément gloutonne",
+        "D": "Aucune dépendance entre sous-problèmes"
+      },
+      "answer": "D",
+      "explanation": "La mémorisation des sous-problèmes récurrents évite de recalculer plusieurs fois les mêmes états."
+    },
+    {
+      "id": "BD-001",
+      "track": "bases_donnees",
+      "topic": "Normalisation",
+      "prompt": "Une relation est en troisième forme normale si, pour toute dépendance fonctionnelle non triviale X→A :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "X est toujours une clé étrangère",
+        "B": "A est toujours une clé primaire",
+        "C": "X est une super-clé ou A est attribut premier",
+        "D": "La relation contient exactement trois colonnes"
+      },
+      "answer": "C",
+      "explanation": "La 3FN autorise une dépendance si le déterminant est super-clé ou si l'attribut dépendant est premier."
+    },
+    {
+      "id": "BD-002",
+      "track": "bases_donnees",
+      "topic": "Transactions",
+      "prompt": "Quelle propriété ACID garantit qu'une transaction est exécutée entièrement ou pas du tout ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Atomicité",
+        "B": "Cohérence",
+        "C": "Isolation",
+        "D": "Durabilité"
+      },
+      "answer": "A",
+      "explanation": "L'atomicité évite qu'une transaction partiellement exécutée laisse la base dans un état intermédiaire."
+    },
+    {
+      "id": "BD-003",
+      "track": "bases_donnees",
+      "topic": "Indexation",
+      "prompt": "Un index B-arbre est particulièrement utile pour :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les recherches exactes et par intervalle",
+        "B": "Remplacer les contraintes d'intégrité",
+        "C": "Garantir l'absence de verrouillage",
+        "D": "Éviter toute écriture disque"
+      },
+      "answer": "D",
+      "explanation": "Les B-arbres maintiennent les clés ordonnées et permettent des recherches efficaces, y compris des plages de valeurs."
+    },
+    {
+      "id": "RES-001",
+      "track": "reseaux",
+      "topic": "TCP/IP",
+      "prompt": "Quel mécanisme de TCP permet de réguler le débit selon la capacité du réseau ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le DNS",
+        "B": "Le contrôle de congestion",
+        "C": "ARP uniquement",
+        "D": "Le chiffrement TLS"
+      },
+      "answer": "B",
+      "explanation": "TCP adapte sa fenêtre de congestion en fonction des pertes et des signaux de congestion."
+    },
+    {
+      "id": "RES-002",
+      "track": "reseaux",
+      "topic": "Routage",
+      "prompt": "Dans OSPF, le calcul des plus courts chemins repose sur :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Bellman-Ford",
+        "B": "Kruskal",
+        "C": "Dijkstra",
+        "D": "Prim"
+      },
+      "answer": "C",
+      "explanation": "OSPF utilise l'algorithme SPF de Dijkstra sur la base de données d'état de liens."
+    },
+    {
+      "id": "RES-003",
+      "track": "reseaux",
+      "topic": "Adressage",
+      "prompt": "Un préfixe IPv4 /26 fournit combien d'adresses utilisables dans un sous-réseau classique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "62",
+        "B": "64",
+        "C": "126",
+        "D": "30"
+      },
+      "answer": "A",
+      "explanation": "Il reste 6 bits d'hôte, soit 64 adresses ; en usage classique, réseau et broadcast ne sont pas attribuables."
+    },
+    {
+      "id": "GL-001",
+      "track": "genie_logiciel",
+      "topic": "Conception",
+      "prompt": "En UML, un diagramme de séquence représente principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les interactions ordonnées dans le temps entre objets ou acteurs",
+        "B": "L'organisation physique des serveurs uniquement",
+        "C": "Les états d'un seul objet sans événements",
+        "D": "La structure des tables SQL"
+      },
+      "answer": "D",
+      "explanation": "Le diagramme de séquence décrit les messages échangés et leur ordre temporel."
+    },
+    {
+      "id": "GL-002",
+      "track": "genie_logiciel",
+      "topic": "Tests",
+      "prompt": "Un test unitaire vise principalement à vérifier :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le système complet en production",
+        "B": "Une unité logicielle isolée",
+        "C": "La performance du réseau global",
+        "D": "La conformité juridique du produit"
+      },
+      "answer": "B",
+      "explanation": "Le test unitaire cible une fonction, méthode ou composant avec des dépendances contrôlées."
+    },
+    {
+      "id": "GL-003",
+      "track": "genie_logiciel",
+      "topic": "Architecture",
+      "prompt": "Le principe d'inversion des dépendances recommande que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les modules de haut niveau et de bas niveau dépendent d'abstractions",
+        "B": "Les modules dépendent tous d'une base de données concrète",
+        "C": "Les interfaces soient évitées",
+        "D": "Les dépendances soient circulaires"
+      },
+      "answer": "A",
+      "explanation": "Les abstractions stabilisent l'architecture et réduisent le couplage aux détails d'implémentation."
+    },
+    {
+      "id": "SYS-001",
+      "track": "systemes",
+      "topic": "Processus",
+      "prompt": "Un sémaphore comptant est principalement utilisé pour :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Compresser la mémoire",
+        "B": "Remplacer l'ordonnanceur",
+        "C": "Contrôler l'accès à un nombre limité de ressources",
+        "D": "Augmenter la fréquence CPU"
+      },
+      "answer": "C",
+      "explanation": "Un sémaphore comptant représente plusieurs unités disponibles et coordonne les accès concurrents."
+    },
+    {
+      "id": "SYS-002",
+      "track": "systemes",
+      "topic": "Mémoire",
+      "prompt": "La pagination permet notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "D'utiliser des cadres physiques non contigus pour un processus",
+        "B": "De supprimer toute traduction d'adresse",
+        "C": "D'éviter les défauts de page",
+        "D": "De garantir une mémoire infinie"
+      },
+      "answer": "A",
+      "explanation": "La mémoire virtuelle mappe les pages logiques vers des cadres physiques qui peuvent être dispersés."
+    },
+    {
+      "id": "SYS-003",
+      "track": "systemes",
+      "topic": "Concurrence",
+      "prompt": "Un interblocage nécessite notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'attente circulaire",
+        "B": "Un seul processus dans le système",
+        "C": "L'absence de ressources partagées",
+        "D": "Une mémoire exclusivement cache"
+      },
+      "answer": "D",
+      "explanation": "L'attente circulaire est l'une des quatre conditions nécessaires classiques d'un interblocage."
+    },
+    {
+      "id": "BIO-001",
+      "track": "biologie",
+      "topic": "Génétique",
+      "prompt": "Lors de la transcription chez les eucaryotes, l'ARN polymérase II synthétise principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'ARN ribosomique 28S",
+        "B": "Les pré-ARN messagers",
+        "C": "L'ADN mitochondrial",
+        "D": "Les protéines"
+      },
+      "answer": "B",
+      "explanation": "L'ARN polymérase II transcrit les gènes codant les protéines en pré-ARNm, ensuite maturés."
+    },
+    {
+      "id": "BIO-002",
+      "track": "biologie",
+      "topic": "Biologie cellulaire",
+      "prompt": "La phosphorylation oxydative se déroule principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Dans la matrice nucléaire",
+        "B": "Dans le cytosol",
+        "C": "Dans l'appareil de Golgi",
+        "D": "Sur la membrane interne mitochondriale"
+      },
+      "answer": "D",
+      "explanation": "La chaîne respiratoire et l'ATP synthase sont situées dans la membrane interne mitochondriale."
+    },
+    {
+      "id": "BIO-003",
+      "track": "biologie",
+      "topic": "Biologie moléculaire",
+      "prompt": "Une enzyme de restriction de type II reconnaît généralement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une séquence spécifique d'ADN et coupe à un site défini",
+        "B": "Toute séquence d'ARN",
+        "C": "Uniquement les protéines mal repliées",
+        "D": "Les lipides membranaires"
+      },
+      "answer": "A",
+      "explanation": "Les enzymes de restriction de type II reconnaissent des motifs courts spécifiques et clivent l'ADN à proximité ou dans ces sites."
+    },
+    {
+      "id": "CHI-001",
+      "track": "chimie",
+      "topic": "Équilibre chimique",
+      "prompt": "Pour une réaction à l'équilibre, le quotient réactionnel Q vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Zéro",
+        "B": "La constante cinétique",
+        "C": "La constante d'équilibre K",
+        "D": "Toujours un"
+      },
+      "answer": "C",
+      "explanation": "À l'équilibre thermodynamique, Q prend la valeur K à la température considérée."
+    },
+    {
+      "id": "CHI-002",
+      "track": "chimie",
+      "topic": "Acide-base",
+      "prompt": "À 25 °C, une solution aqueuse neutre présente approximativement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "pH=0",
+        "B": "pH=7",
+        "C": "pH=14",
+        "D": "pH dépend uniquement de la concentration totale"
+      },
+      "answer": "B",
+      "explanation": "À 25 °C, le produit ionique de l'eau vaut environ 10⁻¹⁴, donc [H₃O⁺]=10⁻⁷ mol·L⁻¹ en neutralité."
+    },
+    {
+      "id": "CHI-003",
+      "track": "chimie",
+      "topic": "Cinétique",
+      "prompt": "Pour une réaction d'ordre 1, le temps de demi-réaction est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Proportionnel à la concentration initiale",
+        "B": "Inversement proportionnel à la concentration initiale",
+        "C": "Toujours nul",
+        "D": "Indépendant de la concentration initiale"
+      },
+      "answer": "D",
+      "explanation": "Pour une cinétique du premier ordre, t₁/₂=ln(2)/k, indépendant de la concentration initiale."
+    },
+    {
+      "id": "PHY-001",
+      "track": "physique",
+      "topic": "Mécanique",
+      "prompt": "Dans un référentiel galiléen, la quantité de mouvement d'un système isolé est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Conservée",
+        "B": "Toujours nulle",
+        "C": "Proportionnelle à l'énergie potentielle",
+        "D": "Non définie"
+      },
+      "answer": "A",
+      "explanation": "L'absence de résultante des forces extérieures implique la conservation de la quantité de mouvement totale."
+    },
+    {
+      "id": "PHY-002",
+      "track": "physique",
+      "topic": "Électromagnétisme",
+      "prompt": "La loi de Faraday-Lenz relie la force électromotrice induite à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La charge totale uniquement",
+        "B": "La résistance du circuit uniquement",
+        "C": "La variation temporelle du flux magnétique avec un signe opposé",
+        "D": "La masse du conducteur"
+      },
+      "answer": "C",
+      "explanation": "La f.é.m. induite vaut l'opposé de la dérivée temporelle du flux magnétique, conformément à la loi de Lenz."
+    },
+    {
+      "id": "PHY-003",
+      "track": "physique",
+      "topic": "Thermodynamique",
+      "prompt": "Pour un gaz parfait en transformation isotherme, l'énergie interne dépend :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Du volume seul",
+        "B": "De la température seule",
+        "C": "De la pression seule",
+        "D": "De la quantité de chaleur reçue uniquement"
+      },
+      "answer": "B",
+      "explanation": "L'énergie interne d'un gaz parfait ne dépend que de la température ; elle reste constante si T est constante."
+    },
+    {
+      "id": "MATH-001",
+      "track": "maths",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice carrée possède un inverse si et seulement si :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Sa trace est positive",
+        "B": "Tous ses coefficients sont non nuls",
+        "C": "Elle est symétrique",
+        "D": "Son déterminant est non nul"
+      },
+      "answer": "D",
+      "explanation": "L'inversibilité équivaut à un déterminant non nul, ou encore à un rang égal à la dimension."
+    },
+    {
+      "id": "MATH-002",
+      "track": "maths",
+      "topic": "Calcul différentiel",
+      "prompt": "Si f est différentiable et atteint un extremum local en un point intérieur, alors :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Son gradient y est nul",
+        "B": "Sa hessienne est toujours définie positive",
+        "C": "Elle est nécessairement convexe",
+        "D": "Sa dérivée seconde est nulle dans toutes les directions"
+      },
+      "answer": "A",
+      "explanation": "La condition ∇f=0 est nécessaire pour un extremum local intérieur d'une fonction différentiable."
+    },
+    {
+      "id": "MATH-003",
+      "track": "maths",
+      "topic": "Probabilités",
+      "prompt": "Pour deux événements A et B indépendants, on a :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A|B)=0",
+        "C": "P(A∩B)=P(A)P(B)",
+        "D": "P(A∪B)=1"
+      },
+      "answer": "C",
+      "explanation": "L'indépendance signifie que la probabilité de l'intersection est le produit des probabilités."
+    },
+    {
+      "id": "ELEC-001",
+      "track": "electronique",
+      "topic": "Semi-conducteurs",
+      "prompt": "Dans une diode idéale polarisée en direct, le courant conventionnel circule :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "De la cathode vers l'anode",
+        "B": "De l'anode vers la cathode",
+        "C": "Dans les deux sens avec la même intensité",
+        "D": "Jamais"
+      },
+      "answer": "B",
+      "explanation": "En polarisation directe, l'anode est à un potentiel supérieur à la cathode et la diode conduit."
+    },
+    {
+      "id": "ELEC-002",
+      "track": "electronique",
+      "topic": "Amplificateurs",
+      "prompt": "Pour un amplificateur opérationnel idéal en régime linéaire avec contre-réaction négative, les tensions d'entrée sont :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Toujours nulles",
+        "B": "De signes opposés et égales en valeur absolue",
+        "C": "Sans relation",
+        "D": "Approximativement égales"
+      },
+      "answer": "D",
+      "explanation": "Le gain en boucle ouverte très élevé impose une différence de tension quasi nulle entre les entrées en régime linéaire."
+    },
+    {
+      "id": "ELEC-003",
+      "track": "electronique",
+      "topic": "Logique numérique",
+      "prompt": "Une bascule D mémorise la valeur de D :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Au front actif de l'horloge",
+        "B": "En permanence indépendamment de l'horloge",
+        "C": "Uniquement lorsque l'alimentation est coupée",
+        "D": "Après une conversion analogique"
+      },
+      "answer": "A",
+      "explanation": "La bascule D échantillonne l'entrée D au front actif de l'horloge et conserve ensuite l'état."
+    }
+  ]
+}
