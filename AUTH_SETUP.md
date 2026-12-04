@@ -1,4 +1,4 @@
-# Configuration des comptes — Doctorat IA Expert 0.8.0
+# Configuration des comptes et administrateurs — Doctorat IA Expert 0.9.0
 
 ## Projet Supabase déjà associé
 
@@ -20,11 +20,11 @@ Dans le tableau de bord Supabase :
 
 Le lien de confirmation doit revenir sur la page GitHub Pages du projet. Le site traite ensuite la session renvoyée par Supabase.
 
-## 2. Vérifier la table et la sécurité RLS
+## 2. Vérifier les tables et la sécurité RLS
 
 Dans **SQL Editor**, exécuter le contenu de [supabase/schema.sql](./supabase/schema.sql) si cela n'a pas déjà été fait.
 
-La table `public.candidate_progress` contient une ligne par compte Auth. Les politiques Row Level Security limitent la lecture, l'insertion et la modification à la ligne dont `user_id = auth.uid()`.
+La table `public.candidate_progress` contient une ligne par compte Auth. Les candidats ne peuvent lire et modifier que leur propre progression. La table `public.admin_users` contient la liste d'autorisation des administrateurs ; un utilisateur ne peut consulter que sa propre ligne de rôle depuis l'application. Une politique distincte autorise les administrateurs à lire les progressions des candidats. Les rôles ne peuvent être attribués que depuis le SQL Editor Supabase.
 
 Ne désactivez pas RLS. Ne donnez jamais accès à la table au rôle `anon`.
 
@@ -36,7 +36,7 @@ Ne désactivez pas RLS. Ne donnez jamais accès à la table au rôle `anon`.
 4. Ouvrir le message reçu et cliquer sur le lien de confirmation.
 5. Vérifier le retour vers l'application. Si Supabase exige une connexion après confirmation, saisir à nouveau l'e-mail et le mot de passe puis cliquer sur **Se connecter**.
 
-La version 0.8.0 active la détection de session dans l'URL de retour et affiche un message explicite en cas d'erreur de redirection.
+La version 0.9.0 conserve la détection de session dans l'URL de retour et ajoute un espace administrateur protégé par Supabase RLS.
 
 ## 4. Connexion et récupération du mot de passe
 
@@ -73,3 +73,37 @@ Après confirmation, si le site affiche encore « Non connecté », saisir l'adr
 - La progression locale existante est conservée. La première synchronisation envoie son contenu au compte connecté.
 - La synchronisation est manuelle ; il n'y a pas de fusion automatique entre appareils.
 - Les mots de passe et les paramètres Auth sont administrés dans Supabase, pas dans GitHub Pages.
+
+
+## 7. Activer le compte administrateur
+
+1. Créer d'abord un compte normal dans l'application avec l'adresse e-mail qui sera celle de l'administrateur.
+2. Confirmer cette adresse e-mail et vérifier que la connexion fonctionne.
+3. Dans Supabase, ouvrir **SQL Editor → New query**.
+4. Remplacer `ADMIN_EMAIL_A_REMPLACER` par l'adresse exacte du compte, puis exécuter :
+
+```sql
+insert into public.admin_users (user_id)
+select id
+from auth.users
+where lower(email) = lower('ADMIN_EMAIL_A_REMPLACER')
+on conflict (user_id) do nothing;
+```
+
+5. Recharger l'application ou se déconnecter puis se reconnecter avec ce compte. Le bouton **Espace administrateur** apparaîtra.
+
+Si aucune ligne n'est insérée, vérifier que le compte existe bien dans **Authentication → Users** et que l'adresse e-mail est confirmée.
+
+L'espace administrateur affiche les comptes ayant au moins une progression synchronisée : nom de profil, identifiant du compte, nombre d'examens, questions traitées, réussite et date de synchronisation. Il ne montre pas les mots de passe ni les adresses e-mail des candidats. La liste est limitée aux 500 dernières progressions synchronisées. Les candidats qui ne se sont jamais synchronisés ne figurent pas dans cette liste.
+
+Pour retirer le rôle administrateur, exécuter dans le SQL Editor :
+
+```sql
+delete from public.admin_users
+where user_id = (
+  select id from auth.users
+  where lower(email) = lower('ADMIN_EMAIL_A_REMPLACER')
+);
+```
+
+**Important :** ne jamais ajouter de clé Supabase `service_role` ou `secret` dans le code du site. Le rôle administrateur est accordé uniquement depuis le SQL Editor, jamais par un formulaire public.
