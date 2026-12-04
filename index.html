@@ -48,6 +48,13 @@ const SUPABASE_ANON_KEY='sb_publishable_rALn5ulKkxLwVxlbukF7pw_ZHm58fvb';
 let authClient=null,authSession=null,isAdmin=false;
 const SITE_REDIRECT_URL=window.location.origin+window.location.pathname;
 function cloudConfigured(){return Boolean(SUPABASE_URL&&SUPABASE_ANON_KEY&&window.supabase&&typeof window.supabase.createClient==='function')}
+let currentUiLanguage='fr',authMessageKey='free';
+const AUTH_MESSAGES={
+ fr:{free:'Accès libre disponible. Configurez Supabase avec AUTH_SETUP.md pour activer les comptes sécurisés et la synchronisation entre appareils.',connected:'Compte candidat actif. Votre progression peut être synchronisée sur vos appareils.',login:'Connectez-vous ou créez un compte candidat.',local:'Mode libre actif. Le service de compte nécessite le chargement de Supabase JS.',unavailable:'Service de compte indisponible : la bibliothèque Supabase ne s’est pas chargée. Vérifiez Internet puis actualisez la page.'},
+ en:{free:'Free access is available. Configure Supabase using AUTH_SETUP.md to enable secure accounts and cross-device synchronization.',connected:'Candidate account active. Your progress can be synchronized across your devices.',login:'Sign in or create a candidate account.',local:'Free mode is active. The account service requires the Supabase JS library to load.',unavailable:'Account service unavailable: the Supabase library did not load. Check your internet connection and refresh the page.'},
+ ar:{free:'الاستخدام المجاني متاح. قم بإعداد Supabase وفق ملف AUTH_SETUP.md لتفعيل الحسابات الآمنة والمزامنة بين الأجهزة.',connected:'حساب المترشح نشط. يمكن مزامنة تقدمك بين أجهزتك.',login:'سجّل الدخول أو أنشئ حساب مترشح.',local:'الوضع الحر نشط. تتطلب خدمة الحساب تحميل مكتبة Supabase JS.',unavailable:'خدمة الحساب غير متاحة: تعذّر تحميل مكتبة Supabase. تحقق من اتصال الإنترنت ثم حدّث الصفحة.'}
+};
+function renderAuthMessage(){const el=document.getElementById('authMessage');if(el)el.textContent=(AUTH_MESSAGES[currentUiLanguage]||AUTH_MESSAGES.fr)[authMessageKey]||AUTH_MESSAGES.fr[authMessageKey]}
 function authStatus(message){document.getElementById('syncStatus').textContent=message}
 function setAuthUI(user){
  const connected=!!user;
@@ -59,7 +66,7 @@ function setAuthUI(user){
  document.getElementById('signOutBtn').classList.toggle('hidden',!connected);
  document.getElementById('syncBtn').disabled=!connected;
  document.getElementById('restoreBtn').disabled=!connected;
- document.getElementById('authMessage').textContent=connected?'Compte candidat actif. Votre progression peut être synchronisée sur vos appareils.':(cloudConfigured()?'Connectez-vous ou créez un compte candidat.':'Mode libre actif. Le service de compte nécessite le chargement de Supabase JS.');
+ authMessageKey=connected?'connected':(cloudConfigured()?'login':'local');renderAuthMessage();
 }
 function showAuthUrlFeedback(){
  const params=new URLSearchParams(window.location.search);
@@ -74,7 +81,7 @@ async function initAuth(){
  try{
   if(!cloudConfigured()){
    setAuthUI(null);
-   document.getElementById('authMessage').textContent='Service de compte indisponible : la bibliothèque Supabase ne s’est pas chargée. Vérifiez Internet puis actualisez la page.';
+   authMessageKey='unavailable';renderAuthMessage();
    return;
   }
   authClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{
@@ -277,6 +284,7 @@ ar:{language:"اللغة",account:"حساب المترشح والمزامنة",e
 };
 function setLanguage(lang){
  const t=UI_LANGS[lang]; if(!t)return;
+ currentUiLanguage=lang;
  document.documentElement.lang=lang; document.body.dir=lang==="ar"?"rtl":"ltr";
  document.querySelectorAll(".lang-btn").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
  const set=(sel,key)=>{const el=document.querySelector(sel);if(el&&t[key])el.textContent=t[key]};
@@ -300,8 +308,7 @@ function setLanguage(lang){
  ar:["الذكاء الاصطناعي","بحوث العمليات","القاعدة العلمية المشتركة","الرياضيات التطبيقية","الخوارزميات وهياكل البيانات","قواعد البيانات","الشبكات المعلوماتية","هندسة البرمجيات","أنظمة التشغيل","علم الأحياء","الكيمياء","الفيزياء","الرياضيات","الإلكترونيات","اختبار شامل — جميع المواد"]
  };
  if(lang!=="fr")document.querySelectorAll("#track option").forEach((o,i)=>{if(trackNames[lang][i])o.textContent=trackNames[lang][i]});
- const authHelp=document.getElementById("authMessage");
- if(authHelp&&lang!=="fr")authHelp.textContent=lang==="ar"?"يمكنك الاستخدام الحر. قم بإعداد Supabase وفق ملف AUTH_SETUP.md لتفعيل الحسابات الآمنة والمزامنة بين الأجهزة.":"Free access is available. Configure Supabase using AUTH_SETUP.md to enable secure accounts and cross-device synchronization.";
+ renderAuthMessage();
  const candidateHelp=document.querySelector("#home .panel:nth-of-type(2) .small");
  if(candidateHelp&&lang!=="fr")candidateHelp.textContent=lang==="ar"?"يتم حفظ ملفك ونتائجك محلياً في هذا المتصفح. عند إعداد الحساب السحابي يمكنك مزامنة تقدمك يدوياً.":"Your profile and results are saved locally in this browser. If cloud access is configured, you can also sync your progress manually.";
  const subtitle=document.querySelector(".title-line + p");
