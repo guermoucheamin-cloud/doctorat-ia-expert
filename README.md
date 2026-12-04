@@ -2,7 +2,7 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
- > Version web : `0.7.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
+ > Version web : `0.8.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
 > Le moteur Python et les outils d'atelier de questions restent disponibles.
 
 ## Objectifs
@@ -191,6 +191,17 @@ La page GitHub Pages `index.html` a été mise à niveau sans changer son adress
 
 La banque web contient actuellement 100 questions IA, 100 questions RO et 100 questions du socle commun. Les examens peuvent donc proposer jusqu'à 60 questions sans répétition dans une même session.
 
+
+## Nouveautés v0.8.0 — comptes candidats finalisés
+
+- Retour de confirmation d'e-mail géré dans l'application GitHub Pages.
+- Session Supabase persistante et détection des jetons de confirmation dans l'URL.
+- Inscription et connexion avec messages d'état détaillés.
+- Récupération du mot de passe par e-mail et définition d'un nouveau mot de passe.
+- Synchronisation et restauration avec messages d'erreur orientant vers la table et les règles RLS.
+- Guide de configuration actualisé : URL de site, URL de redirection, fournisseur Email et dépannage du message « non connecté ».
+
+**Action requise dans Supabase :** vérifier que `https://guermoucheamin-cloud.github.io/doctorat-ia-expert/` figure dans **Authentication → URL Configuration → Redirect URLs**, que le fournisseur Email est activé et que `supabase/schema.sql` a été exécuté. Ces paramètres du tableau de bord Supabase ne peuvent pas être modifiés par un commit GitHub.
 
 ## Nouveautés v0.7.0 — comptes et synchronisation cloud
 
