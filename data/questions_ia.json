@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "language": "fr",
-  "title": "Banque version 0.5.0 — Intelligence artificielle",
+  "title": "Banque version 0.5.0 — Intelligence artificielle — enrichissement 1.0.0",
   "track": "IA",
-  "question_count": 100,
+  "question_count": 112,
   "questions": [
     {
       "id": "IA-001",
@@ -1504,6 +1504,186 @@
       },
       "answer": "A",
       "explanation": "Une couche dense possède n_entrée × n_sortie poids."
+    },
+    {
+      "id": "IA-101",
+      "track": "IA",
+      "topic": "Apprentissage supervisé",
+      "prompt": "Dans une validation croisée stratifiée pour une classification, quelle propriété cherche-t-on à préserver dans chaque pli ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La proportion des classes",
+        "B": "La variance des variables",
+        "C": "Le nombre de paramètres",
+        "D": "La taille du vocabulaire"
+      },
+      "answer": "A",
+      "explanation": "La stratification conserve autant que possible la distribution des classes dans chaque pli."
+    },
+    {
+      "id": "IA-102",
+      "track": "IA",
+      "topic": "Fuite de données",
+      "prompt": "Un normaliseur est ajusté sur l'ensemble des données avant la séparation entraînement-test. Quel risque apparaît ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Sous-apprentissage garanti",
+        "B": "Fuite d'information du jeu de test",
+        "C": "Disparition du biais",
+        "D": "Augmentation certaine du rappel"
+      },
+      "answer": "B",
+      "explanation": "Les statistiques du jeu de test influencent la transformation appliquée à l'entraînement."
+    },
+    {
+      "id": "IA-103",
+      "track": "IA",
+      "topic": "SVM",
+      "prompt": "Dans un SVM à marge souple, le paramètre C contrôle principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le nombre de classes",
+        "B": "Le compromis entre marge large et erreurs d'entraînement",
+        "C": "Le nombre de noyaux",
+        "D": "La dimension de sortie"
+      },
+      "answer": "B",
+      "explanation": "Un C élevé pénalise davantage les violations de marge ; un C faible tolère davantage d'erreurs."
+    },
+    {
+      "id": "IA-104",
+      "track": "IA",
+      "topic": "Déséquilibre des classes",
+      "prompt": "Pour un problème fortement déséquilibré, quelle métrique est généralement plus informative que l'exactitude seule ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La précision-rappel ou le F1",
+        "B": "Le nombre d'époques",
+        "C": "La taille du lot",
+        "D": "La norme L2 des entrées"
+      },
+      "answer": "A",
+      "explanation": "Le F1 et la courbe précision-rappel rendent mieux compte des performances sur la classe minoritaire."
+    },
+    {
+      "id": "IA-105",
+      "track": "IA",
+      "topic": "Interprétabilité",
+      "prompt": "Dans un modèle d'arbres, la profondeur maximale agit directement sur :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La capacité de représentation et le risque de surapprentissage",
+        "B": "La taille du jeu de test",
+        "C": "La distribution des étiquettes",
+        "D": "La précision des capteurs"
+      },
+      "answer": "A",
+      "explanation": "Des arbres plus profonds peuvent représenter des frontières complexes mais surajuster les données."
+    },
+    {
+      "id": "IA-106",
+      "track": "IA",
+      "topic": "Régularisation",
+      "prompt": "Dans une régression linéaire, la pénalisation L1 favorise souvent :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des coefficients exactement nuls",
+        "B": "Des coefficients tous égaux",
+        "C": "Une solution toujours non biaisée",
+        "D": "La suppression de l'interception dans tous les cas"
+      },
+      "answer": "A",
+      "explanation": "La norme L1 encourage la parcimonie et peut annuler certains coefficients."
+    },
+    {
+      "id": "IA-107",
+      "track": "IA",
+      "topic": "Réseaux de neurones",
+      "prompt": "Pourquoi utilise-t-on des connexions résiduelles dans les réseaux profonds ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Pour faciliter la propagation du gradient et l'apprentissage de transformations proches de l'identité",
+        "B": "Pour supprimer toute non-linéarité",
+        "C": "Pour garantir l'absence de surapprentissage",
+        "D": "Pour remplacer la fonction de perte"
+      },
+      "answer": "A",
+      "explanation": "Les raccourcis résiduels facilitent l'optimisation des réseaux très profonds."
+    },
+    {
+      "id": "IA-108",
+      "track": "IA",
+      "topic": "Transformers",
+      "prompt": "Dans l'attention multi-tête, les différentes têtes permettent principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "D'apprendre plusieurs sous-espaces de relations entre positions",
+        "B": "De réduire le nombre de tokens à zéro",
+        "C": "D'éliminer les embeddings positionnels",
+        "D": "De rendre le modèle indépendant des données"
+      },
+      "answer": "A",
+      "explanation": "Chaque tête apprend des projections et relations potentiellement complémentaires."
+    },
+    {
+      "id": "IA-109",
+      "track": "IA",
+      "topic": "Apprentissage par renforcement",
+      "prompt": "Dans un processus de décision markovien, la propriété de Markov signifie que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'état courant résume l'information pertinente du passé pour prédire le futur",
+        "B": "Les récompenses sont toujours positives",
+        "C": "La politique est nécessairement déterministe",
+        "D": "L'horizon est toujours fini"
+      },
+      "answer": "A",
+      "explanation": "Conditionnellement à l'état courant et à l'action, le futur ne dépend pas davantage de l'historique."
+    },
+    {
+      "id": "IA-110",
+      "track": "IA",
+      "topic": "Calibration",
+      "prompt": "Un classifieur bien calibré à 0,8 de confiance sur un ensemble de prédictions signifie que :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Environ 80 % de ces prédictions sont correctes",
+        "B": "Il atteint nécessairement 80 % d'exactitude globale",
+        "C": "Il ne commet aucune erreur",
+        "D": "Son rappel vaut 0,8 pour chaque classe"
+      },
+      "answer": "A",
+      "explanation": "La calibration compare les probabilités annoncées aux fréquences empiriques de réussite."
+    },
+    {
+      "id": "IA-111",
+      "track": "IA",
+      "topic": "Apprentissage non supervisé",
+      "prompt": "Quelle affirmation décrit correctement le score de silhouette ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Il compare cohésion intra-cluster et séparation avec les autres clusters",
+        "B": "Il mesure uniquement l'exactitude supervisée",
+        "C": "Il nécessite les probabilités calibrées",
+        "D": "Il est toujours positif"
+      },
+      "answer": "A",
+      "explanation": "La silhouette combine la distance moyenne au cluster propre et celle au cluster voisin le plus proche."
+    },
+    {
+      "id": "IA-112",
+      "track": "IA",
+      "topic": "LLM et RAG",
+      "prompt": "Dans une architecture RAG, quel est le rôle principal du récupérateur ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Sélectionner des passages pertinents dans une base documentaire",
+        "B": "Mettre à jour automatiquement tous les poids du LLM",
+        "C": "Remplacer le tokenizer",
+        "D": "Garantir l'absence d'hallucinations"
+      },
+      "answer": "A",
+      "explanation": "Le récupérateur fournit au générateur un contexte documentaire pertinent, sans garantir à lui seul l'exactitude."
     }
   ]
 }
