@@ -1,5 +1,18 @@
 # Journal des versions
 
+## 1.1.0 — 5 décembre 2026
+
+- Ajout d'un mode d'entraînement adaptatif qui priorise les thèmes les moins maîtrisés, sans abandonner les thèmes peu évalués.
+- Enregistrement des tentatives et réussites par thème, avec horodatage de la dernière activité.
+- Nouveau panneau de maîtrise des thèmes sur l'accueil, traduit en français, anglais et arabe.
+- Synchronisation et restauration Supabase étendues aux statistiques par thème.
+- Migration automatique et rétrocompatible des anciens profils candidats ; conservation de la clé de stockage locale existante.
+- Correction immédiate dans le mode adaptatif et bilan de concours blanc plus explicite sur les réponses réussies et à revoir.
+- Cache des banques actualisé en version 1.1.0 (v=110).
+- Aucun changement du schéma SQL Supabase requis : les statistiques supplémentaires sont stockées dans le champ JSON payload existant.
+
+Note : la banque conserve les 497 entrées de la version 1.0.0. Cette version améliore l'adaptation et le suivi sans présenter ces entrées comme de nouvelles questions.
+
 ## 1.0.0 — 5 décembre 2026
 
 - Première version majeure de la plateforme web.
