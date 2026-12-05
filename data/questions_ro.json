@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "language": "fr",
-  "title": "Banque version 0.5.0 — Recherche opérationnelle",
+  "title": "Banque version 0.5.0 — Recherche opérationnelle — enrichissement 1.0.0",
   "track": "RO",
-  "question_count": 100,
+  "question_count": 112,
   "questions": [
     {
       "id": "RO-001",
@@ -1504,6 +1504,186 @@
       },
       "answer": "C",
       "explanation": "Une borne supérieure est une valeur qui ne peut pas être dépassée par l'optimum du problème de maximisation."
+    },
+    {
+      "id": "RO-101",
+      "track": "RO",
+      "topic": "Dualité",
+      "prompt": "Pour un programme linéaire primal réalisable et borné, que fournit une solution réalisable du dual dans un problème de maximisation ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une borne supérieure sur la valeur optimale primale",
+        "B": "Une borne inférieure sur toutes les variables",
+        "C": "Une solution entière automatiquement",
+        "D": "Une preuve que le primal est dégénéré"
+      },
+      "answer": "A",
+      "explanation": "La dualité faible établit que toute solution duale réalisable borne supérieurement l'objectif primal de maximisation."
+    },
+    {
+      "id": "RO-102",
+      "track": "RO",
+      "topic": "Simplexe",
+      "prompt": "Dans le tableau du simplexe, une variable hors base ayant un coût réduit admissible à l'optimalité indique :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Qu'aucune amélioration de l'objectif n'est obtenue par son entrée",
+        "B": "Que le problème est nécessairement infaisable",
+        "C": "Que toutes les contraintes sont redondantes",
+        "D": "Que la base est singulière"
+      },
+      "answer": "A",
+      "explanation": "Pour un problème de maximisation avec la convention usuelle, l'absence de coût réduit améliorant caractérise l'optimalité."
+    },
+    {
+      "id": "RO-103",
+      "track": "RO",
+      "topic": "Programmation en nombres entiers",
+      "prompt": "Quelle est la fonction principale d'une coupe valide dans un algorithme de séparation et évaluation ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Éliminer des solutions fractionnaires sans exclure aucune solution entière admissible",
+        "B": "Augmenter artificiellement la région réalisable entière",
+        "C": "Remplacer la fonction objectif",
+        "D": "Rendre toutes les variables continues"
+      },
+      "answer": "A",
+      "explanation": "Une coupe valide resserre la relaxation tout en préservant l'ensemble des solutions entières admissibles."
+    },
+    {
+      "id": "RO-104",
+      "track": "RO",
+      "topic": "Optimisation convexe",
+      "prompt": "Pour un problème convexe différentiable avec contraintes régulières, les conditions KKT sont :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Nécessaires et suffisantes sous les hypothèses usuelles",
+        "B": "Toujours inutiles",
+        "C": "Suffisantes uniquement pour les problèmes non convexes",
+        "D": "Équivalentes à l'intégralité"
+      },
+      "answer": "A",
+      "explanation": "La convexité et les conditions de qualification appropriées rendent les conditions KKT nécessaires et suffisantes."
+    },
+    {
+      "id": "RO-105",
+      "track": "RO",
+      "topic": "Problème de transport",
+      "prompt": "Dans un problème de transport équilibré, que représente une solution de base réalisable non dégénérée ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une solution comportant m+n−1 variables de base positives",
+        "B": "Une solution avec toutes les variables positives",
+        "C": "Une solution nécessairement optimale",
+        "D": "Une solution avec m×n variables de base"
+      },
+      "answer": "A",
+      "explanation": "Une base non dégénérée d'un problème de transport comporte m+n−1 allocations strictement positives."
+    },
+    {
+      "id": "RO-106",
+      "track": "RO",
+      "topic": "Ordonnancement",
+      "prompt": "Dans un problème d'ordonnancement sur une machine unique avec dates de disponibilité nulles et objectif somme des retards pondérés, quelle règle est généralement optimale ?",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Aucune règle simple universelle ; le problème général est combinatoire",
+        "B": "Toujours le plus court temps opératoire",
+        "C": "Toujours la date d'échéance la plus proche",
+        "D": "Toujours le poids le plus faible"
+      },
+      "answer": "A",
+      "explanation": "Contrairement à certains objectifs classiques, la somme pondérée des retards ne possède pas une règle de priorité simple optimale pour le cas général."
+    },
+    {
+      "id": "RO-107",
+      "track": "RO",
+      "topic": "Files d'attente",
+      "prompt": "Pour une file M/M/1 stable, la condition de stabilité est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "λ < μ",
+        "B": "λ = μ",
+        "C": "λ > μ",
+        "D": "μ = 0"
+      },
+      "answer": "A",
+      "explanation": "Le taux d'arrivée doit être strictement inférieur au taux de service."
+    },
+    {
+      "id": "RO-108",
+      "track": "RO",
+      "topic": "Graphes",
+      "prompt": "Un graphe orienté est acyclique si et seulement si :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Il admet un ordre topologique",
+        "B": "Tous ses sommets ont degré entrant nul",
+        "C": "Il est fortement connexe",
+        "D": "Toutes ses arêtes ont le même poids"
+      },
+      "answer": "A",
+      "explanation": "Un DAG admet un ordre linéaire dans lequel chaque arc va d'un sommet antérieur vers un sommet ultérieur."
+    },
+    {
+      "id": "RO-109",
+      "track": "RO",
+      "topic": "Métaheuristiques",
+      "prompt": "Quel est le rôle du mécanisme de diversification dans une recherche tabou ou une recherche locale ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Explorer des régions peu visitées de l'espace de solutions",
+        "B": "Garantir l'optimalité globale",
+        "C": "Supprimer la fonction objectif",
+        "D": "Rendre le voisinage vide"
+      },
+      "answer": "A",
+      "explanation": "La diversification évite une exploration trop concentrée et encourage la découverte de nouvelles régions."
+    },
+    {
+      "id": "RO-110",
+      "track": "RO",
+      "topic": "Programmation dynamique",
+      "prompt": "Quel principe justifie la programmation dynamique classique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La sous-structure optimale et le recouvrement de sous-problèmes",
+        "B": "La convexité obligatoire de toute fonction",
+        "C": "L'indépendance statistique des décisions",
+        "D": "L'absence de contraintes"
+      },
+      "answer": "A",
+      "explanation": "La programmation dynamique exploite une décomposition en sous-problèmes réutilisables et une structure de décisions optimales."
+    },
+    {
+      "id": "RO-111",
+      "track": "RO",
+      "topic": "Optimisation robuste",
+      "prompt": "Une formulation robuste cherche principalement à :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Garantir la faisabilité ou la performance face à des incertitudes dans un ensemble donné",
+        "B": "Remplacer toutes les données par leur moyenne",
+        "C": "Supprimer les contraintes",
+        "D": "Optimiser uniquement le cas moyen"
+      },
+      "answer": "A",
+      "explanation": "L'optimisation robuste protège la décision contre les réalisations défavorables appartenant à un ensemble d'incertitude."
+    },
+    {
+      "id": "RO-112",
+      "track": "RO",
+      "topic": "Théorie des jeux",
+      "prompt": "Dans un jeu à somme nulle à deux joueurs, le théorème minimax établit que :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "La valeur maximin égale la valeur minimax sous les hypothèses du théorème",
+        "B": "Chaque joueur possède une stratégie dominante pure",
+        "C": "Le jeu n'a aucune solution",
+        "D": "Les gains des deux joueurs sont toujours positifs"
+      },
+      "answer": "A",
+      "explanation": "Le théorème minimax garantit l'égalité des valeurs maximin et minimax, notamment pour les jeux finis en stratégies mixtes."
     }
   ]
 }

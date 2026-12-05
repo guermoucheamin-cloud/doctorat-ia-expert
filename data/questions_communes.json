@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "language": "fr",
-  "title": "Banque version 0.5.0 — Socle scientifique commun",
+  "title": "Banque version 0.5.0 — Socle scientifique commun — enrichissement 1.0.0",
   "track": "COMMUN",
-  "question_count": 100,
+  "question_count": 110,
   "questions": [
     {
       "id": "COM-001",
@@ -1504,6 +1504,156 @@
       },
       "answer": "A",
       "explanation": "Le rapport relatif demandé est l'erreur absolue divisée par la valeur de référence."
+    },
+    {
+      "id": "COM-101",
+      "track": "COMMUN",
+      "topic": "Algèbre linéaire",
+      "prompt": "Pour une matrice réelle symétrique définie positive, toutes ses valeurs propres sont :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Strictement positives",
+        "B": "Strictement négatives",
+        "C": "Complexes non réelles",
+        "D": "Nécessairement égales"
+      },
+      "answer": "A",
+      "explanation": "La définition positive implique xᵀAx>0 pour tout x non nul, donc toutes les valeurs propres sont strictement positives."
+    },
+    {
+      "id": "COM-102",
+      "track": "COMMUN",
+      "topic": "Probabilités",
+      "prompt": "Si X et Y sont indépendantes et de variance finie, alors :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Cov(X,Y)=0",
+        "B": "Cov(X,Y)=1",
+        "C": "Var(X+Y)=Var(X)−Var(Y)",
+        "D": "E[X|Y]=Y"
+      },
+      "answer": "A",
+      "explanation": "L'indépendance implique une covariance nulle lorsque les moments nécessaires existent."
+    },
+    {
+      "id": "COM-103",
+      "track": "COMMUN",
+      "topic": "Statistiques",
+      "prompt": "Un estimateur est sans biais lorsque :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Son espérance est égale au paramètre estimé",
+        "B": "Sa variance est toujours nulle",
+        "C": "Il converge presque sûrement pour tout échantillon fini",
+        "D": "Il est nécessairement gaussien"
+      },
+      "answer": "A",
+      "explanation": "L'absence de biais signifie E[θ̂]=θ sous le modèle considéré."
+    },
+    {
+      "id": "COM-104",
+      "track": "COMMUN",
+      "topic": "Analyse numérique",
+      "prompt": "La méthode de Newton peut perdre sa convergence locale rapide lorsque :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "La dérivée ou le Jacobien devient singulier ou que l'initialisation est inadéquate",
+        "B": "La fonction est constante et le point est déjà solution",
+        "C": "Le résidu est exactement nul",
+        "D": "Le problème est de dimension un"
+      },
+      "answer": "A",
+      "explanation": "La convergence quadratique locale requiert notamment des hypothèses de régularité et un point initial suffisamment proche."
+    },
+    {
+      "id": "COM-105",
+      "track": "COMMUN",
+      "topic": "Logique",
+      "prompt": "La formule ¬(P ∧ Q) est logiquement équivalente à :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "¬P ∨ ¬Q",
+        "B": "¬P ∧ ¬Q",
+        "C": "P ∨ Q",
+        "D": "P ⇒ Q"
+      },
+      "answer": "A",
+      "explanation": "C'est la première loi de De Morgan."
+    },
+    {
+      "id": "COM-106",
+      "track": "COMMUN",
+      "topic": "Calcul différentiel",
+      "prompt": "Si f est différentiable et atteint un extremum local en un point intérieur, alors :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Son gradient est nul",
+        "B": "Sa Hessienne est toujours définie positive",
+        "C": "La fonction est convexe partout",
+        "D": "La dérivée seconde est nécessairement nulle"
+      },
+      "answer": "A",
+      "explanation": "La condition du premier ordre impose un gradient nul à un extremum local intérieur."
+    },
+    {
+      "id": "COM-107",
+      "track": "COMMUN",
+      "topic": "Théorie des graphes",
+      "prompt": "Dans un arbre non orienté à n sommets, le nombre d'arêtes est :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "n−1",
+        "B": "n",
+        "C": "n+1",
+        "D": "2n"
+      },
+      "answer": "A",
+      "explanation": "Tout arbre fini connexe et sans cycle possède exactement n−1 arêtes."
+    },
+    {
+      "id": "COM-108",
+      "track": "COMMUN",
+      "topic": "Complexité",
+      "prompt": "La complexité amortie d'une séquence d'opérations correspond :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Au coût moyen garanti par opération sur toute séquence considérée, sans hypothèse probabiliste nécessaire",
+        "B": "Au coût moyen observé sur un échantillon aléatoire uniquement",
+        "C": "Au pire coût d'une seule opération multiplié par n",
+        "D": "Au coût mémoire maximal"
+      },
+      "answer": "A",
+      "explanation": "L'analyse amortie borne le coût total d'une séquence, puis le répartit par opération."
+    },
+    {
+      "id": "COM-109",
+      "track": "COMMUN",
+      "topic": "Optimisation",
+      "prompt": "Pour une fonction strictement convexe sur un ensemble convexe, si un minimiseur existe, alors il est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Unique",
+        "B": "Toujours situé à l'origine",
+        "C": "Nécessairement entier",
+        "D": "Un maximum local"
+      },
+      "answer": "A",
+      "explanation": "La stricte convexité interdit l'existence de deux minimiseurs distincts."
+    },
+    {
+      "id": "COM-110",
+      "track": "COMMUN",
+      "topic": "Probabilités",
+      "prompt": "L'inégalité de Markov s'applique à une variable aléatoire :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Non négative presque sûrement et intégrable",
+        "B": "De moyenne nulle uniquement",
+        "C": "Toujours gaussienne",
+        "D": "De variance infinie obligatoirement"
+      },
+      "answer": "A",
+      "explanation": "Pour X≥0 et a>0, P(X≥a)≤E[X]/a."
     }
   ]
 }

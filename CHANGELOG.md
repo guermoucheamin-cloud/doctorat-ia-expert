@@ -1,5 +1,17 @@
 # Journal des versions
 
+## 1.0.0 — 5 décembre 2026
+
+- Première version majeure de la plateforme web.
+- Banque IA portée à 112 questions, RO à 112, socle commun à 110 et disciplines complémentaires à 163, soit 497 entrées.
+- Ajout de questions originales sur validation croisée, fuite de données, calibration, RAG, dualité, optimisation robuste, programmation dynamique, ACID, TCP, OSPF, tests logiciels, systèmes et biologie moléculaire.
+- Contrôle structurel des questions au chargement : identifiant, énoncé, quatre choix, réponse valide et explication.
+- Formats de quiz étendus jusqu’à 100 questions, avec tirage sans répétition au sein d’une session.
+- Cache des banques actualisé pour charger les fichiers de la version 1.0.0.
+- Conservation de Supabase Auth, des profils candidats, de la synchronisation et des progressions locales.
+
+Note qualité : les 497 entrées sont des questions disponibles, pas 497 concepts tous distincts. Les banques historiques contiennent encore des variantes proches de certains exercices numériques ; une revue scientifique et éditoriale complète reste recommandée avant usage comme examen officiel.
+
 ## 0.8.0 — 4 décembre 2026
 
 - Finalisation du parcours de création de compte candidat avec Supabase Auth.
@@ -21,10 +33,6 @@ Important : la configuration Supabase côté tableau de bord (URL autorisée, fo
 - Conservation du mode local et des données v0.6.0.
 - Ajout du schéma SQL avec Row Level Security et du guide de configuration.
 
-Note : les fonctions cloud nécessitent un projet Supabase configuré. GitHub Pages reste utilisable en mode local sans configuration.
-
-# Journal des versions
-
 ## 0.6.0 — 2 décembre 2026
 
 - Refonte de la page d'accueil et tableau de bord candidat.
@@ -34,6 +42,3 @@ Note : les fonctions cloud nécessitent un projet Supabase configuré. GitHub Pa
 - Adaptation heuristique de la difficulté et priorisation des thèmes.
 - File de questions à revoir et export JSON de la progression.
 - Correction complète affichée après le concours blanc.
-- Conservation de l'URL GitHub Pages existante.
-
-Limite : la progression reste locale au navigateur et n'est pas synchronisée entre appareils.
