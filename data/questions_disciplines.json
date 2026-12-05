@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "language": "fr",
-  "title": "Banque complémentaire — disciplines scientifiques et informatiques",
+  "title": "Banque complémentaire — disciplines scientifiques et informatiques — enrichissement 1.0.0",
   "questions": [
     {
       "id": "MAP-001",
@@ -2147,7 +2147,307 @@
       },
       "answer": "D",
       "explanation": "Avec J=K=1, la bascule JK commute son état à chaque front actif."
+    },
+    {
+      "id": "DISC-101",
+      "track": "maths_appliquees",
+      "topic": "Optimisation convexe",
+      "prompt": "La qualification de Slater pour un problème convexe avec contraintes d'inégalité assure notamment :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "La dualité forte sous les hypothèses usuelles",
+        "B": "L'intégralité de toutes les variables",
+        "C": "L'unicité du minimiseur",
+        "D": "La stricte convexité de l'objectif"
+      },
+      "answer": "A",
+      "explanation": "La condition de Slater est une condition de qualification qui garantit la dualité forte dans le cadre convexe usuel."
+    },
+    {
+      "id": "DISC-102",
+      "track": "maths_appliquees",
+      "topic": "Méthodes numériques",
+      "prompt": "Une méthode itérative est dite convergente si :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "La suite des approximations tend vers une solution lorsque les hypothèses de convergence sont satisfaites",
+        "B": "Chaque itération réduit nécessairement le temps de calcul",
+        "C": "Elle utilise une matrice diagonale",
+        "D": "Elle termine toujours en une itération"
+      },
+      "answer": "A",
+      "explanation": "La convergence concerne la limite de la suite d'approximations vers une solution."
+    },
+    {
+      "id": "DISC-103",
+      "track": "maths_appliquees",
+      "topic": "Statistiques multivariées",
+      "prompt": "La décomposition en valeurs singulières d'une matrice rectangulaire permet notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une approximation de rang faible optimale au sens de la norme de Frobenius",
+        "B": "Une inversion garantie de toute matrice",
+        "C": "Une preuve de normalité des données",
+        "D": "Une classification supervisée directe"
+      },
+      "answer": "A",
+      "explanation": "La troncature de la SVD fournit l'approximation de rang k optimale au sens d'Eckart–Young."
+    },
+    {
+      "id": "DISC-104",
+      "track": "algorithmique",
+      "topic": "Structures de données",
+      "prompt": "Quelle structure permet d'obtenir le minimum en O(1) après construction d'un tas min ?",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Tas binaire min",
+        "B": "Liste simplement chaînée non triée",
+        "C": "Pile",
+        "D": "Table de hachage générale"
+      },
+      "answer": "A",
+      "explanation": "La racine d'un tas min contient le minimum, accessible en temps constant."
+    },
+    {
+      "id": "DISC-105",
+      "track": "algorithmique",
+      "topic": "Graphes",
+      "prompt": "Avec des poids d'arêtes non négatifs, quel algorithme calcule les plus courts chemins depuis une source ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Dijkstra",
+        "B": "Kruskal",
+        "C": "Prim",
+        "D": "DFS seul"
+      },
+      "answer": "A",
+      "explanation": "Dijkstra est correct lorsque les poids sont non négatifs."
+    },
+    {
+      "id": "DISC-106",
+      "track": "algorithmique",
+      "topic": "Programmation dynamique",
+      "prompt": "Dans le problème du sac à dos 0/1, pourquoi ne peut-on pas traiter un objet plusieurs fois dans la mise à jour descendante classique ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La mise à jour descendante évite de réutiliser la valeur créée par le même objet",
+        "B": "Parce que les poids sont toujours négatifs",
+        "C": "Parce que la capacité augmente à chaque étape",
+        "D": "Parce que la fonction objectif est concave"
+      },
+      "answer": "A",
+      "explanation": "La mise à jour descendante garantit que l'état utilisé provient de l'itération précédente."
+    },
+    {
+      "id": "DISC-107",
+      "track": "bases_donnees",
+      "topic": "Transactions",
+      "prompt": "Dans les propriétés ACID, l'isolation vise à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Contrôler les effets des transactions concurrentes comme si elles étaient exécutées selon un ordre admissible",
+        "B": "Garantir la sauvegarde physique des disques",
+        "C": "Éliminer toute contrainte d'intégrité",
+        "D": "Compresser les tables"
+      },
+      "answer": "A",
+      "explanation": "L'isolation définit le comportement observable des transactions concurrentes."
+    },
+    {
+      "id": "DISC-108",
+      "track": "bases_donnees",
+      "topic": "Normalisation",
+      "prompt": "Une relation est en troisième forme normale si, pour toute dépendance fonctionnelle non triviale X→A, au moins une condition est satisfaite :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "X est une super-clé ou A est un attribut premier",
+        "B": "X contient exactement un attribut",
+        "C": "A est toujours une clé étrangère",
+        "D": "La relation ne possède aucun index"
+      },
+      "answer": "A",
+      "explanation": "C'est la caractérisation classique de la 3FN."
+    },
+    {
+      "id": "DISC-109",
+      "track": "bases_donnees",
+      "topic": "Indexation",
+      "prompt": "Quel compromis caractérise généralement un index B+ dans une base relationnelle ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Accélération des recherches au prix d'espace et de coûts de maintenance lors des écritures",
+        "B": "Réduction garantie de la taille de toutes les tables",
+        "C": "Suppression des verrous",
+        "D": "Remplacement des clés primaires"
+      },
+      "answer": "A",
+      "explanation": "Un index améliore les accès mais doit être maintenu lors des insertions, suppressions et mises à jour."
+    },
+    {
+      "id": "DISC-110",
+      "track": "reseaux",
+      "topic": "TCP",
+      "prompt": "Quel mécanisme TCP permet au récepteur de limiter la quantité de données non acquittées ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Fenêtre de réception annoncée",
+        "B": "TTL IP",
+        "C": "Résolution ARP",
+        "D": "Masque de sous-réseau"
+      },
+      "answer": "A",
+      "explanation": "La fenêtre de réception participe au contrôle de flux TCP."
+    },
+    {
+      "id": "DISC-111",
+      "track": "reseaux",
+      "topic": "Routage",
+      "prompt": "Dans OSPF, le calcul des routes repose principalement sur :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'algorithme de Dijkstra sur une base topologique de liens",
+        "B": "Le protocole de résolution d'adresses",
+        "C": "Un apprentissage par renforcement obligatoire",
+        "D": "Le chiffrement des paquets"
+      },
+      "answer": "A",
+      "explanation": "OSPF est un protocole à état de liens qui calcule les plus courts chemins."
+    },
+    {
+      "id": "DISC-112",
+      "track": "reseaux",
+      "topic": "Adressage IPv6",
+      "prompt": "Quelle est la longueur d'une adresse IPv6 ?",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "128 bits",
+        "B": "32 bits",
+        "C": "48 bits",
+        "D": "64 bits"
+      },
+      "answer": "A",
+      "explanation": "Une adresse IPv6 comporte 128 bits."
+    },
+    {
+      "id": "DISC-113",
+      "track": "genie_logiciel",
+      "topic": "Tests",
+      "prompt": "Un test de mutation évalue principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La capacité de la suite de tests à détecter de petites modifications artificielles du programme",
+        "B": "La vitesse du compilateur",
+        "C": "La conformité visuelle de l'interface",
+        "D": "Le nombre de développeurs"
+      },
+      "answer": "A",
+      "explanation": "Les mutants introduisent des changements contrôlés ; les tests efficaces doivent les faire échouer."
+    },
+    {
+      "id": "DISC-114",
+      "track": "genie_logiciel",
+      "topic": "Architecture",
+      "prompt": "Le principe d'inversion des dépendances recommande :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Que les modules de haut niveau et de bas niveau dépendent d'abstractions",
+        "B": "Que toutes les classes héritent d'une seule classe concrète",
+        "C": "De supprimer les interfaces",
+        "D": "De coupler les modules aux détails d'implémentation"
+      },
+      "answer": "A",
+      "explanation": "Le principe DIP réduit le couplage aux détails concrets grâce aux abstractions."
+    },
+    {
+      "id": "DISC-115",
+      "track": "genie_logiciel",
+      "topic": "Qualité",
+      "prompt": "La dette technique désigne :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Le coût futur potentiel des choix techniques qui privilégient un gain immédiat au détriment de la maintenabilité",
+        "B": "Le coût d'achat du matériel uniquement",
+        "C": "Le nombre de lignes de code",
+        "D": "La durée d'une compilation"
+      },
+      "answer": "A",
+      "explanation": "La dette technique représente des compromis qui peuvent accroître les coûts de maintenance futurs."
+    },
+    {
+      "id": "DISC-116",
+      "track": "systemes",
+      "topic": "Mémoire virtuelle",
+      "prompt": "Une faute de page se produit lorsque :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Une page référencée n'est pas présente en mémoire physique selon l'état de traduction courant",
+        "B": "Le processeur dépasse sa fréquence",
+        "C": "Un fichier est renommé",
+        "D": "Le cache L1 est toujours vide"
+      },
+      "answer": "A",
+      "explanation": "Le système doit traiter l'accès à une page absente de la mémoire physique."
+    },
+    {
+      "id": "DISC-117",
+      "track": "systemes",
+      "topic": "Concurrence",
+      "prompt": "Un interblocage nécessite classiquement la réunion de combien de conditions de Coffman ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Quatre",
+        "B": "Deux",
+        "C": "Trois",
+        "D": "Cinq"
+      },
+      "answer": "A",
+      "explanation": "Les quatre conditions sont exclusion mutuelle, détention et attente, absence de préemption et attente circulaire."
+    },
+    {
+      "id": "DISC-118",
+      "track": "systemes",
+      "topic": "Ordonnancement",
+      "prompt": "Dans un ordonnanceur préemptif à priorité fixe, quel risque existe pour les tâches de faible priorité ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La famine si les tâches prioritaires sont continuellement activées",
+        "B": "Une exécution toujours plus rapide",
+        "C": "La disparition des interruptions",
+        "D": "Une absence de commutations de contexte"
+      },
+      "answer": "A",
+      "explanation": "Une charge permanente de haute priorité peut empêcher les tâches moins prioritaires de progresser."
+    },
+    {
+      "id": "DISC-119",
+      "track": "biologie",
+      "topic": "Génétique moléculaire",
+      "prompt": "Lors de la transcription chez les eucaryotes, l'ARN polymérase II synthétise principalement :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "Les pré-ARN messagers",
+        "B": "Les protéines ribosomiques",
+        "C": "L'ADN mitochondrial exclusivement",
+        "D": "Les phospholipides"
+      },
+      "answer": "A",
+      "explanation": "L'ARN polymérase II transcrit les gènes codant les protéines en pré-ARNm."
+    },
+    {
+      "id": "DISC-120",
+      "track": "biologie",
+      "topic": "Microbiologie",
+      "prompt": "La coloration de Gram différencie les bactéries principalement selon :",
+      "difficulty": "Intermédiaire",
+      "choices": {
+        "A": "La structure et la composition de leur enveloppe cellulaire",
+        "B": "Leur vitesse de division uniquement",
+        "C": "Leur taille du génome uniquement",
+        "D": "Leur capacité à former des spores exclusivement"
+      },
+      "answer": "A",
+      "explanation": "La différence de paroi, notamment la couche de peptidoglycane et la membrane externe, explique la réaction de Gram."
     }
   ],
-  "question_count": 143
+  "question_count": 163
 }
