@@ -2,7 +2,7 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
- > Version web : `0.8.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
+ > Version web : `1.0.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
 > Le moteur Python et les outils d'atelier de questions restent disponibles.
 
 ## Objectifs
@@ -212,3 +212,8 @@ La banque web contient actuellement 100 questions IA, 100 questions RO et 100 qu
 - Données locales v0.6.0 conservées : la clé de stockage du navigateur reste inchangée.
 
 **Configuration requise :** renseigner l’URL Supabase et la clé publique anon/publishable dans `index.html`, puis appliquer `supabase/schema.sql`. Ne jamais placer une clé `service_role` dans le navigateur. Sans cette configuration, le site reste utilisable en mode local. Voir [AUTH_SETUP.md](./AUTH_SETUP.md).
+
+
+## Version web 1.0.0
+
+La version web propose désormais 497 questions enregistrées : 112 en IA, 112 en recherche opérationnelle, 110 dans le socle scientifique commun et 163 dans les disciplines complémentaires. Le moteur valide la structure des questions au chargement et permet des sessions jusqu’à 100 questions. Certaines banques historiques conservent des variantes proches ; les statistiques de volume ne doivent donc pas être interprétées comme un nombre équivalent de notions distinctes.
