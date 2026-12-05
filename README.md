@@ -2,9 +2,21 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
- > Version web : `1.0.0` — tableau de bord local, profil candidat, révision ciblée, examens chronométrés et adaptation de difficulté.
+  > Version web : `1.1.0` — tableau de bord, comptes candidats, synchronisation Supabase, révision ciblée et entraînement adaptatif par maîtrise des thèmes.
 > Le moteur Python et les outils d'atelier de questions restent disponibles.
 
+## Version web 1.1.0 — entraînement adaptatif et maîtrise par thème
+
+- Nouveau mode « Entraînement adaptatif » : sélection prioritaire des thèmes dont le taux de réussite est le plus faible, tout en conservant les thèmes peu évalués dans la rotation.
+- Suivi détaillé par thème : nombre de tentatives, réponses correctes et date de dernière activité.
+- Statistiques de maîtrise visibles sur l'accueil, avec les thèmes à renforcer.
+- Les statistiques par thème sont conservées dans le stockage local existant et incluses dans la synchronisation/restauration Supabase.
+- Le schéma de progression est rétrocompatible : les anciens profils sans topicStats sont initialisés automatiquement, sans effacer l'historique.
+- Le mode adaptatif fournit une correction après chaque réponse ; le concours blanc conserve la correction en fin d'épreuve et indique les réponses réussies/à revoir.
+- Traduction des nouveaux éléments en français, anglais et arabe.
+- Cache des banques actualisé en v=110 pour éviter de réutiliser les ressources de la version précédente.
+
+Le moteur adaptatif utilise les résultats réellement observés par thème. Il s'agit d'une aide pédagogique indicative, pas d'une mesure psychométrique ni d'une garantie de réussite. La banque reste celle de la version 1.0.0 (497 entrées) : cette livraison améliore le moteur et le suivi, sans prétendre avoir ajouté 497 nouvelles questions.
 ## Objectifs
 
 - Proposer des cours, QCM, exercices et examens blancs de niveau avancé.
@@ -214,6 +226,6 @@ La banque web contient actuellement 100 questions IA, 100 questions RO et 100 qu
 **Configuration requise :** renseigner l’URL Supabase et la clé publique anon/publishable dans `index.html`, puis appliquer `supabase/schema.sql`. Ne jamais placer une clé `service_role` dans le navigateur. Sans cette configuration, le site reste utilisable en mode local. Voir [AUTH_SETUP.md](./AUTH_SETUP.md).
 
 
-## Version web 1.0.0
+## Version web 1.0.0 (historique)
 
 La version web propose désormais 497 questions enregistrées : 112 en IA, 112 en recherche opérationnelle, 110 dans le socle scientifique commun et 163 dans les disciplines complémentaires. Le moteur valide la structure des questions au chargement et permet des sessions jusqu’à 100 questions. Certaines banques historiques conservent des variantes proches ; les statistiques de volume ne doivent donc pas être interprétées comme un nombre équivalent de notions distinctes.
