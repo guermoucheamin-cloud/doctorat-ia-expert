@@ -54,3 +54,34 @@ create policy "Admins can read all candidate progress"
 
 -- Rafraîchir le cache API après création/modification des tables.
 notify pgrst, 'reload schema';
+
+
+-- Boîte à idées : envoi public, consultation réservée aux administrateurs.
+create table if not exists public.suggestion_box (
+  id bigint generated always as identity primary key,
+  suggestion varchar(30) not null check (char_length(btrim(suggestion)) between 1 and 30),
+  created_at timestamptz not null default now()
+);
+alter table public.suggestion_box enable row level security;
+revoke all on public.suggestion_box from anon, authenticated;
+grant insert on public.suggestion_box to anon, authenticated;
+grant select on public.suggestion_box to authenticated;
+
+drop policy if exists "Anyone can submit an idea" on public.suggestion_box;
+create policy "Anyone can submit an idea"
+  on public.suggestion_box for insert
+  to anon, authenticated
+  with check (char_length(btrim(suggestion)) between 1 and 30);
+
+drop policy if exists "Only admins can read ideas" on public.suggestion_box;
+create policy "Only admins can read ideas"
+  on public.suggestion_box for select
+  to authenticated
+  using (
+    exists (
+      select 1 from public.admin_users a
+      where a.user_id = auth.uid()
+    )
+  );
+
+notify pgrst, 'reload schema';
