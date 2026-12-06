@@ -3,7 +3,7 @@
   "language": "fr",
   "title": "Banque version 0.5.0 — Recherche opérationnelle — enrichissement 1.0.0",
   "track": "RO",
-  "question_count": 112,
+  "question_count": 115,
   "questions": [
     {
       "id": "RO-001",
@@ -1684,6 +1684,51 @@
       },
       "answer": "A",
       "explanation": "Le théorème minimax garantit l'égalité des valeurs maximin et minimax, notamment pour les jeux finis en stratégies mixtes."
+    },
+    {
+      "id": "RO-113",
+      "track": "RO",
+      "topic": "Conditions d'optimalité",
+      "prompt": "Dans un couple primal-dual linéaire, si une contrainte primale est strictement non saturée à l'optimum, la complémentarité impose que :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "La variable duale associée soit nulle",
+        "B": "La variable duale associée soit strictement positive",
+        "C": "Toutes les variables primales soient nulles",
+        "D": "La valeur optimale soit infinie"
+      },
+      "answer": "A",
+      "explanation": "La condition de complémentarité impose le produit entre l'écart de la contrainte et la variable duale associée égal à zéro. Un écart strictement positif force donc cette variable duale à zéro."
+    },
+    {
+      "id": "RO-114",
+      "track": "RO",
+      "topic": "Flots à coût minimum",
+      "prompt": "Un flot réalisable est de coût minimum si et seulement si son graphe résiduel ne contient :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "De chemin augmentant",
+        "B": "De cycle de coût strictement négatif",
+        "C": "De sommet de degré pair",
+        "D": "D'arc de capacité nulle"
+      },
+      "answer": "B",
+      "explanation": "Un cycle résiduel de coût négatif permettrait de modifier le flot en diminuant son coût tout en préservant les bilans de flot. L'absence de tels cycles caractérise l'optimalité."
+    },
+    {
+      "id": "RO-115",
+      "track": "RO",
+      "topic": "Problème d'affectation",
+      "prompt": "Quelle complexité temporelle est classiquement associée à l'algorithme hongrois pour un problème d'affectation carré de taille n ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(n)",
+        "B": "O(n²)",
+        "C": "O(n³)",
+        "D": "O(2ⁿ)"
+      },
+      "answer": "C",
+      "explanation": "La version classique de l'algorithme hongrois résout le problème d'affectation en temps polynomial O(n³) pour une matrice carrée dense."
     }
   ]
 }
