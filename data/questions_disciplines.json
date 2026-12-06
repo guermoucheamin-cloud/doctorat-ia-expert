@@ -30,7 +30,7 @@
         "C": "Var(X)Var(Y)",
         "D": "Var(X)+Var(Y)+2"
       },
-      "answer": "B",
+      "answer": "A",
       "explanation": "L'indépendance implique Cov(X,Y)=0 ; le terme croisé disparaît dans la variance de la somme."
     },
     {
