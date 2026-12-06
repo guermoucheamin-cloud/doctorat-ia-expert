@@ -197,14 +197,18 @@ async function signIn(){
  finally{btn.disabled=false}
 }
 async function resetPassword(){
- if(!authClient){authStatus('Service de compte non initialisé. Actualisez la page puis réessayez.');return}
  const email=document.getElementById('authEmail').value.trim();
- if(!email){authStatus('Saisissez votre adresse e-mail dans le champ prévu avant de demander la réinitialisation.');return}
+ const button=document.querySelector('button[onclick="resetPassword()"]');
+ if(!email){authStatus('Saisissez d’abord guermoucheamin@gmail.com dans le champ Adresse e-mail.');document.getElementById('authEmail').focus();return}
+ if(!authClient){authStatus('Le service de compte n’est pas prêt. Vérifiez Internet, puis actualisez la page.');return}
+ if(button){button.disabled=true;button.textContent='Envoi en cours…'}
+ authStatus('Demande de réinitialisation en cours pour '+email+'…');
  try{
   const {error}=await authClient.auth.resetPasswordForEmail(email,{redirectTo:SITE_REDIRECT_URL});
   if(error)throw error;
-  authStatus('Un lien de réinitialisation a été envoyé à '+email+'. Consultez votre boîte de réception.');
- }catch(e){authStatus('Réinitialisation impossible : '+(e.message||'erreur inconnue'))}
+  authStatus('Demande envoyée à Supabase pour '+email+'. Vérifiez votre boîte de réception et les courriers indésirables.');
+ }catch(e){authStatus('Échec de la réinitialisation : '+(e.message||'erreur inconnue'))}
+ finally{if(button){button.disabled=false;button.textContent='Mot de passe oublié ?'}}
 }
 async function updatePassword(){
  if(!authClient){authStatus('Service de compte non initialisé.');return}
@@ -362,4 +366,4 @@ function setLanguage(lang){
 
 function goHome(){clearInterval(timerId);show('home');stats()}
 document.getElementById('candidate').value=state.candidate||'';document.getElementById('candidate').addEventListener('change',e=>{state.candidate=e.target.value.trim();saveState()});stats();
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" onerror="document.getElementById('authMessage').textContent='Impossible de charger le service de compte. Vérifie ta connexion Internet puis actualise la page.'"></script><script>initAuth();</script></body></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" onload="initAuth()" onerror="document.getElementById('authMessage').textContent='Impossible de charger Supabase. Vérifiez Internet puis actualisez la page.';document.getElementById('syncStatus').textContent='Service de compte indisponible : bibliothèque Supabase non chargée.'"></script></body></html>
