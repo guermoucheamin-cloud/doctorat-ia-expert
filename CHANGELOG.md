@@ -1,5 +1,19 @@
 # Journal des versions
 
+## 1.3.0 — 6 décembre 2026
+
+- Ajout d'un programme de révision personnalisé sur 7 jours, construit à partir des statistiques par thème, des erreurs et du parcours sélectionné.
+- Paramétrage facultatif de la date du concours et du temps quotidien disponible ; le programme est conservé dans le profil local et inclus dans la synchronisation/restauration Supabase.
+- Tableau de bord candidat enrichi : meilleur résultat, moyenne des cinq dernières sessions et évolution des sept dernières sessions.
+- Espace administrateur enrichi avec les cinq thèmes les moins maîtrisés parmi les profils synchronisés, sans élargir les droits d'accès : le contrôle du rôle et les politiques RLS restent requis.
+- Ajout de neuf questions originales : trois en IA, trois en recherche opérationnelle et trois dans le socle commun.
+- Banque web portée à 506 entrées : 115 IA, 115 RO, 113 socle commun et 163 disciplines complémentaires.
+- Cache des banques actualisé en v=130.
+- Correction de l'effacement local : seule la progression du profil actuellement actif est supprimée ; la sauvegarde cloud n'est pas supprimée.
+- Conservation des clés de stockage existantes, de l'isolation invité/compte et du schéma Supabase : aucune migration SQL n'est requise.
+
+Note pédagogique : la sélection adaptative et le programme de révision reposent sur des règles déterministes et les résultats enregistrés. Cette version n'intègre pas de service LLM externe et ne prétend pas fournir une évaluation psychométrique validée. Les nouvelles questions doivent être relues scientifiquement avant tout usage officiel.
+
 ## 1.1.0 — 5 décembre 2026
 
 - Ajout d'un mode d'entraînement adaptatif qui priorise les thèmes les moins maîtrisés, sans abandonner les thèmes peu évalués.
