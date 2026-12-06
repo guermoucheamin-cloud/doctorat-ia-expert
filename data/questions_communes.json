@@ -3,7 +3,7 @@
   "language": "fr",
   "title": "Banque version 0.5.0 — Socle scientifique commun — enrichissement 1.0.0",
   "track": "COMMUN",
-  "question_count": 110,
+  "question_count": 113,
   "questions": [
     {
       "id": "COM-001",
@@ -1654,6 +1654,51 @@
       },
       "answer": "A",
       "explanation": "Pour X≥0 et a>0, P(X≥a)≤E[X]/a."
+    },
+    {
+      "id": "COM-111",
+      "track": "COMMUN",
+      "topic": "Validation croisée",
+      "prompt": "Dans une validation croisée stratifiée pour une classification, chaque pli vise à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Conserver approximativement les proportions des classes",
+        "B": "Contenir exactement le même nombre d'observations de chaque classe, quelles que soient les données",
+        "C": "Utiliser les étiquettes du jeu de test pendant l'entraînement",
+        "D": "Supprimer les classes minoritaires"
+      },
+      "answer": "A",
+      "explanation": "La stratification maintient autant que possible la distribution relative des classes dans chaque pli, ce qui est utile notamment en présence de déséquilibre."
+    },
+    {
+      "id": "COM-112",
+      "track": "COMMUN",
+      "topic": "Algèbre linéaire",
+      "prompt": "Le théorème spectral réel garantit que toute matrice réelle symétrique :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Est nécessairement inversible",
+        "B": "Est diagonalisable dans une base orthonormée",
+        "C": "Possède uniquement des valeurs propres positives",
+        "D": "Est triangulaire supérieure dans la base canonique"
+      },
+      "answer": "B",
+      "explanation": "Une matrice réelle symétrique admet une diagonalisation orthogonale : ses valeurs propres sont réelles et ses vecteurs propres peuvent former une base orthonormée."
+    },
+    {
+      "id": "COM-113",
+      "track": "COMMUN",
+      "topic": "Complexité",
+      "prompt": "Pour établir qu'un problème de décision est NP-complet, il faut démontrer :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Qu'il appartient à P uniquement",
+        "B": "Qu'il est NP-difficile uniquement",
+        "C": "Qu'il appartient à NP et qu'il est NP-difficile",
+        "D": "Qu'il ne possède aucune solution polynomiale connue"
+      },
+      "answer": "C",
+      "explanation": "La NP-complétude exige les deux propriétés : appartenance à NP et NP-difficulté, généralement établie par une réduction polynomiale depuis un problème NP-complet connu."
     }
   ]
 }
