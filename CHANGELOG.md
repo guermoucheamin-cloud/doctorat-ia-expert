@@ -7,6 +7,7 @@
 - Tableau de bord candidat enrichi : meilleur résultat, moyenne des cinq dernières sessions et évolution des sept dernières sessions.
 - Espace administrateur enrichi avec les cinq thèmes les moins maîtrisés parmi les profils synchronisés, sans élargir les droits d'accès : le contrôle du rôle et les politiques RLS restent requis.
 - Ajout de neuf questions originales : trois en IA, trois en recherche opérationnelle et trois dans le socle commun.
+- Correction de la réponse de la question MAP-002 : la variance de la somme de deux variables indépendantes est la somme de leurs variances.
 - Banque web portée à 506 entrées : 115 IA, 115 RO, 113 socle commun et 163 disciplines complémentaires.
 - Cache des banques actualisé en v=130.
 - Correction de l'effacement local : seule la progression du profil actuellement actif est supprimée ; la sauvegarde cloud n'est pas supprimée.
