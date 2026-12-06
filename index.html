@@ -361,13 +361,24 @@ function renderStudyPlan(){
 function generateStudyPlan(){
  const t=PLAN_TEXT[currentUiLanguage]||PLAN_TEXT.fr,date=document.getElementById('examDate').value,hours=Number(document.getElementById('studyHours').value)||1.5;
  if(date&&new Date(date+'T23:59:59').getTime()<Date.now()){alert(currentUiLanguage==='ar'?'يرجى اختيار تاريخ مستقبلي.':currentUiLanguage==='en'?'Choose a future exam date.':'Choisis une date de concours future.');return}
- const observed=Object.values(state.topicStats||{}).filter(v=>v&&v.attempts>0).sort((a,b)=>(a.correct/a.attempts)-(b.correct/b.attempts));
  const track=document.getElementById('track').value;
+ const observed=Object.values(state.topicStats||{}).filter(v=>v&&v.attempts>0&&(track==='all'||v.track===track)).sort((a,b)=>(a.correct/a.attempts)-(b.correct/b.attempts));
  const defaults={
   ia:['Apprentissage supervisé','Réseaux de neurones et Deep Learning','Validation et généralisation','Clustering et réduction de dimension','Transformers, LLM et RAG','Évaluation des modèles','Optimisation et régularisation'],
   ro:['Programmation linéaire et simplexe','Dualité et complémentarité','Optimisation combinatoire','Graphes et plus courts chemins','Programmation dynamique','Ordonnancement','Optimisation robuste et stochastique'],
   communes:['Complexité algorithmique','Classes P, NP et réductions','Algèbre linéaire','Probabilités et statistiques','Structures de données','Optimisation numérique','Méthodes de preuve'],
-  all:['Intelligence artificielle','Recherche opérationnelle','Complexité algorithmique','Probabilités et statistiques','Optimisation','Bases de données','Algorithmique']
+  all:['Intelligence artificielle','Recherche opérationnelle','Complexité algorithmique','Probabilités et statistiques','Optimisation','Bases de données','Algorithmique'],
+  maths_appliquees:['Algèbre numérique','Probabilités','Analyse numérique','Optimisation continue','Équations différentielles','Statistiques','Calcul matriciel'],
+  algorithmique:['Complexité','Graphes','Programmation dynamique','Structures de données','Récursivité','Algorithmes gloutons','Réductions polynomiales'],
+  bases_donnees:['Modèle relationnel','Normalisation','Transactions ACID','Index et optimisation SQL','Concurrence','Entrepôts de données','NoSQL'],
+  reseaux:['Modèle OSI et TCP/IP','Routage','Contrôle de congestion','Sécurité réseau','DNS et DHCP','Réseaux sans fil','Qualité de service'],
+  genie_logiciel:['Conception UML','Patrons de conception','Tests logiciels','Architecture logicielle','Gestion de projet','Qualité et dette technique','Intégration continue'],
+  systemes:['Processus et threads','Ordonnancement','Mémoire virtuelle','Synchronisation','Systèmes de fichiers','Interblocages','Virtualisation'],
+  biologie:['Biologie moléculaire','Génétique','Bioinformatique','Protéines','Expression génique','Phylogénie','Statistiques biologiques'],
+  chimie:['Thermodynamique','Cinétique chimique','Équilibres','Liaisons chimiques','Spectroscopie','Électrochimie','Chimie organique'],
+  physique:['Mécanique','Électromagnétisme','Thermodynamique','Optique','Physique quantique','Ondes','Méthodes numériques'],
+  maths:['Algèbre linéaire','Analyse','Probabilités','Statistiques','Optimisation','Équations différentielles','Topologie'],
+  electronique:['Circuits analogiques','Électronique numérique','Semi-conducteurs','Signaux et systèmes','Automatique','Convertisseurs','Traitement du signal']
  };
  const selected=observed.slice(0,7).map(v=>({topic:(labels[v.track]||v.track)+' · '+v.topic,accuracy:v.correct/v.attempts}));
  const fallback=defaults[track]||defaults.all;
