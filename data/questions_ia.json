@@ -3,7 +3,7 @@
   "language": "fr",
   "title": "Banque version 0.5.0 — Intelligence artificielle — enrichissement 1.0.0",
   "track": "IA",
-  "question_count": 112,
+  "question_count": 115,
   "questions": [
     {
       "id": "IA-001",
@@ -1684,6 +1684,51 @@
       },
       "answer": "A",
       "explanation": "Le récupérateur fournit au générateur un contexte documentaire pertinent, sans garantir à lui seul l'exactitude."
+    },
+    {
+      "id": "IA-113",
+      "track": "IA",
+      "topic": "Calibration des modèles",
+      "prompt": "Un classifieur probabiliste est bien calibré lorsque :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Sa précision globale dépasse toujours 95 %",
+        "B": "Il classe parfaitement les observations par ordre de risque",
+        "C": "Parmi les prédictions annoncées à 0,8, environ 80 % sont correctes",
+        "D": "Son seuil de décision vaut nécessairement 0,5"
+      },
+      "answer": "C",
+      "explanation": "La calibration compare les probabilités annoncées aux fréquences empiriques : les prédictions proches de 0,8 doivent être correctes environ 80 % du temps."
+    },
+    {
+      "id": "IA-114",
+      "track": "IA",
+      "topic": "Fuite de données",
+      "prompt": "Pour éviter une fuite de données lors d'une normalisation avant validation, il faut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Ajuster le normaliseur uniquement sur l'ensemble d'entraînement puis transformer validation et test",
+        "B": "Ajuster le normaliseur sur toutes les observations avant le découpage",
+        "C": "Normaliser uniquement les étiquettes de test",
+        "D": "Calculer les statistiques de normalisation sur le jeu de test"
+      },
+      "answer": "A",
+      "explanation": "Les paramètres de prétraitement doivent être appris exclusivement sur les données d'entraînement de chaque partition, puis appliqués aux autres partitions."
+    },
+    {
+      "id": "IA-115",
+      "track": "IA",
+      "topic": "Transformers et attention",
+      "prompt": "Dans l'attention produit scalaire mise à l'échelle, la division par √dₖ sert principalement à :",
+      "difficulty": "Doctoral",
+      "choices": {
+        "A": "Réduire le nombre de têtes d'attention",
+        "B": "Éviter que les produits scalaires deviennent trop grands et saturent le softmax",
+        "C": "Garantir que toutes les valeurs d'attention soient identiques",
+        "D": "Supprimer les embeddings positionnels"
+      },
+      "answer": "B",
+      "explanation": "La variance des produits scalaires croît avec la dimension des clés ; la mise à l'échelle stabilise les logits et les gradients du softmax."
     }
   ]
 }
