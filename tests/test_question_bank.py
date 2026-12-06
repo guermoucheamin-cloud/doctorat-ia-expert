@@ -4,12 +4,12 @@ from src.question_bank import load_bank, filter_questions
 
 class QuestionBankTests(unittest.TestCase):
     def test_load_each_track(self):
-        self.assertEqual(len(load_bank("ia")), 112)
-        self.assertEqual(len(load_bank("ro")), 112)
-        self.assertEqual(len(load_bank("communes")), 110)
+        self.assertEqual(len(load_bank("ia")), 115)
+        self.assertEqual(len(load_bank("ro")), 115)
+        self.assertEqual(len(load_bank("communes")), 113)
 
     def test_load_all(self):
-        self.assertEqual(len(load_bank("all")), 334)
+        self.assertEqual(len(load_bank("all")), 343)
 
     def test_filter_by_topic(self):
         bank = load_bank("ia")
