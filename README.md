@@ -1,9 +1,21 @@
-# Doctorat IA Expert
+# Préparation Doctorale
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
-  > Version web : `1.1.0` — tableau de bord, comptes candidats, synchronisation Supabase, révision ciblée et entraînement adaptatif par maîtrise des thèmes.
+  > Version web : `1.3.0` — tableau de bord, comptes candidats, synchronisation Supabase, révision ciblée et entraînement adaptatif par maîtrise des thèmes.
 > Le moteur Python et les outils d'atelier de questions restent disponibles.
+
+## Version web 1.3.0 — programme personnalisé et analyse des résultats
+
+- Programme de révision sur 7 jours à partir des thèmes fragiles et des erreurs enregistrées.
+- Date du concours facultative et choix du temps de travail quotidien.
+- Programme conservé dans le profil local et intégré à la synchronisation/restauration Supabase.
+- Tableau de bord candidat avec meilleur score, moyenne récente et évolution des sept dernières sessions.
+- Espace administrateur : synthèse des thèmes à renforcer dans les profils synchronisés, sous réserve du rôle administrateur et des politiques RLS.
+- Banque web enrichie de neuf questions : 115 IA, 115 RO, 113 socle commun et 163 disciplines complémentaires, soit 506 entrées.
+
+Le programme et l'entraînement adaptatif sont fondés sur des règles pédagogiques et les résultats observés ; aucun service LLM externe n'est appelé par cette version. Les questions ajoutées nécessitent une relecture scientifique avant utilisation comme épreuve officielle. Aucune migration SQL n'est nécessaire pour cette mise à jour.
+
 
 ## Version web 1.1.0 — entraînement adaptatif et maîtrise par thème
 
