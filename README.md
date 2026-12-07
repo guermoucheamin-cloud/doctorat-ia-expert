@@ -2,7 +2,7 @@
 
 Assistant pédagogique open-source pour préparer les concours de doctorat en **Intelligence Artificielle (IA)** et **Recherche Opérationnelle (RO)**.
 
-  > Version web : `1.3.0` — tableau de bord, comptes candidats, synchronisation Supabase, révision ciblée et entraînement adaptatif par maîtrise des thèmes.
+  > Version web en préparation : `1.5.0` — assistant doctoral hybride (mode local + IA externe facultative), sur la branche `feature/v1.5.0-hybrid-ai`. La version publiée sur `main` reste `1.4.0` jusqu'à validation.
 > Le moteur Python et les outils d'atelier de questions restent disponibles.
 
 ## Version web 1.3.0 — programme personnalisé et analyse des résultats
@@ -241,3 +241,18 @@ La banque web contient actuellement 100 questions IA, 100 questions RO et 100 qu
 ## Version web 1.0.0 (historique)
 
 La version web propose désormais 497 questions enregistrées : 112 en IA, 112 en recherche opérationnelle, 110 dans le socle scientifique commun et 163 dans les disciplines complémentaires. Le moteur valide la structure des questions au chargement et permet des sessions jusqu’à 100 questions. Certaines banques historiques conservent des variantes proches ; les statistiques de volume ne doivent donc pas être interprétées comme un nombre équivalent de notions distinctes.
+
+
+## Version web 1.5.0 — assistant doctoral à architecture hybride
+
+Cette version est préparée sur la branche `feature/v1.5.0-hybrid-ai` et n'est pas encore publiée sur `main`.
+
+- Assistant pédagogique local disponible sans compte et sans service IA externe.
+- Tuteur IA externe facultatif via une Supabase Edge Function ; la clé fournisseur reste côté serveur.
+- Repli automatique vers le mode local si le service externe n'est pas activé ou devient indisponible.
+- Personnalisation à partir du parcours et d'un résumé des thèmes à renforcer.
+- Les échanges avec le tuteur ne sont pas ajoutés à l'historique de progression.
+- Limitation serveur à 15 requêtes IA par compte et par jour ; modèle par défaut `gpt-6-luna`.
+- Migration SQL strictement additive pour le quota : aucune suppression ou modification des comptes, progressions, historiques, rôles administrateur ou suggestions.
+
+Voir [AI_V1_5_SETUP.md](./AI_V1_5_SETUP.md) pour l'activation Supabase, les secrets à configurer et la procédure de validation. L'IA externe reste désactivée tant que la fonction Edge et le secret `OPENAI_API_KEY` ne sont pas configurés.
