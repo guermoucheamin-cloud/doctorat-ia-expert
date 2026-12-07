@@ -252,7 +252,7 @@ Cette version est préparée sur la branche `feature/v1.5.0-hybrid-ai` et n'est 
 - Repli automatique vers le mode local si le service externe n'est pas activé ou devient indisponible.
 - Personnalisation à partir du parcours et d'un résumé des thèmes à renforcer.
 - Les échanges avec le tuteur ne sont pas ajoutés à l'historique de progression.
-- Limitation serveur à 15 requêtes IA par compte et par jour ; modèle par défaut `gpt-4o-mini`.
+- Limitation serveur à 15 requêtes IA par compte et par jour ; modèle par défaut `gpt-6-luna`.
 - Migration SQL strictement additive pour le quota : aucune suppression ou modification des comptes, progressions, historiques, rôles administrateur ou suggestions.
 
 Voir [AI_V1_5_SETUP.md](./AI_V1_5_SETUP.md) pour l'activation Supabase, les secrets à configurer et la procédure de validation. L'IA externe reste désactivée tant que la fonction Edge et le secret `OPENAI_API_KEY` ne sont pas configurés.
