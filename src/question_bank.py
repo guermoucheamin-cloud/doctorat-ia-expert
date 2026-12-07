@@ -39,16 +39,35 @@ def load_bank(track: str = "all", bank_dir: str | Path | None = None) -> list[di
     return questions
 
 def validate_question(question: dict[str, Any]) -> None:
+    if not isinstance(question, dict):
+        raise ValueError("Chaque question doit être un objet JSON.")
     required = {"id", "topic", "prompt", "choices", "answer"}
     missing = required - question.keys()
     if missing:
         raise ValueError(f"Champs manquants : {', '.join(sorted(missing))}")
-    if not isinstance(question["choices"], dict) or len(question["choices"]) < 2:
-        raise ValueError("choices doit contenir au moins deux propositions.")
-    if question["answer"] not in question["choices"]:
+    for field in ("id", "topic", "prompt"):
+        if not isinstance(question[field], str) or not question[field].strip():
+            raise ValueError(f"{field} ne peut pas être vide.")
+    choices = question["choices"]
+    if not isinstance(choices, dict) or not 2 <= len(choices) <= 4:
+        raise ValueError("choices doit contenir entre deux et quatre propositions.")
+    if not set(choices).issubset({"A", "B", "C", "D"}):
+        raise ValueError("Les propositions doivent utiliser les clés A, B, C ou D.")
+    if any(not isinstance(value, str) or not value.strip()
+           for value in choices.values()):
+        raise ValueError("Chaque proposition doit contenir un texte non vide.")
+    if question["answer"] not in choices:
         raise ValueError("La réponse attendue doit être une clé de choices.")
-    if not isinstance(question["prompt"], str) or not question["prompt"].strip():
-        raise ValueError("prompt ne peut pas être vide.")
+    if "explanation" in question and (
+        not isinstance(question["explanation"], str)
+        or not question["explanation"].strip()
+    ):
+        raise ValueError("explanation doit être un texte non vide lorsqu'il est fourni.")
+    if "difficulty" in question and (
+        not isinstance(question["difficulty"], str)
+        or not question["difficulty"].strip()
+    ):
+        raise ValueError("difficulty doit être un texte non vide lorsqu'il est fourni.")
 
 def filter_questions(questions: list[dict[str, Any]], topic: str | None = None,
                      difficulty: str | None = None) -> list[dict[str, Any]]:
