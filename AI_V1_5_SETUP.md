@@ -8,7 +8,7 @@ Cette livraison est préparée sur la branche `feature/v1.5.0-hybrid-ai`. Elle n
 - **Mode IA externe, facultatif :** l'application appelle la fonction Supabase `ai-tutor` uniquement lorsqu'un candidat est connecté. La clé du fournisseur IA reste côté serveur, jamais dans `index.html`.
 - **Repli automatique :** si le service externe est désactivé, indisponible ou renvoie une erreur, l'application affiche la réponse locale.
 - Les questions envoyées au tuteur ne sont pas ajoutées à l'historique du candidat. Seule la question, le parcours et un résumé des thèmes faibles sont transmis au service externe.
-- Limite de coût : 15 requêtes par compte et par jour, contrôlées côté serveur. Modèle par défaut : `gpt-4o-mini`, configurable avec `OPENAI_MODEL`.
+- Limite de coût : 15 requêtes par compte et par jour, contrôlées côté serveur. Modèle par défaut : `gpt-6-luna`, configurable avec `OPENAI_MODEL`.
 
 ## Préservation des données
 
@@ -20,14 +20,14 @@ La migration SQL est strictement additive : elle crée uniquement `ai_tutor_usag
 
 1. Dans Supabase → SQL Editor, exécuter `supabase/migrations/20261207_ai_tutor.sql`.
 2. Dans Supabase → Edge Functions, déployer `supabase/functions/ai-tutor/index.ts` comme fonction `ai-tutor` (JWT verification activée).
-3. Ajouter le secret serveur `OPENAI_API_KEY`. Facultativement, définir `OPENAI_MODEL` (par défaut `gpt-4o-mini`).
+3. Ajouter le secret serveur `OPENAI_API_KEY`. Facultativement, définir `OPENAI_MODEL` (par défaut `gpt-6-luna`).
 4. Ne jamais mettre la clé OpenAI ni la clé `service_role` dans le code du navigateur, le dépôt ou GitHub Pages.
 5. Tester avec un compte candidat connecté : une demande doit renvoyer une réponse externe. Sans secret ou sans déploiement, le mode local reste opérationnel.
 
 Déploiement possible avec Supabase CLI :
 ```bash
 supabase secrets set OPENAI_API_KEY=...
-supabase secrets set OPENAI_MODEL=gpt-4o-mini
+supabase secrets set OPENAI_MODEL=gpt-6-luna
 supabase functions deploy ai-tutor
 ```
 
