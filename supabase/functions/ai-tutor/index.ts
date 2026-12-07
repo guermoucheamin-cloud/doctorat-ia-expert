@@ -1,5 +1,5 @@
 // Supabase Edge Function: ai-tutor
-// Secrets required: OPENAI_API_KEY. Optional: OPENAI_MODEL (defaults to gpt-4o-mini).
+// Secrets required: OPENAI_API_KEY. Optional: OPENAI_MODEL (defaults to gpt-6-luna).
 // SUPABASE_URL, SUPABASE_ANON_KEY and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase.
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
@@ -37,7 +37,7 @@ Deno.serve(async (req: Request) => {
   const anonKey = Deno.env.get("SUPABASE_ANON_KEY");
   const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
   const openAiKey = Deno.env.get("OPENAI_API_KEY");
-  const model = Deno.env.get("OPENAI_MODEL") || "gpt-4o-mini";
+  const model = Deno.env.get("OPENAI_MODEL") || "gpt-6-luna";
   if (!supabaseUrl || !anonKey || !serviceKey) {
     return json(503, { error: "Configuration Supabase Edge Function incomplète." });
   }
@@ -95,8 +95,8 @@ Deno.serve(async (req: Request) => {
           { role: "system", content: systemPrompt },
           { role: "user", content: question },
         ],
-        temperature: 0.25,
-        max_tokens: 650,
+        reasoning_effort: "none",
+        max_completion_tokens: 650,
       }),
     });
     if (!aiResponse.ok) {
