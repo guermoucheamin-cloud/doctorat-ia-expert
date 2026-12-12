@@ -17,9 +17,9 @@ Deno.serve(async (req) => {
   const supabaseUrl = Deno.env.get("SUPABASE_URL");
   const anonKey = Deno.env.get("SUPABASE_ANON_KEY");
   const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
-  const braveKey = Deno.env.get("BRAVE_SEARCH_API_KEY");
-  if (!supabaseUrl || !anonKey || !serviceRoleKey || !braveKey) {
-    return json({ error: "Configuration serveur incomplète. Vérifiez les secrets Supabase et BRAVE_SEARCH_API_KEY." }, 503);
+  const tavilyKey = Deno.env.get("TAVILY_API_KEY");
+  if (!supabaseUrl || !anonKey || !serviceRoleKey || !tavilyKey) {
+    return json({ error: "Configuration serveur incomplète. Vérifiez les secrets Supabase et TAVILY_API_KEY." }, 503);
   }
 
   const authHeader = req.headers.get("Authorization") || "";
@@ -52,42 +52,45 @@ Deno.serve(async (req) => {
   if (!quotaAllowed) return json({ error: "Limite quotidienne atteinte : 5 recherches par compte et par jour." }, 429);
 
   const queries = [
-    { q: `"sujet concours doctorat" ${track} ${moduleName} Algérie filetype:pdf`, search_lang: "fr" },
+    { q: `"sujet concours doctorat" ${track} ${moduleName} Algérie filetype:pdf`, language: "French" },
     { q: `concours doctorat ${track} ${moduleName} université Algérie candidat forum`, search_lang: "fr" },
-    { q: `مسابقة الدكتوراه ${track} ${moduleName} الجزائر pdf`, search_lang: "ar" },
+    { q: `مسابقة الدكتوراه ${track} ${moduleName} الجزائر pdf`, language: "Arabic" },
     { q: `موضوع امتحان الدكتوراه ${track} ${moduleName} الجزائر جامعة`, search_lang: "ar" },
   ];
 
   try {
     const responses = await Promise.all(queries.map(async (item) => {
-      const url = new URL("https://api.search.brave.com/res/v1/web/search");
-      url.searchParams.set("q", item.q.slice(0, 600));
-      url.searchParams.set("country", "DZ");
-      url.searchParams.set("search_lang", item.search_lang);
-      url.searchParams.set("count", "10");
-      url.searchParams.set("result_filter", "web");
-      url.searchParams.set("text_decorations", "false");
-      const response = await fetch(url, {
-        headers: { "Accept": "application/json", "X-Subscription-Token": braveKey },
+      const response = await fetch("https://api.tavily.com/search", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          api_key: tavilyKey,
+          query: item.q.slice(0, 600),
+          search_depth: "basic",
+          topic: "general",
+          max_results: 10,
+          include_answer: false,
+          include_raw_content: false,
+        }),
       });
       if (!response.ok) {
         const detail = await response.text();
-        console.error("Brave API error", response.status, detail.slice(0, 500));
-        throw new Error(response.status === 429 ? "Limite temporaire du moteur de recherche atteinte." : "Erreur du moteur de recherche externe.");
+        console.error("Tavily API error", response.status, detail.slice(0, 500));
+        throw new Error(response.status === 429 ? "Quota Tavily atteint ou limite temporaire du moteur de recherche." : "Erreur du moteur de recherche externe.");
       }
       return await response.json();
     }));
 
     const unique = new Map<string, Record<string, unknown>>();
     for (const response of responses) {
-      for (const result of response?.web?.results || []) {
+      for (const result of response?.results || []) {
         if (!result?.url || !/^https?:\/\//i.test(result.url)) continue;
         const url = String(result.url);
         if (unique.has(url)) continue;
         let domain = "";
         try { domain = new URL(url).hostname.replace(/^www\./, ""); } catch { /* ignore malformed host */ }
         const institutional = /\.dz$/i.test(domain) || /univ|universite|university|edu\.|gov\.|researchgate/i.test(domain);
-        const text = `${result.title || ""} ${result.description || ""}`;
+        const text = `${result.title || ""} ${result.content || ""}`;
         const yearMatch = text.match(/\b(20(?:0\d|1\d|2[0-6]))\b/);
         unique.set(url, {
           title: String(result.title || "Document sans titre").slice(0, 300),
