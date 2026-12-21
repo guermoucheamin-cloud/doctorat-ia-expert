@@ -527,7 +527,7 @@ async function searchDoctoralSubjects(){
  if(status)status.textContent='Recherche en cours dans les sources Web francophones et arabophones…';
  if(resultsBox)resultsBox.replaceChildren();
  try{
-  const {data,error}=await authClient.functions.invoke('doctoral-subject-search',{body:{track,track_label:labels[track]||track,module}});
+  const {data,error}=await authClient.functions.invoke('doctorat-subject-search',{body:{track,track_label:labels[track]||track,module}});
   if(error)throw error;
   const results=Array.isArray(data?.results)?data.results:[];
   if(!results.length){if(status)status.textContent='Aucun résultat trouvé pour cette recherche. Essaie un autre intitulé ou une autre formulation.';return}
