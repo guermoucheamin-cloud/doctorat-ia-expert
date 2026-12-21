@@ -2,9 +2,9 @@ name: Python tests
 
 on:
   push:
-    branches: [main]
+    branches: [main, develop-1.7.0]
   pull_request:
-    branches: [main]
+    branches: [main, develop-1.7.0]
 
 jobs:
   test:
