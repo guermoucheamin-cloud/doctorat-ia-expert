@@ -1,0 +1,69 @@
+/* Refonte professionnelle du tableau de bord — branche de développement 1.8.0 */
+:root{
+ --dash-navy:#0b1f43;--dash-blue:#1d5fc2;--dash-blue-soft:#eaf2ff;
+ --dash-ink:#17243a;--dash-muted:#66758c;--dash-border:#e0e8f3;
+ --dash-surface:#fff;--dash-bg:#f3f6fb;--dash-teal:#0e9f91;
+}
+body{max-width:1500px!important;padding:0!important;background:var(--dash-bg)!important;color:var(--dash-ink)}
+main{max-width:none;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;overflow:visible!important}
+main:before{display:none}
+#home.dashboard-layout{display:grid;grid-template-columns:238px minmax(0,1fr);gap:0;min-height:calc(100vh - 36px);align-items:stretch}
+.dashboard-sidebar{background:linear-gradient(180deg,#0b1f43,#102e60);color:#fff;padding:25px 17px;display:flex;flex-direction:column;gap:24px;min-height:100%;position:sticky;top:0;align-self:start;height:100vh}
+.dashboard-brand{padding:4px 8px 20px;border-bottom:1px solid #ffffff24}
+.dashboard-brand .brand-mark{font-size:2rem;line-height:1.2}
+.dashboard-brand strong{display:block;font-size:1.18rem;line-height:1.25;color:#fff}
+.dashboard-brand span{font-size:.78rem;color:#c7d7f2}
+.dashboard-nav{display:grid;gap:7px}
+.dashboard-nav a{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:11px;color:#dbe7fb;text-decoration:none;font-size:.91rem;font-weight:600;transition:background .15s ease,color .15s ease}
+.dashboard-nav a:hover,.dashboard-nav a:focus-visible{background:#ffffff18;color:#fff;outline:none}
+.dashboard-nav a:first-child{background:#1e5fc2;color:#fff;box-shadow:0 5px 14px #06163055}
+.dashboard-sidebar-note{margin-top:auto;padding:14px;border:1px solid #ffffff35;border-radius:14px;background:#ffffff0d;font-size:.82rem;color:#dce8fa;line-height:1.55}
+.dashboard-sidebar-note strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.dashboard-main{min-width:0;padding:clamp(18px,3vw,38px);max-width:1440px;width:100%;margin:0 auto}
+.dashboard-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.dashboard-topbar h1{font-size:clamp(1.5rem,2.4vw,2.15rem);margin:0;color:#102b55;letter-spacing:-.04em}
+.dashboard-kicker{font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--dash-blue)}
+.dashboard-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px;padding:clamp(20px,3vw,32px);border-radius:20px;background:linear-gradient(112deg,#e5efff 0%,#f8fbff 58%,#dceaff 100%);border:1px solid #d5e4fa;box-shadow:0 8px 25px #173d750c;margin-bottom:18px}
+.dashboard-hero h2{font-size:clamp(1.3rem,2.3vw,1.8rem);margin:4px 0 6px;color:#102b55}
+.dashboard-hero p{margin:0;color:#536781;max-width:720px}
+.dashboard-hero-mark{width:88px;height:88px;border-radius:24px;background:linear-gradient(145deg,#1d5fc2,#0e9f91);display:grid;place-items:center;color:#fff;font-size:2.6rem;box-shadow:0 9px 22px #1d5fc233}
+.dashboard-main .panel,.dashboard-main .metric{background:var(--dash-surface);border:1px solid var(--dash-border);border-radius:16px;box-shadow:0 5px 18px #18365c0a}
+.dashboard-main .metric{padding:18px;min-height:105px}
+.dashboard-main .metric strong{font-size:1.8rem;color:#174b91}
+.dashboard-main .metric span{font-weight:600;color:#687991}
+.dashboard-main h2{color:#142f58}
+.dashboard-main label{color:#314766}
+.dashboard-main .grid{gap:13px;margin:18px 0}
+.dashboard-main .actions button{min-height:45px}
+.dashboard-main .primary{background:linear-gradient(135deg,#174b91,#2671d2);border-color:#1d5fc2}
+.dashboard-main .tag{border-radius:999px}
+.dashboard-main .topline{align-items:center}
+.dashboard-main .panel h3{color:#173b70}
+.dashboard-main .trend-track{height:11px;background:#edf2f8}
+.dashboard-main .trend-fill{background:linear-gradient(90deg,#1d5fc2,#0e9f91)}
+.dashboard-main input,.dashboard-main select,.dashboard-main textarea{background:#fff}
+.dashboard-main #accountPanel{border-top:3px solid #1d5fc2}
+.dashboard-main #aiAssistantPanel{border-top:3px solid #7957c8}
+.dashboard-main #doctoralSearchPanel{border-top:3px solid #0e9f91}
+.dashboard-main .study-planner{border-top:3px solid #e3a329}
+footer{max-width:1100px;margin:16px auto!important;padding:12px!important}
+.idea-box,.designer-info{max-width:1100px;margin:12px auto!important}
+@media(max-width:850px){
+ #home.dashboard-layout{grid-template-columns:1fr}
+ .dashboard-sidebar{position:relative;top:auto;height:auto;min-height:0;padding:13px 15px;gap:10px}
+ .dashboard-brand{padding:0 5px 10px;display:flex;align-items:center;gap:10px}
+ .dashboard-brand .brand-mark{font-size:1.6rem}
+ .dashboard-nav{display:flex;overflow-x:auto;gap:6px;padding-bottom:3px}
+ .dashboard-nav a{white-space:nowrap;flex:none;padding:9px 11px;font-size:.82rem}
+ .dashboard-sidebar-note{display:none}
+ .dashboard-main{padding:17px 13px}
+}
+@media(max-width:560px){
+ .dashboard-hero{grid-template-columns:1fr}
+ .dashboard-hero-mark{display:none}
+ .dashboard-main .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dashboard-main .metric{padding:13px;min-height:88px}
+ .dashboard-main .metric strong{font-size:1.45rem}
+ .dashboard-main .actions button{min-width:100%}
+}
+@media(prefers-reduced-motion:reduce){.dashboard-nav a{transition:none}}
