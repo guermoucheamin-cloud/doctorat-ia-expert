@@ -1,0 +1,492 @@
+{
+  "schema_version": "1.0",
+  "title": "Banque de QCM — préparation aux concours linguistiques",
+  "languages": [
+    "fr",
+    "ar",
+    "en"
+  ],
+  "question_count": 30,
+  "questions": [
+    {
+      "id": "LFR-001",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "Dans le modèle de Saussure, le signe linguistique associe :",
+      "choices": {
+        "A": "Un signifiant et un signifié",
+        "B": "Un phonème et un morphème",
+        "C": "Un locuteur et un auditeur",
+        "D": "Une phrase et un contexte"
+      },
+      "answer": "A",
+      "explanation": "Le signifiant est l’image acoustique et le signifié le concept ; leur association forme le signe.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-002",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "En français, /p/ et /b/ constituent une paire minimale dans « pain » et « bain » parce qu’ils :",
+      "choices": {
+        "A": "Diffèrent par le voisement et distinguent deux mots",
+        "B": "Ont le même lieu et le même mode sans contraste",
+        "C": "Sont deux variantes libres d’un même phonème",
+        "D": "Diffèrent uniquement par leur durée"
+      },
+      "answer": "A",
+      "explanation": "Le contraste de voisement entre /p/ et /b/ suffit à distinguer les deux unités lexicales.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-003",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "Dans « relire », quel élément est un préfixe dérivationnel ?",
+      "choices": {
+        "A": "re-",
+        "B": "-lire",
+        "C": "-ire",
+        "D": "-e"
+      },
+      "answer": "A",
+      "explanation": "Le préfixe re- s’ajoute à la base lire et contribue au sens de répétition.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-004",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Dans « Le chercheur que j’ai rencontré publie », le groupe « que j’ai rencontré » est :",
+      "choices": {
+        "A": "Une proposition subordonnée relative",
+        "B": "Une proposition complétive",
+        "C": "Une proposition circonstancielle",
+        "D": "Une proposition indépendante"
+      },
+      "answer": "A",
+      "explanation": "La proposition relative est introduite par que et complète l’antécédent « chercheur ».",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-005",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "La relation entre « médecin » et « professionnel de santé » est principalement une relation de :",
+      "choices": {
+        "A": "Hyponymie",
+        "B": "Antonymie",
+        "C": "Homonymie",
+        "D": "Paronymie"
+      },
+      "answer": "A",
+      "explanation": "« Médecin » désigne une sous-catégorie de la classe plus générale « professionnel de santé ».",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-006",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "L’énoncé « Pourriez-vous fermer la fenêtre ? » fonctionne généralement comme :",
+      "choices": {
+        "A": "Une requête indirecte",
+        "B": "Une assertion descriptive",
+        "C": "Une promesse explicite",
+        "D": "Un acte de nomination"
+      },
+      "answer": "A",
+      "explanation": "La forme interrogative porte sur la capacité, mais l’intention communicative usuelle est de demander la fermeture.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-007",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "La diglossie désigne classiquement une situation où :",
+      "choices": {
+        "A": "Deux variétés ont des fonctions sociales différenciées",
+        "B": "Une langue ne possède aucun dialecte",
+        "C": "Tous les locuteurs utilisent une seule variété",
+        "D": "Deux langues ont nécessairement le même statut"
+      },
+      "answer": "A",
+      "explanation": "La diglossie implique une répartition fonctionnelle et socialement organisée des variétés.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-008",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "Dans l’approche actionnelle du CECRL, l’apprenant est principalement considéré comme :",
+      "choices": {
+        "A": "Un acteur social accomplissant des tâches",
+        "B": "Un répétiteur de structures isolées",
+        "C": "Un récepteur passif de règles",
+        "D": "Un traducteur systématique de chaque phrase"
+      },
+      "answer": "A",
+      "explanation": "L’approche actionnelle place l’apprenant dans des situations où il mobilise ses ressources pour réaliser des tâches.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-009",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "La cohésion textuelle repose notamment sur :",
+      "choices": {
+        "A": "Les reprises, connecteurs et relations grammaticales",
+        "B": "La seule longueur des paragraphes",
+        "C": "L’absence de répétition lexicale",
+        "D": "La ponctuation exclusivement"
+      },
+      "answer": "A",
+      "explanation": "Les mécanismes de référence, de substitution, de connexion et de reprise contribuent à la cohésion.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-010",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "En traductologie, l’équivalence fonctionnelle cherche prioritairement à préserver :",
+      "choices": {
+        "A": "L’effet ou la fonction du message dans le contexte cible",
+        "B": "L’ordre exact de chaque mot source",
+        "C": "La longueur identique des deux textes",
+        "D": "La catégorie grammaticale de chaque unité"
+      },
+      "answer": "A",
+      "explanation": "L’équivalence fonctionnelle privilégie la fonction communicative et l’effet du texte dans la culture d’arrivée.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-001",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "In Saussure’s model, the linguistic sign links:",
+      "choices": {
+        "A": "A signifier and a signified",
+        "B": "A phoneme and a morpheme",
+        "C": "A speaker and a listener",
+        "D": "A sentence and a context"
+      },
+      "answer": "A",
+      "explanation": "The signifier is the sound-image and the signified is the concept; together they form the linguistic sign.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-002",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "The words “pat” and “bat” form a minimal pair because /p/ and /b/:",
+      "choices": {
+        "A": "Contrast in voicing and distinguish meaning",
+        "B": "Are free variants of one phoneme",
+        "C": "Have identical phonological features",
+        "D": "Differ only in duration"
+      },
+      "answer": "A",
+      "explanation": "The voicing contrast between /p/ and /b/ distinguishes the two lexical items.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-003",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "In the word “rewrite”, which element is a derivational prefix?",
+      "choices": {
+        "A": "re-",
+        "B": "write",
+        "C": "-ite",
+        "D": "-e"
+      },
+      "answer": "A",
+      "explanation": "The prefix re- attaches to the base write and contributes the meaning of doing something again.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-004",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "In “The researcher whom I met publishes”, the clause “whom I met” is:",
+      "choices": {
+        "A": "A relative clause",
+        "B": "A complement clause",
+        "C": "An adverbial clause",
+        "D": "An independent clause"
+      },
+      "answer": "A",
+      "explanation": "The relative clause is introduced by whom and modifies the antecedent “researcher”.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-005",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "The relation between “sparrow” and “bird” is:",
+      "choices": {
+        "A": "Hyponymy",
+        "B": "Antonymy",
+        "C": "Homonymy",
+        "D": "Paronymy"
+      },
+      "answer": "A",
+      "explanation": "A sparrow is a specific member of the broader category bird.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-006",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "“Could you open the door?” is commonly used as:",
+      "choices": {
+        "A": "An indirect request",
+        "B": "A descriptive statement",
+        "C": "An explicit promise",
+        "D": "An act of naming"
+      },
+      "answer": "A",
+      "explanation": "Although grammatically interrogative, the utterance normally performs a request.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-007",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Diglossia typically refers to a situation in which:",
+      "choices": {
+        "A": "Two varieties have differentiated social functions",
+        "B": "A language has no dialects",
+        "C": "All speakers use only one variety",
+        "D": "Two languages always have equal status"
+      },
+      "answer": "A",
+      "explanation": "Diglossia involves a socially organized distribution of functions across language varieties.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-008",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "In the CEFR action-oriented approach, the learner is primarily viewed as:",
+      "choices": {
+        "A": "A social agent performing tasks",
+        "B": "A repeater of isolated structures",
+        "C": "A passive recipient of rules",
+        "D": "A translator of every sentence"
+      },
+      "answer": "A",
+      "explanation": "The action-oriented approach emphasizes learners using their resources to complete tasks in social contexts.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-009",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Textual cohesion is supported by:",
+      "choices": {
+        "A": "Reference, connectors and grammatical relations",
+        "B": "Paragraph length alone",
+        "C": "The complete absence of lexical repetition",
+        "D": "Punctuation only"
+      },
+      "answer": "A",
+      "explanation": "Reference, substitution, conjunction and lexical cohesion help connect parts of a text.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-010",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "Functional equivalence in translation primarily aims to preserve:",
+      "choices": {
+        "A": "The message’s function or effect in the target context",
+        "B": "The exact word order of the source",
+        "C": "Identical length in both texts",
+        "D": "The grammatical category of every word"
+      },
+      "answer": "A",
+      "explanation": "Functional equivalence prioritizes communicative purpose and effect in the target culture.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-001",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "في تصور سوسير، تتكون العلامة اللسانية من:",
+      "choices": {
+        "A": "الدال والمدلول",
+        "B": "الصوت والمقطع",
+        "C": "المتكلم والمستمع",
+        "D": "الجملة والسياق"
+      },
+      "answer": "A",
+      "explanation": "الدال هو الصورة الصوتية، والمدلول هو المفهوم؛ ويرتبط العنصران لتكوين العلامة اللسانية.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-002",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "تُعد الكلمتان «تاب» و«داب» زوجاً أدنى عندما يؤدي اختلاف الصوتين إلى:",
+      "choices": {
+        "A": "تغيير المعنى",
+        "B": "تغيير سرعة النطق فقط",
+        "C": "اختلاف اللهجة دون المعنى",
+        "D": "تغيير عدد المقاطع"
+      },
+      "answer": "A",
+      "explanation": "الزوج الأدنى يثبت أن استبدال فونيم بآخر في السياق نفسه يميز بين وحدتين معجميتين.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-003",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "في الفعل «استغفر»، تدل السابقة «استـ» في هذا البناء الصرفي على:",
+      "choices": {
+        "A": "الطلب",
+        "B": "النفي",
+        "C": "التثنية",
+        "D": "التصغير"
+      },
+      "answer": "A",
+      "explanation": "تأتي صيغة استفعل في أمثلة مثل استغفر للدلالة على طلب الفعل أو التماسه.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-004",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "في الجملة «قابلتُ الباحثَ الذي نشر المقال»، جملة «الذي نشر المقال» هي:",
+      "choices": {
+        "A": "صلة موصول",
+        "B": "جملة شرطية",
+        "C": "جملة جوابية",
+        "D": "جملة اعتراضية مستقلة"
+      },
+      "answer": "A",
+      "explanation": "تأتي صلة الموصول لتحديد الاسم السابق «الباحث» وتوضيحه.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-005",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "العلاقة بين «عصفور» و«طائر» هي علاقة:",
+      "choices": {
+        "A": "اشتمال دلالي",
+        "B": "تضاد",
+        "C": "اشتراك لفظي",
+        "D": "ترادف تام"
+      },
+      "answer": "A",
+      "explanation": "العصفور نوع خاص من الطيور، ولذلك يندرج ضمن الفئة الدلالية الأوسع.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-006",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "يُستعمل السؤال «هل يمكنك إغلاق النافذة؟» غالباً لإنجاز:",
+      "choices": {
+        "A": "طلب غير مباشر",
+        "B": "وصف حالة",
+        "C": "وعد صريح",
+        "D": "تسمية شيء"
+      },
+      "answer": "A",
+      "explanation": "الصيغة استفهامية، لكن المقصد التداولي المعتاد هو طلب إغلاق النافذة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-007",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يشير مفهوم الازدواجية اللغوية إلى وضع تتوزع فيه:",
+      "choices": {
+        "A": "وظائف اجتماعية مختلفة بين مستويين أو نوعين لغويين",
+        "B": "الأصوات دون قواعد",
+        "C": "لغة واحدة دون تنوع",
+        "D": "اللغات بالتساوي دائماً"
+      },
+      "answer": "A",
+      "explanation": "تتميز الازدواجية بتوزيع اجتماعي ووظيفي بين شكلين لغويين أو مستويين.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-008",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "في المقاربة الفعلية للمرجع الأوروبي CEFR، يُنظر إلى المتعلم بوصفه:",
+      "choices": {
+        "A": "فاعلاً اجتماعياً ينجز مهاماً",
+        "B": "مكرراً لتراكيب معزولة",
+        "C": "متلقياً سلبياً للقواعد",
+        "D": "مترجماً لكل جملة"
+      },
+      "answer": "A",
+      "explanation": "تركز المقاربة الفعلية على توظيف المتعلم موارده لإنجاز مهام في سياقات اجتماعية.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-009",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يتحقق الاتساق النصي أساساً من خلال:",
+      "choices": {
+        "A": "الإحالة والروابط والعلاقات النحوية",
+        "B": "طول الفقرات فقط",
+        "C": "منع التكرار المعجمي كلياً",
+        "D": "علامات الترقيم وحدها"
+      },
+      "answer": "A",
+      "explanation": "تسهم الإحالة والاستبدال وأدوات الربط والتكرار المعجمي في وصل أجزاء النص.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-010",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "تهدف المكافأة الوظيفية في الترجمة أساساً إلى الحفاظ على:",
+      "choices": {
+        "A": "وظيفة الرسالة وأثرها في سياق اللغة الهدف",
+        "B": "الترتيب الحرفي للكلمات",
+        "C": "الطول نفسه للنصين",
+        "D": "الصنف النحوي لكل كلمة"
+      },
+      "answer": "A",
+      "explanation": "تعطي المكافأة الوظيفية الأولوية للغرض التواصلي وأثر النص في ثقافة اللغة الهدف.",
+      "difficulty": "Avancé"
+    }
+  ]
+}
