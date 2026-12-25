@@ -33,10 +33,11 @@ Deno.serve(async (req) => {
   const { data: userData, error: userError } = await userClient.auth.getUser();
   if (userError || !userData.user) return json({ error: "Session invalide. Reconnectez-vous." }, 401);
 
-  let body: { track?: string; track_label?: string; module?: string };
+  let body: { track?: string; track_label?: string; module?: string; language?: string };
   try { body = await req.json(); } catch { return json({ error: "Corps JSON invalide." }, 400); }
   const track = String(body.track_label || body.track || "").trim().slice(0, 100);
   const moduleName = String(body.module || "").trim().slice(0, 120);
+  const language = ["fr", "ar", "en"].includes(String(body.language || "fr")) ? String(body.language || "fr") : "fr";
   if (!track || !moduleName) return json({ error: "Filière et module obligatoires." }, 400);
 
   const admin = createClient(supabaseUrl, serviceRoleKey, {
@@ -51,12 +52,12 @@ Deno.serve(async (req) => {
   }
   if (!quotaAllowed) return json({ error: "Limite quotidienne atteinte : 5 recherches par compte et par jour." }, 429);
 
-  const queries = [
-    { q: `"sujet concours doctorat" ${track} ${moduleName} Algérie filetype:pdf`, language: "French" },
-    { q: `concours doctorat ${track} ${moduleName} université Algérie candidat forum`, search_lang: "fr" },
-    { q: `مسابقة الدكتوراه ${track} ${moduleName} الجزائر pdf`, language: "Arabic" },
-    { q: `موضوع امتحان الدكتوراه ${track} ${moduleName} الجزائر جامعة`, search_lang: "ar" },
-  ];
+  const querySets: Record<string, string[]> = {
+    fr: [`"sujet concours doctorat" ${track} ${moduleName} université Algérie filetype:pdf`, `concours doctorat ${track} ${moduleName} université الجزائر`, `sujet examen doctorat ${track} ${moduleName} linguistique université`],
+    en: [`"PhD entrance exam" ${track} ${moduleName} university Algeria filetype:pdf`, `doctoral entrance examination ${track} ${moduleName} linguistics university`, `past PhD admission exam questions ${track} ${moduleName} university`],
+    ar: [`"موضوع مسابقة الدكتوراه" ${track} ${moduleName} الجزائر جامعة pdf`, `امتحان الدكتوراه ${track} ${moduleName} جامعة الجزائر`, `مواضيع مسابقات الدكتوراه ${track} ${moduleName} لسانيات`]
+  };
+  const queries = querySets[language].map(q => ({ q }));
 
   try {
     const responses = await Promise.all(queries.map(async (item) => {
