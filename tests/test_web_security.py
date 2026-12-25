@@ -10,9 +10,9 @@ SCHEMA = (ROOT / "supabase" / "schema.sql").read_text(encoding="utf-8").lower()
 
 class WebSecurityContractTests(unittest.TestCase):
     def test_release_version_is_consistent(self):
-        self.assertIn("const APP_VERSION='1.8.0';", HTML)
-        self.assertIn("VERSION 1.8.0", HTML)
-        self.assertIn("doctorat 1.8.0", HTML)
+        self.assertIn("const APP_VERSION='1.8.1';", HTML)
+        self.assertIn("VERSION 1.8.1", HTML)
+        self.assertIn("doctorat 1.8.1", HTML)
 
     def test_no_service_role_secret_in_browser_bundle(self):
         lowered = HTML.lower()
@@ -49,7 +49,7 @@ class WebSecurityContractTests(unittest.TestCase):
 
     def test_language_question_bank_has_french_arabic_and_english_quizzes(self):
         bank = json.loads((ROOT / "data" / "questions_langues.json").read_text(encoding="utf-8"))
-        self.assertEqual({language: 10 for language in ("fr", "ar", "en")},
+        self.assertEqual({language: 30 for language in ("fr", "ar", "en")},
                          {language: sum(q.get("language") == language for q in bank["questions"])
                           for language in ("fr", "ar", "en")})
         for question in bank["questions"]:
