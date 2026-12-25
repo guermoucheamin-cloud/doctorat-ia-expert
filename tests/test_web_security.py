@@ -10,9 +10,9 @@ SCHEMA = (ROOT / "supabase" / "schema.sql").read_text(encoding="utf-8").lower()
 
 class WebSecurityContractTests(unittest.TestCase):
     def test_release_version_is_consistent(self):
-        self.assertIn("const APP_VERSION='1.8.1';", HTML)
-        self.assertIn("VERSION 1.8.1", HTML)
-        self.assertIn("doctorat 1.8.1", HTML)
+        self.assertIn("const APP_VERSION='1.8.2';", HTML)
+        self.assertIn("VERSION 1.8.2", HTML)
+        self.assertIn("doctorat 1.8.2", HTML)
 
     def test_no_service_role_secret_in_browser_bundle(self):
         lowered = HTML.lower()
