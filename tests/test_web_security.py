@@ -1,5 +1,6 @@
 """Contrôles de contrat et de sécurité statique de la plateforme web."""
 from pathlib import Path
+import json
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +35,24 @@ class WebSecurityContractTests(unittest.TestCase):
     def test_admin_output_escapes_candidate_suggestions(self):
         self.assertIn("function escapeHtml", HTML)
         self.assertIn("escapeHtml(i.suggestion)", HTML)
+
+    def test_language_exam_preparation_uses_the_sessions_quiz_engine(self):
+        self.assertIn('option value="langues"', HTML)
+        self.assertIn('id="sessionLanguage"', HTML)
+        self.assertIn("data/questions_langues.json", HTML)
+        self.assertNotIn("languageDoctoralPrep", HTML)
+        self.assertNotIn("renderLanguagePrep", HTML)
+
+    def test_language_question_bank_has_french_arabic_and_english_quizzes(self):
+        bank = json.loads((ROOT / "data" / "questions_langues.json").read_text(encoding="utf-8"))
+        self.assertEqual({language: 10 for language in ("fr", "ar", "en")},
+                         {language: sum(q.get("language") == language for q in bank["questions"])
+                          for language in ("fr", "ar", "en")})
+        for question in bank["questions"]:
+            self.assertTrue(question["prompt"].strip())
+            self.assertTrue(question["explanation"].strip())
+            self.assertIn(question["answer"], ("A", "B", "C", "D"))
+            self.assertEqual(set(question["choices"]), {"A", "B", "C", "D"})
 
 
 if __name__ == "__main__":
