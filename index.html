@@ -569,7 +569,7 @@ async function searchDoctoralSubjects(){
  if(status)status.textContent='Recherche en cours dans les sources Web francophones et arabophones…';
  if(resultsBox)resultsBox.replaceChildren();
  try{
-  const {data,error}=await authClient.functions.invoke('doctorat-subject-search',{body:{track,track_label:labels[track]||track,module,language}});
+  const {data,error}=await authClient.functions.invoke('doctorat-subject-search',{body:{track,track_label:({lang_linguistique:"Linguistique générale",lang_appliquee:"Linguistique appliquée",lang_sciences:"Sciences du langage",lang_didactique:"Didactique des langues",lang_litterature:"Littérature et civilisation",lang_traduction:"Traduction et traductologie",lang_discours:"Analyse du discours",lang_socio:"Sociolinguistique"})[track]||labels[track]||track,module,language}});
   if(error)throw error;
   const results=Array.isArray(data?.results)?data.results:[];
   if(!results.length){if(status)status.textContent='Aucun résultat trouvé pour cette recherche. Essaie un autre intitulé ou une autre formulation.';return}
