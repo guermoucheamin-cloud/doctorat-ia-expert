@@ -6,7 +6,7 @@
     "ar",
     "en"
   ],
-  "question_count": 30,
+  "question_count": 90,
   "questions": [
     {
       "id": "LFR-001",
@@ -486,6 +486,966 @@
       },
       "answer": "A",
       "explanation": "تعطي المكافأة الوظيفية الأولوية للغرض التواصلي وأثر النص في ثقافة اللغة الهدف.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-LG-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "Quel principe caractérise l’arbitraire du signe linguistique ?",
+      "choices": {
+        "A": "L’absence de lien naturel nécessaire entre signifiant et signifié",
+        "B": "L’identité du signe dans toutes les langues",
+        "C": "La ressemblance obligatoire entre le mot et l’objet",
+        "D": "La stabilité absolue du sens"
+      },
+      "answer": "A",
+      "explanation": "Le lien entre la forme et le concept est conventionnel ; il n’est pas imposé par une ressemblance naturelle.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-LG-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "Chez Saussure, l’opposition langue/parole distingue :",
+      "choices": {
+        "A": "Le système social partagé et ses réalisations individuelles",
+        "B": "L’écrit et l’oral uniquement",
+        "C": "La grammaire et la littérature",
+        "D": "Le sens propre et le sens figuré"
+      },
+      "answer": "A",
+      "explanation": "La langue est le système collectif de signes et de règles ; la parole correspond à son actualisation par les locuteurs.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PH-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "Quelle propriété distingue principalement une consonne voisée de son homologue sourde ?",
+      "choices": {
+        "A": "La vibration des cordes vocales",
+        "B": "La nasalité obligatoire",
+        "C": "La durée de la syllabe",
+        "D": "La position de l’accent lexical"
+      },
+      "answer": "A",
+      "explanation": "Le voisement dépend de la vibration des plis vocaux pendant l’articulation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PH-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "Un allophone est :",
+      "choices": {
+        "A": "Une réalisation contextuelle d’un même phonème sans changement de sens",
+        "B": "Un phonème qui change systématiquement le sens",
+        "C": "Un morphème sans forme sonore",
+        "D": "Une variante orthographique"
+      },
+      "answer": "A",
+      "explanation": "Les allophones sont des variantes phonétiques d’un phonème, généralement en distribution complémentaire ou libre.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-MO-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "Dans « malheureusement », quel est le procédé de formation dominant ?",
+      "choices": {
+        "A": "Dérivation par suffixation",
+        "B": "Composition de deux lexèmes autonomes",
+        "C": "Conversion sans affixe",
+        "D": "Troncation"
+      },
+      "answer": "A",
+      "explanation": "Le suffixe -ment forme un adverbe à partir de l’adjectif « malheureux ».",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-MO-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "Un morphème flexionnel sert principalement à :",
+      "choices": {
+        "A": "Exprimer des traits grammaticaux comme le nombre ou le temps",
+        "B": "Créer nécessairement un nouveau lexème",
+        "C": "Modifier le domaine référentiel du mot",
+        "D": "Remplacer la racine lexicale"
+      },
+      "answer": "A",
+      "explanation": "La flexion marque des catégories grammaticales sans créer en principe un nouveau lexème.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SY-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Dans « Les étudiantes semblent satisfaites », « satisfaites » est :",
+      "choices": {
+        "A": "Attribut du sujet",
+        "B": "Complément d’objet direct",
+        "C": "Complément circonstanciel",
+        "D": "Épithète détachée"
+      },
+      "answer": "A",
+      "explanation": "L’adjectif est relié au sujet par le verbe attributif « sembler ».",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SY-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "La valence verbale désigne :",
+      "choices": {
+        "A": "Le nombre et le type d’actants qu’un verbe peut sélectionner",
+        "B": "La place de l’accent tonique",
+        "C": "La variation temporelle du verbe",
+        "D": "Le degré de politesse de l’énoncé"
+      },
+      "answer": "A",
+      "explanation": "La valence décrit les participants syntaxiques et sémantiques requis ou autorisés par le verbe.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SE-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "La polysémie correspond à :",
+      "choices": {
+        "A": "Plusieurs sens liés pour une même unité lexicale",
+        "B": "Une seule forme pour des mots sans lien de sens",
+        "C": "Deux mots de sens opposés",
+        "D": "Une variation de prononciation sans variation de sens"
+      },
+      "answer": "A",
+      "explanation": "La polysémie associe plusieurs acceptions sémantiquement apparentées à une même forme lexicale.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SE-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "Une présupposition est une information qui :",
+      "choices": {
+        "A": "Est tenue pour acquise par l’énoncé et tend à persister sous la négation",
+        "B": "Est toujours explicitement affirmée",
+        "C": "Est nécessairement fausse",
+        "D": "N’apparaît que dans les questions totales"
+      },
+      "answer": "A",
+      "explanation": "La présupposition survit souvent à la négation ; par exemple, « il a cessé de fumer » présuppose qu’il fumait.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PR-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "La distinction entre acte locutoire, illocutoire et perlocutoire est associée à :",
+      "choices": {
+        "A": "J. L. Austin",
+        "B": "Ferdinand de Saussure",
+        "C": "Roman Jakobson",
+        "D": "Leonard Bloomfield"
+      },
+      "answer": "A",
+      "explanation": "Austin distingue la production d’un énoncé, la force accomplie en le disant et ses effets sur l’interlocuteur.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PR-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "La deixis personnelle repose notamment sur des expressions comme :",
+      "choices": {
+        "A": "Je, tu, nous",
+        "B": "Hier, demain uniquement",
+        "C": "Ici, là-bas uniquement",
+        "D": "Celui-ci, cela uniquement"
+      },
+      "answer": "A",
+      "explanation": "La deixis personnelle identifie les participants à l’acte d’énonciation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SO-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "La variation diastratique renvoie à des différences liées :",
+      "choices": {
+        "A": "Aux groupes sociaux",
+        "B": "Aux régions géographiques seulement",
+        "C": "Aux périodes historiques uniquement",
+        "D": "Aux situations de communication exclusivement"
+      },
+      "answer": "A",
+      "explanation": "La variation diastratique est corrélée à des facteurs sociaux tels que classe, âge, profession ou niveau de scolarisation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SO-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "L’alternance codique désigne :",
+      "choices": {
+        "A": "Le passage d’une langue ou variété à une autre dans l’interaction",
+        "B": "La traduction mot à mot d’un texte",
+        "C": "La disparition d’un dialecte",
+        "D": "L’apprentissage d’un alphabet"
+      },
+      "answer": "A",
+      "explanation": "L’alternance codique est le changement de code linguistique au sein d’un échange ou d’un même discours.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-DI-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "L’évaluation formative a principalement pour fonction de :",
+      "choices": {
+        "A": "Réguler les apprentissages pendant leur déroulement",
+        "B": "Classer définitivement les candidats",
+        "C": "Certifier uniquement en fin de cursus",
+        "D": "Remplacer les objectifs pédagogiques"
+      },
+      "answer": "A",
+      "explanation": "Elle fournit des informations permettant à l’enseignant et à l’apprenant d’ajuster les démarches d’apprentissage.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-DI-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "Dans une approche par compétences, une compétence mobilise :",
+      "choices": {
+        "A": "Des ressources intégrées pour traiter une situation",
+        "B": "La mémorisation isolée de définitions seulement",
+        "C": "Une liste de règles sans contexte",
+        "D": "La reproduction mécanique d’un modèle unique"
+      },
+      "answer": "A",
+      "explanation": "Une compétence consiste à mobiliser et combiner des ressources pour répondre efficacement à une situation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-AD-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "L’intertextualité renvoie à :",
+      "choices": {
+        "A": "La présence ou la transformation d’autres textes dans un texte",
+        "B": "La seule organisation des sons",
+        "C": "L’accord entre sujet et verbe",
+        "D": "La longueur matérielle d’un document"
+      },
+      "answer": "A",
+      "explanation": "L’intertextualité concerne les relations explicites ou implicites entre textes.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-AD-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "La polyphonie énonciative signifie que :",
+      "choices": {
+        "A": "Plusieurs voix ou points de vue sont mis en scène dans un énoncé",
+        "B": "Un texte comporte plusieurs langues obligatoirement",
+        "C": "Un locuteur parle à plusieurs personnes",
+        "D": "Un discours est nécessairement oral"
+      },
+      "answer": "A",
+      "explanation": "La polyphonie permet de repérer différentes positions énonciatives au sein d’un même discours.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-TR-1",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La domestication en traduction vise généralement à :",
+      "choices": {
+        "A": "Rendre le texte plus conforme aux normes et attentes de la culture cible",
+        "B": "Conserver systématiquement toutes les étrangetés du texte source",
+        "C": "Supprimer les références culturelles",
+        "D": "Traduire uniquement les noms propres"
+      },
+      "answer": "A",
+      "explanation": "La domestication rapproche le texte des conventions de réception de la culture d’arrivée.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-TR-2",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "Un faux ami est :",
+      "choices": {
+        "A": "Un mot ressemblant formellement à un mot d’une autre langue mais ayant un sens différent",
+        "B": "Un terme technique sans équivalent",
+        "C": "Un emprunt récemment intégré",
+        "D": "Un mot identique en forme et en sens dans deux langues"
+      },
+      "answer": "A",
+      "explanation": "Les faux amis induisent en erreur en raison d’une ressemblance formelle qui masque une différence sémantique.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-LG-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "What does the arbitrariness of the linguistic sign mean?",
+      "choices": {
+        "A": "There is no necessary natural link between signifier and signified",
+        "B": "All languages use identical signs",
+        "C": "Words must resemble their referents",
+        "D": "Meaning never changes"
+      },
+      "answer": "A",
+      "explanation": "The relation between a linguistic form and its concept is conventional rather than naturally required.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-LG-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "In Saussure’s framework, langue and parole distinguish:",
+      "choices": {
+        "A": "The shared social system from its individual use",
+        "B": "Writing from speech only",
+        "C": "Grammar from literature",
+        "D": "Literal from figurative meaning"
+      },
+      "answer": "A",
+      "explanation": "Langue is the collective system of signs and rules; parole is its concrete realization by speakers.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PH-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "What primarily distinguishes a voiced consonant from its voiceless counterpart?",
+      "choices": {
+        "A": "Vibration of the vocal folds",
+        "B": "Mandatory nasality",
+        "C": "Syllable duration",
+        "D": "Lexical stress placement"
+      },
+      "answer": "A",
+      "explanation": "Voicing is produced by vibration of the vocal folds during articulation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PH-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "An allophone is:",
+      "choices": {
+        "A": "A contextual realization of the same phoneme that does not change meaning",
+        "B": "A phoneme that always changes meaning",
+        "C": "A morpheme without sound form",
+        "D": "An alternative spelling"
+      },
+      "answer": "A",
+      "explanation": "Allophones are phonetic variants of one phoneme, often in complementary or free distribution.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-MO-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "The word “unhappiness” contains which morphological process?",
+      "choices": {
+        "A": "Derivation through prefixation and suffixation",
+        "B": "Compounding of two free lexical words",
+        "C": "Conversion without affixes",
+        "D": "Clipping"
+      },
+      "answer": "A",
+      "explanation": "The prefix un- and suffix -ness attach to a base to form a new lexeme.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-MO-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "An inflectional morpheme primarily expresses:",
+      "choices": {
+        "A": "Grammatical features such as number, tense or agreement",
+        "B": "A completely new lexical meaning",
+        "C": "A new referential domain",
+        "D": "Replacement of the lexical root"
+      },
+      "answer": "A",
+      "explanation": "Inflection marks grammatical categories without normally creating a new lexeme.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SY-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "In “The students became confident”, “confident” functions as:",
+      "choices": {
+        "A": "Subject complement",
+        "B": "Direct object",
+        "C": "Adverbial adjunct",
+        "D": "Detached appositive"
+      },
+      "answer": "A",
+      "explanation": "The adjective is linked to the subject by the linking verb “became”.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SY-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "Verb valency refers to:",
+      "choices": {
+        "A": "The number and type of arguments a verb can take",
+        "B": "The placement of word stress",
+        "C": "The tense system",
+        "D": "The politeness level of an utterance"
+      },
+      "answer": "A",
+      "explanation": "Valency describes the syntactic and semantic participants selected or licensed by a verb.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SE-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "Polysemy refers to:",
+      "choices": {
+        "A": "Several related meanings associated with one lexical form",
+        "B": "One form shared by unrelated words only",
+        "C": "Two words with opposite meanings",
+        "D": "Pronunciation variation without meaning variation"
+      },
+      "answer": "A",
+      "explanation": "Polysemy occurs when one lexical item has multiple semantically related senses.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SE-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "A presupposition is information that:",
+      "choices": {
+        "A": "Is taken for granted by an utterance and often survives negation",
+        "B": "Is always explicitly asserted",
+        "C": "Must be false",
+        "D": "Occurs only in yes/no questions"
+      },
+      "answer": "A",
+      "explanation": "Presupposed content commonly remains in the background under negation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PR-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "The distinction between locutionary, illocutionary and perlocutionary acts is associated with:",
+      "choices": {
+        "A": "J. L. Austin",
+        "B": "Ferdinand de Saussure",
+        "C": "Roman Jakobson",
+        "D": "Leonard Bloomfield"
+      },
+      "answer": "A",
+      "explanation": "Austin distinguishes producing an utterance, performing an act in saying it, and causing effects by saying it.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PR-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "Person deixis is expressed by forms such as:",
+      "choices": {
+        "A": "I, you, we",
+        "B": "Yesterday and tomorrow only",
+        "C": "Here and there only",
+        "D": "This and that only"
+      },
+      "answer": "A",
+      "explanation": "Person deixis identifies participants in the speech event.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SO-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Diastratic variation is variation associated with:",
+      "choices": {
+        "A": "Social groups",
+        "B": "Geographical regions only",
+        "C": "Historical periods only",
+        "D": "Communicative situations exclusively"
+      },
+      "answer": "A",
+      "explanation": "Social variation may correlate with class, age, occupation, education and other social factors.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SO-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Code-switching refers to:",
+      "choices": {
+        "A": "Shifting between languages or varieties within an interaction",
+        "B": "Literal word-for-word translation",
+        "C": "The disappearance of a dialect",
+        "D": "Learning a new alphabet"
+      },
+      "answer": "A",
+      "explanation": "Code-switching is the alternation of linguistic codes within a conversation or discourse.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-DI-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "The main purpose of formative assessment is to:",
+      "choices": {
+        "A": "Regulate and support learning while it is taking place",
+        "B": "Rank candidates permanently",
+        "C": "Certify only at the end of a course",
+        "D": "Replace learning objectives"
+      },
+      "answer": "A",
+      "explanation": "Formative assessment provides feedback that helps teachers and learners adjust the learning process.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-DI-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "In a competency-based approach, a competence involves:",
+      "choices": {
+        "A": "Integrating resources to deal with a situation",
+        "B": "Memorizing isolated definitions only",
+        "C": "Listing rules without context",
+        "D": "Mechanically reproducing one model"
+      },
+      "answer": "A",
+      "explanation": "Competence is the ability to mobilize and combine resources to respond effectively to a situation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-AD-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Intertextuality refers to:",
+      "choices": {
+        "A": "The presence or transformation of other texts within a text",
+        "B": "The organization of sounds only",
+        "C": "Subject–verb agreement",
+        "D": "The physical length of a document"
+      },
+      "answer": "A",
+      "explanation": "Intertextuality concerns explicit or implicit relationships between texts.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-AD-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Enunciative polyphony means that:",
+      "choices": {
+        "A": "Several voices or viewpoints are staged within an utterance",
+        "B": "A text must contain several languages",
+        "C": "One speaker addresses several people",
+        "D": "A discourse must be spoken"
+      },
+      "answer": "A",
+      "explanation": "Polyphony analysis identifies different enunciative positions within a single discourse.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-TR-1",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "In translation studies, domestication generally aims to:",
+      "choices": {
+        "A": "Make the text conform more closely to target-culture norms and expectations",
+        "B": "Preserve every source-culture feature without change",
+        "C": "Remove all cultural references",
+        "D": "Translate proper names only"
+      },
+      "answer": "A",
+      "explanation": "Domestication adapts the text to conventions familiar to target-culture readers.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-TR-2",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "A false friend is:",
+      "choices": {
+        "A": "A word that looks similar across languages but has a different meaning",
+        "B": "A technical term with no equivalent",
+        "C": "A recently borrowed word",
+        "D": "A word identical in form and meaning in two languages"
+      },
+      "answer": "A",
+      "explanation": "False friends are misleading because formal similarity hides a difference in meaning.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-LG-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "ما المقصود باعتباطية العلامة اللسانية عند سوسير؟",
+      "choices": {
+        "A": "عدم وجود علاقة طبيعية ضرورية بين الدال والمدلول",
+        "B": "تطابق العلامات في جميع اللغات",
+        "C": "ضرورة مشابهة الكلمة للشيء",
+        "D": "ثبات المعنى بصورة مطلقة"
+      },
+      "answer": "A",
+      "explanation": "العلاقة بين الدال والمدلول علاقة اصطلاحية واتفاقية وليست مفروضة بطبيعة الأشياء.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-LG-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "يميز سوسير بين اللغة والكلام من حيث إنهما يمثلان:",
+      "choices": {
+        "A": "النظام الاجتماعي المشترك والاستعمال الفردي له",
+        "B": "الكتابة والكلام فقط",
+        "C": "النحو والأدب",
+        "D": "المعنى الحقيقي والمجازي"
+      },
+      "answer": "A",
+      "explanation": "اللغة نظام جماعي من العلامات والقواعد، أما الكلام فهو تحقق هذا النظام في استعمال الأفراد.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PH-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "ما الخاصية الأساسية التي تميز الصوت المجهور عن نظيره المهموس؟",
+      "choices": {
+        "A": "اهتزاز الوترين الصوتيين",
+        "B": "الغنة الإلزامية",
+        "C": "طول المقطع",
+        "D": "موضع النبر المعجمي"
+      },
+      "answer": "A",
+      "explanation": "ينتج الجهر عن اهتزاز الوترين الصوتيين أثناء عملية النطق.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PH-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "الألوفون هو:",
+      "choices": {
+        "A": "تحقق صوتي سياقي للفونيم نفسه دون تغيير المعنى",
+        "B": "فونيم يغير المعنى دائماً",
+        "C": "مورفيم بلا صورة صوتية",
+        "D": "طريقة إملائية بديلة"
+      },
+      "answer": "A",
+      "explanation": "الألوفونات تنويعات نطقية للفونيم الواحد ولا تؤدي في السياق نفسه إلى تمييز المعنى.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-MO-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "ما العملية الصرفية الغالبة في صياغة كلمة «مكتبة» من «كتب»؟",
+      "choices": {
+        "A": "الاشتقاق",
+        "B": "النحت",
+        "C": "التركيب",
+        "D": "القلب المكاني"
+      },
+      "answer": "A",
+      "explanation": "تُشتق كلمة مكتبة من الجذر كتب وفق وزن صرفي يضيف معنى المكان أو المؤسسة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-MO-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "تؤدي المورفيمات التصريفية أساساً وظيفة:",
+      "choices": {
+        "A": "التعبير عن خصائص نحوية كالعدد والزمن والمطابقة",
+        "B": "إنشاء معنى معجمي جديد بالضرورة",
+        "C": "تغيير الجذر كلياً",
+        "D": "حذف البنية الصرفية"
+      },
+      "answer": "A",
+      "explanation": "تحدد العلامات التصريفية السمات النحوية للكلمة دون إنشاء مفردة معجمية جديدة عادة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SY-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "في الجملة «أصبح الطالبُ مجتهداً»، تعرب «مجتهداً» على أنها:",
+      "choices": {
+        "A": "خبر أصبح",
+        "B": "مفعول به",
+        "C": "حال",
+        "D": "نعت"
+      },
+      "answer": "A",
+      "explanation": "أصبح من أخوات كان، فترفع الاسم وتنصب الخبر؛ ومجتهداً خبرها منصوب.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SY-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "يقصد بالتعدية في النحو:",
+      "choices": {
+        "A": "احتياج الفعل إلى مفعول أو أكثر لإتمام بنيته",
+        "B": "تغيير زمن الفعل فقط",
+        "C": "تقديم الخبر على المبتدأ دائماً",
+        "D": "حذف الفاعل في كل الجمل"
+      },
+      "answer": "A",
+      "explanation": "تتعلق التعدية بعدد المفاعيل التي يتطلبها الفعل أو يقبلها في تركيبه.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SE-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "يشير تعدد المعنى إلى:",
+      "choices": {
+        "A": "امتلاك اللفظ الواحد معاني متعددة مترابطة",
+        "B": "اشتراك ألفاظ لا علاقة بينها في الصورة",
+        "C": "وجود كلمتين متضادتين",
+        "D": "اختلاف النطق دون اختلاف المعنى"
+      },
+      "answer": "A",
+      "explanation": "تعدد المعنى هو ارتباط عدة دلالات متقاربة بوحدة معجمية واحدة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SE-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "الافتراض المسبق هو معلومة:",
+      "choices": {
+        "A": "يفترضها المتكلم ضمنياً وغالباً تبقى قائمة حتى مع النفي",
+        "B": "يصرح بها المتكلم دائماً",
+        "C": "تكون خاطئة بالضرورة",
+        "D": "لا تظهر إلا في الاستفهام"
+      },
+      "answer": "A",
+      "explanation": "تظل المعلومة المفترضة خلفية للقول في كثير من السياقات حتى عند نفي الجملة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PR-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "يرتبط التمييز بين الفعل القولي والإنجازي والتأثيري باسم:",
+      "choices": {
+        "A": "جون أوستن",
+        "B": "فرديناند دي سوسير",
+        "C": "رومان ياكوبسون",
+        "D": "ليونارد بلومفيلد"
+      },
+      "answer": "A",
+      "explanation": "ميز أوستن بين إنتاج القول، والفعل الذي ينجزه المتكلم بقوله، والأثر الذي يحدثه في المخاطب.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PR-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "تتمثل الإحالة الشخصية في ألفاظ مثل:",
+      "choices": {
+        "A": "أنا وأنت ونحن",
+        "B": "أمس وغداً فقط",
+        "C": "هنا وهناك فقط",
+        "D": "هذا وتلك فقط"
+      },
+      "answer": "A",
+      "explanation": "تحدد الإحالة الشخصية المشاركين في عملية التواصل.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SO-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يشير التنوع الطبقي أو الاجتماعي في اللغة إلى اختلافات مرتبطة بـ:",
+      "choices": {
+        "A": "الفئات والجماعات الاجتماعية",
+        "B": "المناطق الجغرافية وحدها",
+        "C": "العصور التاريخية فقط",
+        "D": "مواقف التواصل حصراً"
+      },
+      "answer": "A",
+      "explanation": "يرتبط التنوع الاجتماعي بعوامل مثل الطبقة والعمر والمهنة والتعليم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SO-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "التناوب اللغوي هو:",
+      "choices": {
+        "A": "الانتقال بين لغتين أو تنويعين لغويين أثناء التفاعل",
+        "B": "الترجمة الحرفية للنص",
+        "C": "اختفاء لهجة محلية",
+        "D": "تعلم أبجدية جديدة"
+      },
+      "answer": "A",
+      "explanation": "يقصد بالتناوب اللغوي الانتقال بين رموز أو تنويعات لغوية داخل المحادثة أو الخطاب.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-DI-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "يهدف التقويم التكويني أساساً إلى:",
+      "choices": {
+        "A": "تنظيم التعلم وتعديله أثناء حدوثه",
+        "B": "ترتيب المترشحين نهائياً",
+        "C": "منح شهادة في نهاية المسار فقط",
+        "D": "إلغاء الأهداف التعليمية"
+      },
+      "answer": "A",
+      "explanation": "يوفر التقويم التكويني تغذية راجعة تساعد الأستاذ والمتعلم على تعديل مسار التعلم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-DI-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "في المقاربة بالكفاءات، تعني الكفاءة:",
+      "choices": {
+        "A": "تعبئة موارد متعددة ومتكاملة لمعالجة وضعية",
+        "B": "حفظ تعريفات منفصلة فقط",
+        "C": "سرد قواعد دون سياق",
+        "D": "تكرار نموذج واحد آلياً"
+      },
+      "answer": "A",
+      "explanation": "تقوم الكفاءة على تعبئة المعارف والمهارات والمواقف ودمجها لمواجهة وضعية محددة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-AD-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يشير مفهوم التناص إلى:",
+      "choices": {
+        "A": "حضور نصوص أخرى أو تحويلها داخل نص معين",
+        "B": "تنظيم الأصوات فقط",
+        "C": "المطابقة بين الفاعل والفعل",
+        "D": "الحجم المادي للوثيقة"
+      },
+      "answer": "A",
+      "explanation": "يدرس التناص العلاقات الصريحة أو الضمنية التي تربط النصوص بعضها ببعض.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-AD-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يعني تعدد الأصوات في الخطاب:",
+      "choices": {
+        "A": "حضور وجهات نظر أو أصوات تلفظية متعددة داخل القول",
+        "B": "ضرورة استعمال لغات كثيرة في النص",
+        "C": "توجيه المتكلم حديثه إلى عدة أشخاص",
+        "D": "كون الخطاب شفهياً بالضرورة"
+      },
+      "answer": "A",
+      "explanation": "يكشف تحليل تعدد الأصوات عن مواقف تلفظية مختلفة داخل الخطاب الواحد.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-TR-1",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "تهدف استراتيجية التوطين في الترجمة غالباً إلى:",
+      "choices": {
+        "A": "تقريب النص من أعراف وثقافة المتلقي في اللغة الهدف",
+        "B": "الإبقاء على كل غرابة في النص المصدر",
+        "C": "حذف الإشارات الثقافية كلها",
+        "D": "ترجمة أسماء الأعلام فقط"
+      },
+      "answer": "A",
+      "explanation": "يراعي التوطين توقعات وثقافة القارئ في اللغة المستقبلة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-TR-2",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "الصديق الكاذب في الترجمة هو:",
+      "choices": {
+        "A": "لفظ يشبه لفظاً في لغة أخرى شكلاً ويختلف عنه معنى",
+        "B": "مصطلح تقني لا مقابل له",
+        "C": "كلمة دخيلة حديثة",
+        "D": "لفظ يتطابق شكلاً ومعنى في لغتين"
+      },
+      "answer": "A",
+      "explanation": "تؤدي المشابهة الشكلية مع اختلاف المعنى إلى الوقوع في خطأ الترجمة.",
       "difficulty": "Avancé"
     }
   ]
