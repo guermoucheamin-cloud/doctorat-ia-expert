@@ -37,8 +37,12 @@ class WebSecurityContractTests(unittest.TestCase):
         self.assertIn("escapeHtml(i.suggestion)", HTML)
 
     def test_language_exam_preparation_uses_the_sessions_quiz_engine(self):
-        self.assertIn('option value="langues"', HTML)
-        self.assertIn('id="sessionLanguage"', HTML)
+        self.assertIn('option value="lang_fr"', HTML)
+        self.assertIn('option value="lang_ar"', HTML)
+        self.assertIn('option value="lang_en"', HTML)
+        self.assertIn('id="sessionSubSpecialty"', HTML)
+        self.assertIn('function selectedLanguage()', HTML)
+        self.assertNotIn('id="sessionLanguage"', HTML)
         self.assertIn("data/questions_langues.json", HTML)
         self.assertNotIn("languageDoctoralPrep", HTML)
         self.assertNotIn("renderLanguagePrep", HTML)
