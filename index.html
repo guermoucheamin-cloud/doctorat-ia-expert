@@ -402,7 +402,7 @@ function switchProfileStorage(user){
 function loadState(){try{const saved=JSON.parse(localStorage.getItem(activeStorageKey))||{};return {...emptyState(),...saved,topicStats:{...(saved.topicStats||{})}}}catch(e){return emptyState()}}
 function saveState(){try{localStorage.setItem(activeStorageKey,JSON.stringify(state))}catch(e){alert("Stockage indisponible : les résultats ne peuvent pas être sauvegardés.")}}
 function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
-function norm(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()}
+function norm(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 function key(q){return norm(q.prompt)}
 function levelName(n){return ['Débutant','Intermédiaire','Avancé','Doctoral'][Math.max(0,Math.min(3,n-1))]}
 function difficultyRank(s){const x=norm(s);if(x.includes('doctoral')||x.includes('expert'))return 4;if(x.includes('avance'))return 3;if(x.includes('debut'))return 1;return 2}
@@ -455,8 +455,9 @@ function selectQuestions(source,count){
   const q=group.questions.shift();selected.push(q);topicCounts.set(group.topic,1);
  }
  // Deuxième passage : au maximum deux questions par thème dans un même quiz.
+ const maxPerTopic=track==='langues'?(sessionSubSpecialty==='all'?2:5):2;
  while(selected.length<Math.min(count,[...unique.keys()].length)){
-  const eligible=remaining.filter(g=>g.questions.length&&(topicCounts.get(g.topic)||0)<2);
+  const eligible=remaining.filter(g=>g.questions.length&&(topicCounts.get(g.topic)||0)<maxPerTopic);
   if(!eligible.length)break;
   const group=chooseGroup(eligible);
   const q=group.questions.shift();selected.push(q);topicCounts.set(group.topic,(topicCounts.get(group.topic)||0)+1);
