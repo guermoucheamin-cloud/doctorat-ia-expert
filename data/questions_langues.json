@@ -6,7 +6,7 @@
     "ar",
     "en"
   ],
-  "question_count": 90,
+  "question_count": 150,
   "questions": [
     {
       "id": "LFR-001",
@@ -1446,6 +1446,966 @@
       },
       "answer": "A",
       "explanation": "تؤدي المشابهة الشكلية مع اختلاف المعنى إلى الوقوع في خطأ الترجمة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-LG-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "Quelle opposition saussurienne concerne les relations entre unités présentes dans la chaîne parlée ?",
+      "choices": {
+        "A": "Relations syntagmatiques",
+        "B": "Relations paradigmatiques uniquement",
+        "C": "Relations étymologiques",
+        "D": "Relations référentielles"
+      },
+      "answer": "A",
+      "explanation": "Les relations syntagmatiques unissent des unités co-présentes dans la chaîne, tandis que les relations associatives relient des unités substituables.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-LG-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "La double articulation du langage distingue :",
+      "choices": {
+        "A": "Les unités significatives et les unités distinctives dépourvues de sens",
+        "B": "La langue écrite et la langue parlée",
+        "C": "Le lexique et la syntaxe uniquement",
+        "D": "Le sens dénotatif et le sens connotatif"
+      },
+      "answer": "A",
+      "explanation": "La première articulation concerne les monèmes porteurs de sens ; la seconde les phonèmes qui distinguent les formes.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PH-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "La distribution complémentaire de deux sons indique généralement que :",
+      "choices": {
+        "A": "Ils apparaissent dans des environnements distincts et peuvent être des allophones",
+        "B": "Ils sont toujours deux phonèmes contrastifs",
+        "C": "Ils sont nécessairement des morphèmes",
+        "D": "Ils sont libres dans tous les contextes"
+      },
+      "answer": "A",
+      "explanation": "Des sons en distribution complémentaire ne s’opposent pas dans le même environnement et peuvent réaliser un même phonème.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PH-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "La syllabe comporte généralement un élément obligatoire appelé :",
+      "choices": {
+        "A": "Noyau",
+        "B": "Coda",
+        "C": "Attaque",
+        "D": "Marge finale"
+      },
+      "answer": "A",
+      "explanation": "Le noyau, souvent vocalique, constitue le centre obligatoire de la syllabe.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-MO-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "Dans « porte-monnaie », le procédé de formation est :",
+      "choices": {
+        "A": "La composition",
+        "B": "La flexion",
+        "C": "La conversion",
+        "D": "La dérivation régressive"
+      },
+      "answer": "A",
+      "explanation": "Le mot est formé par association de deux bases lexicales.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-MO-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "La morphologie étudie principalement :",
+      "choices": {
+        "A": "La structure interne des mots et leurs constituants",
+        "B": "Les relations entre tours de parole",
+        "C": "Les variations de hauteur mélodique uniquement",
+        "D": "La disposition des paragraphes"
+      },
+      "answer": "A",
+      "explanation": "Elle analyse les morphèmes, les procédés de formation et les variations formelles des mots.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SY-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Dans « Marie a donné un livre à Paul », « à Paul » est :",
+      "choices": {
+        "A": "Complément d’objet indirect",
+        "B": "Sujet grammatical",
+        "C": "Attribut du sujet",
+        "D": "Complément du nom livre"
+      },
+      "answer": "A",
+      "explanation": "Le groupe prépositionnel introduit par à représente le destinataire du don et dépend du verbe.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SY-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Une phrase enchâssée est une phrase qui :",
+      "choices": {
+        "A": "Est intégrée dans la structure d’une autre phrase",
+        "B": "Ne contient aucun verbe",
+        "C": "Est nécessairement interrogative",
+        "D": "Est dépourvue de constituants"
+      },
+      "answer": "A",
+      "explanation": "L’enchâssement correspond à l’intégration d’une proposition dans une structure syntaxique plus large.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SE-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "L’antonymie complémentaire se caractérise par des termes qui :",
+      "choices": {
+        "A": "S’excluent mutuellement sans degré intermédiaire pertinent",
+        "B": "Peuvent être vrais simultanément",
+        "C": "Sont toujours synonymes",
+        "D": "Ont une forme phonologique identique"
+      },
+      "answer": "A",
+      "explanation": "Dans une opposition complémentaire comme vivant/mort, la négation de l’un implique normalement l’autre.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SE-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "La métonymie repose sur :",
+      "choices": {
+        "A": "Une relation de contiguïté entre le référent visé et l’expression utilisée",
+        "B": "Une ressemblance sonore accidentelle",
+        "C": "Une opposition de sens",
+        "D": "Une répétition grammaticale"
+      },
+      "answer": "A",
+      "explanation": "La métonymie substitue un terme à un autre sur la base d’un lien de proximité conceptuelle ou référentielle.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PR-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "La théorie des actes de langage montre que certains énoncés :",
+      "choices": {
+        "A": "Accomplissent une action en étant prononcés",
+        "B": "Décrivent toujours un état vérifiable",
+        "C": "Sont dépourvus d’intention",
+        "D": "N’ont de sens qu’à l’écrit"
+      },
+      "answer": "A",
+      "explanation": "Promettre, ordonner ou baptiser sont des actes réalisés par l’énonciation dans des conditions appropriées.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-PR-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "Le principe de coopération de Grice se décline en maximes de :",
+      "choices": {
+        "A": "Quantité, qualité, relation et manière",
+        "B": "Temps, lieu, personne et nombre",
+        "C": "Sujet, objet, verbe et attribut",
+        "D": "Dénotation, connotation, synonymie et antonymie"
+      },
+      "answer": "A",
+      "explanation": "Les quatre catégories gricéennes guident l’interprétation des échanges conversationnels.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SO-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "La variation diaphasique correspond à des différences liées :",
+      "choices": {
+        "A": "Aux situations et styles de communication",
+        "B": "Aux classes sociales uniquement",
+        "C": "Aux régions uniquement",
+        "D": "Aux changements phonétiques historiques"
+      },
+      "answer": "A",
+      "explanation": "La variation diaphasique dépend du degré de formalité, du contexte et de la situation d’interaction.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-SO-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "L’insécurité linguistique apparaît notamment lorsque le locuteur :",
+      "choices": {
+        "A": "Dévalorise sa propre manière de parler face à une norme jugée légitime",
+        "B": "Ignore l’existence de toute norme",
+        "C": "Maîtrise plusieurs langues",
+        "D": "Change de sujet dans une conversation"
+      },
+      "answer": "A",
+      "explanation": "Elle renvoie au sentiment d’écart ou d’infériorité par rapport à une variété socialement valorisée.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-DI-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "La différenciation pédagogique consiste à :",
+      "choices": {
+        "A": "Adapter les démarches aux besoins et profils des apprenants",
+        "B": "Imposer exactement le même parcours à tous",
+        "C": "Supprimer les objectifs communs",
+        "D": "Évaluer uniquement les apprenants les plus avancés"
+      },
+      "answer": "A",
+      "explanation": "Elle ajuste supports, tâches, rythmes ou aides pour favoriser la progression de profils divers.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-DI-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "La perspective communicative privilégie :",
+      "choices": {
+        "A": "L’usage de la langue pour réaliser des intentions de communication",
+        "B": "La mémorisation de listes sans contexte",
+        "C": "La traduction systématique de chaque phrase",
+        "D": "L’étude exclusive de la terminologie grammaticale"
+      },
+      "answer": "A",
+      "explanation": "Elle place les besoins et fonctions de communication au centre des activités d’apprentissage.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-AD-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "La notion de genre discursif renvoie à :",
+      "choices": {
+        "A": "Des formes d’énoncés relativement stabilisées par des pratiques sociales",
+        "B": "Une catégorie grammaticale du nom",
+        "C": "Une classe de phonèmes",
+        "D": "Une règle d’accord verbal"
+      },
+      "answer": "A",
+      "explanation": "Les genres organisent les attentes, les structures et les finalités de productions comme l’article, l’entretien ou le rapport.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-AD-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "L’ethos discursif désigne :",
+      "choices": {
+        "A": "L’image de soi que le locuteur construit dans son discours",
+        "B": "Le thème principal d’un texte",
+        "C": "La structure phonologique d’un mot",
+        "D": "La chronologie des événements racontés"
+      },
+      "answer": "A",
+      "explanation": "L’ethos correspond à la représentation du locuteur produite par ses choix discursifs.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-TR-3",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La traduction à vue consiste à :",
+      "choices": {
+        "A": "Restituer oralement un texte écrit après lecture visuelle",
+        "B": "Traduire un discours sans l’entendre",
+        "C": "Corriger un texte dans sa langue source",
+        "D": "Remplacer tous les termes spécialisés par des paraphrases"
+      },
+      "answer": "A",
+      "explanation": "La traduction à vue est une médiation orale réalisée à partir d’un support écrit.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-TR-4",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La transposition en traduction correspond à :",
+      "choices": {
+        "A": "Un changement de catégorie grammaticale sans changement essentiel de sens",
+        "B": "Une suppression complète du message",
+        "C": "Une reproduction phonétique du texte source",
+        "D": "Un ajout d’informations sans justification"
+      },
+      "answer": "A",
+      "explanation": "La transposition modifie la catégorie grammaticale ou la structure tout en conservant le contenu.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-LG-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "Which Saussurean relation connects units that co-occur in a spoken sequence?",
+      "choices": {
+        "A": "Syntagmatic relations",
+        "B": "Paradigmatic relations only",
+        "C": "Etymological relations",
+        "D": "Referential relations"
+      },
+      "answer": "A",
+      "explanation": "Syntagmatic relations connect units present together in a sequence; paradigmatic relations concern possible substitutions.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-LG-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "The duality of patterning distinguishes:",
+      "choices": {
+        "A": "Meaningful units from distinctive units that carry no meaning by themselves",
+        "B": "Writing from speech",
+        "C": "Lexicon from syntax only",
+        "D": "Denotation from connotation"
+      },
+      "answer": "A",
+      "explanation": "The first level combines meaningful units; the second combines phonological units that distinguish forms.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PH-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "Complementary distribution generally suggests that two sounds:",
+      "choices": {
+        "A": "Occur in different environments and may be allophones",
+        "B": "Are always contrastive phonemes",
+        "C": "Must be morphemes",
+        "D": "Can occur freely in every context"
+      },
+      "answer": "A",
+      "explanation": "Sounds in complementary distribution do not contrast in the same environment and may realize one phoneme.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PH-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "The obligatory central part of a syllable is called the:",
+      "choices": {
+        "A": "Nucleus",
+        "B": "Coda",
+        "C": "Onset",
+        "D": "Final margin"
+      },
+      "answer": "A",
+      "explanation": "The nucleus, often a vowel, is the central obligatory component of a syllable.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-MO-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "The word “toothbrush” is formed through:",
+      "choices": {
+        "A": "Compounding",
+        "B": "Inflection",
+        "C": "Conversion",
+        "D": "Back-formation"
+      },
+      "answer": "A",
+      "explanation": "It combines two lexical bases, tooth and brush, into a compound.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-MO-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "Morphology primarily investigates:",
+      "choices": {
+        "A": "The internal structure of words and their constituents",
+        "B": "Turn-taking in conversation",
+        "C": "Pitch movement only",
+        "D": "Paragraph organization"
+      },
+      "answer": "A",
+      "explanation": "Morphology studies morphemes, word-formation processes and grammatical word forms.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SY-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "In “Maya sent a message to Leo”, “to Leo” functions as:",
+      "choices": {
+        "A": "An indirect object or recipient complement",
+        "B": "The grammatical subject",
+        "C": "A subject complement",
+        "D": "A noun modifier of message"
+      },
+      "answer": "A",
+      "explanation": "The prepositional phrase identifies the recipient selected by the verb send.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SY-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "An embedded clause is a clause that:",
+      "choices": {
+        "A": "Is integrated into the structure of another clause",
+        "B": "Contains no verb",
+        "C": "Must be interrogative",
+        "D": "Has no constituents"
+      },
+      "answer": "A",
+      "explanation": "Embedding occurs when a clause functions as part of a larger syntactic construction.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SE-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "Complementary antonyms are terms that:",
+      "choices": {
+        "A": "Are mutually exclusive with no relevant middle state",
+        "B": "Can both be true at once",
+        "C": "Are always synonyms",
+        "D": "Have identical phonological forms"
+      },
+      "answer": "A",
+      "explanation": "In a complementary opposition such as alive/dead, the negation of one normally entails the other.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SE-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "Metonymy is based on:",
+      "choices": {
+        "A": "A relation of contiguity between the intended referent and the expression used",
+        "B": "Accidental sound similarity",
+        "C": "Opposition in meaning",
+        "D": "Grammatical repetition"
+      },
+      "answer": "A",
+      "explanation": "Metonymy substitutes one expression for another through conceptual or referential proximity.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PR-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "Speech act theory demonstrates that some utterances:",
+      "choices": {
+        "A": "Perform actions by being uttered",
+        "B": "Always describe verifiable states",
+        "C": "Have no communicative intention",
+        "D": "Only make sense in writing"
+      },
+      "answer": "A",
+      "explanation": "Promising, ordering and naming are actions performed through utterances under appropriate conditions.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-PR-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "Grice’s cooperative principle is commonly elaborated through maxims of:",
+      "choices": {
+        "A": "Quantity, quality, relation and manner",
+        "B": "Time, place, person and number",
+        "C": "Subject, object, verb and complement",
+        "D": "Denotation, connotation, synonymy and antonymy"
+      },
+      "answer": "A",
+      "explanation": "The four Gricean maxims help explain how speakers produce and interpret conversational meaning.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SO-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Diaphasic variation is variation associated with:",
+      "choices": {
+        "A": "Communicative situations and styles",
+        "B": "Social class only",
+        "C": "Geographical regions only",
+        "D": "Historical sound change"
+      },
+      "answer": "A",
+      "explanation": "Diaphasic variation depends on context, formality and the communicative situation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-SO-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Linguistic insecurity may occur when a speaker:",
+      "choices": {
+        "A": "Devalues their own speech in relation to a socially prestigious norm",
+        "B": "Is unaware that norms exist",
+        "C": "Speaks more than one language",
+        "D": "Changes the topic of conversation"
+      },
+      "answer": "A",
+      "explanation": "It involves perceiving one’s own variety as inferior to a socially valued variety.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-DI-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "Pedagogical differentiation means:",
+      "choices": {
+        "A": "Adapting methods to learners’ needs and profiles",
+        "B": "Giving every learner exactly the same pathway",
+        "C": "Removing all shared objectives",
+        "D": "Assessing only advanced learners"
+      },
+      "answer": "A",
+      "explanation": "Differentiation adjusts materials, tasks, pacing or support to help learners with diverse profiles progress.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-DI-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "The communicative approach primarily emphasizes:",
+      "choices": {
+        "A": "Using language to achieve communicative purposes",
+        "B": "Memorizing context-free lists",
+        "C": "Translating every sentence systematically",
+        "D": "Studying grammatical terminology exclusively"
+      },
+      "answer": "A",
+      "explanation": "The approach organizes learning around communicative needs, functions and meaningful language use.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-AD-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "A discourse genre refers to:",
+      "choices": {
+        "A": "Relatively stable forms of utterance shaped by social practices",
+        "B": "A grammatical category of nouns",
+        "C": "A class of phonemes",
+        "D": "A rule of verb agreement"
+      },
+      "answer": "A",
+      "explanation": "Genres organize expectations, structures and purposes of texts such as reports, interviews and articles.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-AD-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Discursive ethos refers to:",
+      "choices": {
+        "A": "The image of self that a speaker constructs through discourse",
+        "B": "The main topic of a text",
+        "C": "The phonological structure of a word",
+        "D": "The chronology of narrated events"
+      },
+      "answer": "A",
+      "explanation": "Ethos is the speaker’s projected image as it emerges from discourse choices.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-TR-3",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "Sight translation is the process of:",
+      "choices": {
+        "A": "Orally rendering a written text after reading it visually",
+        "B": "Translating a speech without hearing it",
+        "C": "Editing a text in its source language",
+        "D": "Replacing every technical term with a paraphrase"
+      },
+      "answer": "A",
+      "explanation": "Sight translation is oral mediation performed from a written source.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-TR-4",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "Transposition in translation involves:",
+      "choices": {
+        "A": "Changing grammatical category while preserving essential meaning",
+        "B": "Deleting the whole message",
+        "C": "Phonetically reproducing the source text",
+        "D": "Adding unsupported information"
+      },
+      "answer": "A",
+      "explanation": "Transposition changes grammatical structure or category without fundamentally changing the message.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-LG-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "ما نوع العلاقات عند سوسير التي تربط الوحدات المتجاورة في السلسلة الكلامية؟",
+      "choices": {
+        "A": "العلاقات التركيبية",
+        "B": "العلاقات الاستبدالية فقط",
+        "C": "العلاقات الاشتقاقية",
+        "D": "العلاقات الإحالية"
+      },
+      "answer": "A",
+      "explanation": "تربط العلاقات التركيبية الوحدات التي تجتمع في السلسلة، بخلاف العلاقات الاستبدالية القائمة على إمكانية التعويض.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-LG-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "ما المقصود بالازدواجية في بناء اللغة؟",
+      "choices": {
+        "A": "اجتماع وحدات ذات معنى مع وحدات صوتية تمييزية لا معنى لها منفردة",
+        "B": "وجود الكتابة والكلام فقط",
+        "C": "وجود المعجم والتركيب فقط",
+        "D": "التمييز بين المعنى الحقيقي والمجازي"
+      },
+      "answer": "A",
+      "explanation": "يتعلق المستوى الأول بوحدات دالة، والثاني بفونيمات تميز الكلمات دون أن تحمل معنى مستقلاً.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PH-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "يشير التوزيع التكميلي لصوتين غالباً إلى أنهما:",
+      "choices": {
+        "A": "يظهران في بيئتين مختلفتين وقد يكونان ألوفونين",
+        "B": "فونيمان متقابلان دائماً",
+        "C": "مورفيمان بالضرورة",
+        "D": "يظهران بحرية في كل السياقات"
+      },
+      "answer": "A",
+      "explanation": "لا يتقابل الصوتان في البيئة نفسها، وقد يمثلان تحققين للفونيم الواحد.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PH-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "يسمى الجزء المركزي الإلزامي في المقطع الصوتي:",
+      "choices": {
+        "A": "النواة",
+        "B": "القفلة",
+        "C": "البداية",
+        "D": "الهامش النهائي"
+      },
+      "answer": "A",
+      "explanation": "تمثل النواة مركز المقطع، وغالباً ما تكون صوتاً صائتاً.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-MO-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "ما طريقة تكوين كلمة «عبد الله» بوصفها اسماً مركباً؟",
+      "choices": {
+        "A": "التركيب",
+        "B": "التصريف",
+        "C": "التحويل",
+        "D": "النحت"
+      },
+      "answer": "A",
+      "explanation": "يتكون الاسم من وحدتين معجميتين مستقلتين جُمعتا في بنية واحدة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-MO-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "يدرس علم الصرف أساساً:",
+      "choices": {
+        "A": "البنية الداخلية للكلمة ومكوناتها",
+        "B": "تبادل الأدوار في الحوار",
+        "C": "التنغيم فقط",
+        "D": "تنظيم الفقرات"
+      },
+      "answer": "A",
+      "explanation": "يهتم الصرف بالمورفيمات وطرق بناء الكلمات وصيغها التصريفية.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SY-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "في الجملة «أرسل الباحثُ رسالةً إلى المشرف»، يعرب «إلى المشرف» على أنه:",
+      "choices": {
+        "A": "جار ومجرور متعلق بالفعل ويدل على المتلقي",
+        "B": "فاعل",
+        "C": "خبر",
+        "D": "نعت للرسالة"
+      },
+      "answer": "A",
+      "explanation": "يشير المركب الجار والمجرور إلى الجهة المتلقية للرسالة ويتعلق بالفعل أرسل.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SY-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "الجملة المضمنة هي الجملة التي:",
+      "choices": {
+        "A": "تندمج في البنية التركيبية لجملة أخرى",
+        "B": "لا تحتوي على فعل",
+        "C": "تكون استفهامية بالضرورة",
+        "D": "تخلو من المكونات"
+      },
+      "answer": "A",
+      "explanation": "الإدماج هو احتواء بنية أكبر على جملة تؤدي وظيفة نحوية داخلها.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SE-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "يتصف التضاد التكميلي بأن طرفيه:",
+      "choices": {
+        "A": "متنافيان ولا توجد بينهما درجة وسطى معتبرة",
+        "B": "يمكن أن يتحققا معاً",
+        "C": "مترادفان دائماً",
+        "D": "متطابقان صوتياً"
+      },
+      "answer": "A",
+      "explanation": "في التضاد التكميلي مثل حي/ميت، يستلزم نفي أحد الطرفين الطرف الآخر في الاستعمال المعتاد.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SE-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "تقوم المجازية المرسلة (الميتونيميا) على:",
+      "choices": {
+        "A": "علاقة مجاورة أو اتصال بين المقصود والتعبير المستعمل",
+        "B": "تشابه صوتي عارض",
+        "C": "التضاد في المعنى",
+        "D": "التكرار النحوي"
+      },
+      "answer": "A",
+      "explanation": "تستبدل الميتونيميا لفظاً بآخر بسبب علاقة قرب مفهومي أو مرجعي بينهما.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PR-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "توضح نظرية أفعال الكلام أن بعض الأقوال:",
+      "choices": {
+        "A": "تنجز أفعالاً بمجرد التلفظ بها في شروط مناسبة",
+        "B": "تصف دائماً حالات قابلة للتحقق",
+        "C": "تخلو من القصد التواصلي",
+        "D": "لا تفهم إلا كتابة"
+      },
+      "answer": "A",
+      "explanation": "مثل الوعد والأمر والتسمية، وهي أفعال تتحقق من خلال التلفظ ضمن شروط تداولية محددة.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-PR-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "تتضمن مبادئ التعاون عند غرايس مقولات:",
+      "choices": {
+        "A": "الكم والكيف والعلاقة والطريقة",
+        "B": "الزمان والمكان والشخص والعدد",
+        "C": "المبتدأ والخبر والفعل والمفعول",
+        "D": "الدلالة والتضاد والترادف والاشتراك"
+      },
+      "answer": "A",
+      "explanation": "تساعد مقولات غرايس الأربع على تفسير كيفية إنتاج المعنى وفهمه في الحوار.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SO-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يشير التنوع المقامي أو الأسلوبي إلى اختلاف اللغة بحسب:",
+      "choices": {
+        "A": "مواقف التواصل ودرجات الرسمية",
+        "B": "الطبقات الاجتماعية فقط",
+        "C": "المناطق الجغرافية فقط",
+        "D": "التغير الصوتي التاريخي"
+      },
+      "answer": "A",
+      "explanation": "يتغير الأسلوب بحسب السياق والمخاطب ودرجة الرسمية وطبيعة التفاعل.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-SO-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يظهر الشعور بعدم الأمان اللغوي عندما:",
+      "choices": {
+        "A": "ينظر المتكلم إلى طريقته في الكلام بوصفها أدنى من معيار ذي مكانة اجتماعية",
+        "B": "يجهل المتكلم وجود المعايير",
+        "C": "يتقن المتكلم أكثر من لغة",
+        "D": "يغير المتكلم موضوع الحديث"
+      },
+      "answer": "A",
+      "explanation": "يرتبط المفهوم بإحساس المتكلم بالابتعاد عن تنويع لغوي يحظى بالتقدير الاجتماعي.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-DI-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "يقصد بالتعليم المتمايز:",
+      "choices": {
+        "A": "تكييف الطرائق والأنشطة وفق حاجات المتعلمين وخصائصهم",
+        "B": "فرض المسار نفسه حرفياً على الجميع",
+        "C": "إلغاء الأهداف المشتركة",
+        "D": "تقويم المتفوقين فقط"
+      },
+      "answer": "A",
+      "explanation": "يعدل التعليم المتمايز الموارد والمهام والإيقاع والدعم لتمكين مختلف المتعلمين من التقدم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-DI-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "تركز المقاربة التواصلية أساساً على:",
+      "choices": {
+        "A": "استعمال اللغة لتحقيق أغراض تواصلية",
+        "B": "حفظ قوائم معزولة عن السياق",
+        "C": "ترجمة كل جملة بصورة آلية",
+        "D": "دراسة المصطلحات النحوية حصراً"
+      },
+      "answer": "A",
+      "explanation": "تجعل المقاربة التواصلية الوظائف والحاجات التواصلية والاستعمال الهادف للغة محور التعلم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-AD-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يشير مفهوم الجنس الخطابي إلى:",
+      "choices": {
+        "A": "أنماط من الأقوال المستقرة نسبياً التي تشكلها الممارسات الاجتماعية",
+        "B": "فئة نحوية للأسماء",
+        "C": "مجموعة من الفونيمات",
+        "D": "قاعدة في المطابقة"
+      },
+      "answer": "A",
+      "explanation": "تنظم الأجناس الخطابية توقعات المتلقين وبنية النص وغايته، مثل التقرير والمقابلة والمقال.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-AD-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "تعني صورة المتكلم أو الإيتوس الخطابي:",
+      "choices": {
+        "A": "الصورة التي يبنيها المتكلم عن ذاته من خلال خطابه",
+        "B": "الموضوع الرئيسي للنص",
+        "C": "البنية الصوتية للكلمة",
+        "D": "التسلسل الزمني للأحداث"
+      },
+      "answer": "A",
+      "explanation": "يتشكل الإيتوس من اختيارات المتكلم الأسلوبية والحجاجية وطريقة تقديم ذاته.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-TR-3",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "تعني الترجمة المنظورة:",
+      "choices": {
+        "A": "نقل نص مكتوب شفهياً بعد قراءته بصرياً",
+        "B": "ترجمة خطاب دون سماعه",
+        "C": "تحرير النص بلغته الأصلية",
+        "D": "استبدال كل مصطلح تقني بشرح"
+      },
+      "answer": "A",
+      "explanation": "تتم الترجمة المنظورة شفهياً انطلاقاً من نص مكتوب يقرأه المترجم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-TR-4",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "يقصد بالتحويل في الترجمة (Transposition):",
+      "choices": {
+        "A": "تغيير الصنف النحوي مع الحفاظ على المعنى الأساسي",
+        "B": "حذف الرسالة كاملة",
+        "C": "نقل الأصوات حرفياً",
+        "D": "إضافة معلومات لا يسندها الأصل"
+      },
+      "answer": "A",
+      "explanation": "يقوم التحويل بتغيير البنية أو الفئة النحوية دون تغيير جوهر المعنى.",
       "difficulty": "Avancé"
     }
   ]
