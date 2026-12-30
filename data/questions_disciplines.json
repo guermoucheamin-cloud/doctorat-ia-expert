@@ -4922,7 +4922,1657 @@
       },
       "answer": "A",
       "explanation": "Le modèle idéal bloque en inverse ; le claquage réel survient lorsque la tension inverse dépasse sa valeur limite."
+    },
+    {
+      "id": "MAP-032",
+      "track": "maths_appliquees",
+      "topic": "Optimisation linéaire",
+      "prompt": "Un programme linéaire réalisable et borné admet une solution optimale :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "À un sommet du polyèdre réalisable",
+        "B": "Toujours au centre",
+        "C": "Sur chaque point",
+        "D": "Uniquement à l'origine"
+      },
+      "answer": "A",
+      "explanation": "Un polyèdre réalisable non vide et borné possède un point extrême optimal pour une fonction linéaire."
+    },
+    {
+      "id": "MAP-033",
+      "track": "maths_appliquees",
+      "topic": "Simplexe",
+      "prompt": "Le coût réduit d'une variable hors base sert à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Évaluer l'intérêt de la faire entrer dans la base",
+        "B": "Calculer le déterminant",
+        "C": "Mesurer la taille du tableau",
+        "D": "Fixer les contraintes"
+      },
+      "answer": "A",
+      "explanation": "Les coûts réduits indiquent si l'introduction d'une variable peut améliorer l'objectif."
+    },
+    {
+      "id": "MAP-034",
+      "track": "maths_appliquees",
+      "topic": "Statistique",
+      "prompt": "Un estimateur non biaisé θ̂ vérifie :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "E(θ̂)=θ",
+        "B": "Var(θ̂)=0",
+        "C": "θ̂=θ pour tout échantillon",
+        "D": "E(θ̂)=0"
+      },
+      "answer": "A",
+      "explanation": "L'espérance de l'estimateur est égale au paramètre estimé."
+    },
+    {
+      "id": "MAP-035",
+      "track": "maths_appliquees",
+      "topic": "Analyse numérique",
+      "prompt": "Gauss-Seidel utilise dans une itération :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les valeurs déjà mises à jour",
+        "B": "Uniquement les valeurs de l'itération précédente",
+        "C": "Aucune approximation",
+        "D": "Des valeurs aléatoires"
+      },
+      "answer": "A",
+      "explanation": "Les composantes calculées sont immédiatement réutilisées dans la même itération."
+    },
+    {
+      "id": "MAP-036",
+      "track": "maths_appliquees",
+      "topic": "Probabilités",
+      "prompt": "L'inégalité de Tchebychev borne la probabilité d'un écart à la moyenne à partir de :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La variance",
+        "B": "La médiane uniquement",
+        "C": "La mode",
+        "D": "La taille de l'alphabet"
+      },
+      "answer": "A",
+      "explanation": "Elle donne P(|X−μ|≥kσ)≤1/k² pour k positif."
+    },
+    {
+      "id": "MAP-037",
+      "track": "maths_appliquees",
+      "topic": "Optimisation combinatoire",
+      "prompt": "La relaxation linéaire d'un PLNE consiste à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Retirer les contraintes d'intégralité",
+        "B": "Supprimer l'objectif",
+        "C": "Fixer les variables à zéro",
+        "D": "Ajouter des contraintes binaires"
+      },
+      "answer": "A",
+      "explanation": "Les variables entières deviennent continues, fournissant une borne du problème entier."
+    },
+    {
+      "id": "MAP-038",
+      "track": "maths_appliquees",
+      "topic": "Tests statistiques",
+      "prompt": "Une p-valeur est calculée sous :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'hypothèse nulle",
+        "B": "L'hypothèse alternative nécessairement vraie",
+        "C": "L'absence de données",
+        "D": "La certitude du résultat"
+      },
+      "answer": "A",
+      "explanation": "Elle mesure la probabilité conditionnelle d'une statistique au moins aussi extrême sous H0."
+    },
+    {
+      "id": "MAP-039",
+      "track": "maths_appliquees",
+      "topic": "Optimisation convexe",
+      "prompt": "Pour une fonction convexe différentiable sans contrainte sur un domaine ouvert, ∇f(x*)=0 implique :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un minimum global",
+        "B": "Un maximum strict",
+        "C": "Une absence de solution",
+        "D": "Une fonction constante obligatoire"
+      },
+      "answer": "A",
+      "explanation": "Tout point stationnaire d'une fonction convexe différentiable est un minimiseur global."
+    },
+    {
+      "id": "MAP-040",
+      "track": "maths_appliquees",
+      "topic": "Analyse numérique",
+      "prompt": "Le conditionnement mesure :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La sensibilité aux perturbations des données",
+        "B": "Le temps de compilation",
+        "C": "Le nombre de variables",
+        "D": "La taille du disque"
+      },
+      "answer": "A",
+      "explanation": "Il quantifie l'amplification des perturbations d'entrée sur le résultat."
+    },
+    {
+      "id": "MAP-041",
+      "track": "maths_appliquees",
+      "topic": "Processus stochastiques",
+      "prompt": "Dans une chaîne de Markov, le prochain état dépend conditionnellement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "De l'état présent",
+        "B": "De tout l'historique sans restriction",
+        "C": "Uniquement du premier état",
+        "D": "D'aucun état"
+      },
+      "answer": "A",
+      "explanation": "La propriété de Markov exprime l'absence de mémoire conditionnelle."
+    },
+    {
+      "id": "ALG-032",
+      "track": "algorithmique",
+      "topic": "Graphes",
+      "prompt": "Un graphe non orienté est biparti si et seulement si :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Il ne contient aucun cycle impair",
+        "B": "Il est complet",
+        "C": "Tous les degrés sont pairs",
+        "D": "Il est connexe"
+      },
+      "answer": "A",
+      "explanation": "L'absence de cycle impair caractérise les graphes bipartis."
+    },
+    {
+      "id": "ALG-033",
+      "track": "algorithmique",
+      "topic": "Structures de données",
+      "prompt": "Dans une table de hachage à chaînage, une collision est gérée en :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Stockant plusieurs éléments dans le même compartiment",
+        "B": "Rejetant la nouvelle clé",
+        "C": "Triant toute la table",
+        "D": "Changeant le type de clé"
+      },
+      "answer": "A",
+      "explanation": "Les éléments ayant la même adresse sont conservés dans une structure associée au compartiment."
+    },
+    {
+      "id": "ALG-034",
+      "track": "algorithmique",
+      "topic": "Tri",
+      "prompt": "Le tri par tas garantit dans le pire cas :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(n log n)",
+        "B": "O(n²)",
+        "C": "O(log n)",
+        "D": "O(2ⁿ)"
+      },
+      "answer": "A",
+      "explanation": "Les extractions successives coûtent O(log n), après une construction de tas linéaire."
+    },
+    {
+      "id": "ALG-035",
+      "track": "algorithmique",
+      "topic": "Programmation dynamique",
+      "prompt": "La mémoïsation consiste à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Mémoriser les résultats de sous-problèmes",
+        "B": "Répéter les calculs",
+        "C": "Supprimer les cas de base",
+        "D": "Trier les appels"
+      },
+      "answer": "A",
+      "explanation": "Les résultats mémorisés évitent de recalculer des états déjà rencontrés."
+    },
+    {
+      "id": "ALG-036",
+      "track": "algorithmique",
+      "topic": "Graphes",
+      "prompt": "Un tri topologique existe exactement si le graphe orienté est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Acyclique",
+        "B": "Complet",
+        "C": "Fortement connexe",
+        "D": "De degré constant"
+      },
+      "answer": "A",
+      "explanation": "Un ordre topologique est possible pour un DAG et impossible en présence d'un cycle."
+    },
+    {
+      "id": "ALG-037",
+      "track": "algorithmique",
+      "topic": "Complexité",
+      "prompt": "Une réduction polynomiale de A vers B signifie que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "A se transforme en B en temps polynomial en préservant la réponse",
+        "B": "A et B ont la même complexité exacte",
+        "C": "B est indécidable",
+        "D": "A est toujours plus difficile"
+      },
+      "answer": "A",
+      "explanation": "Une solution polynomiale de B donnerait une solution polynomiale de A."
+    },
+    {
+      "id": "ALG-038",
+      "track": "algorithmique",
+      "topic": "Complexité",
+      "prompt": "Un problème appartient à NP si ses certificats positifs sont :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Vérifiables en temps polynomial",
+        "B": "Toujours uniques",
+        "C": "Calculables en temps constant",
+        "D": "Sans taille bornée"
+      },
+      "answer": "A",
+      "explanation": "La définition par certificat exige une vérification polynomiale."
+    },
+    {
+      "id": "ALG-039",
+      "track": "algorithmique",
+      "topic": "Graphes",
+      "prompt": "Dijkstra n'est pas garanti correct si le graphe contient :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des arêtes de poids négatif",
+        "B": "Des sommets isolés",
+        "C": "Des cycles positifs",
+        "D": "Des chemins de même coût"
+      },
+      "answer": "A",
+      "explanation": "Les poids négatifs peuvent invalider la fixation gloutonne des distances."
+    },
+    {
+      "id": "ALG-040",
+      "track": "algorithmique",
+      "topic": "Structures",
+      "prompt": "Une pile suit le principe :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "LIFO",
+        "B": "FIFO",
+        "C": "Aléatoire",
+        "D": "Priorité minimale"
+      },
+      "answer": "A",
+      "explanation": "Le dernier élément inséré est le premier retiré."
+    },
+    {
+      "id": "ALG-041",
+      "track": "algorithmique",
+      "topic": "Analyse amortie",
+      "prompt": "Avec doublement de capacité, le coût amorti d'un ajout dans un tableau dynamique est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "O(1)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(n²)"
+      },
+      "answer": "A",
+      "explanation": "Les redimensionnements sont rares et le coût total de n ajouts est linéaire."
+    },
+    {
+      "id": "BDD-032",
+      "track": "bases_donnees",
+      "topic": "Transactions",
+      "prompt": "Un ordonnancement est conflict-sérialisable si son graphe de précédence est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Acyclique",
+        "B": "Complet",
+        "C": "Biparti",
+        "D": "Sans sommet"
+      },
+      "answer": "A",
+      "explanation": "L'absence de cycle dans le graphe de conflits caractérise la sérialisabilité par conflits."
+    },
+    {
+      "id": "BDD-033",
+      "track": "bases_donnees",
+      "topic": "SQL",
+      "prompt": "Quelle clause filtre les groupes après GROUP BY ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "HAVING",
+        "B": "WHERE",
+        "C": "ORDER BY",
+        "D": "DISTINCT"
+      },
+      "answer": "A",
+      "explanation": "HAVING filtre les groupes agrégés, contrairement à WHERE qui filtre les lignes en amont."
+    },
+    {
+      "id": "BDD-034",
+      "track": "bases_donnees",
+      "topic": "Modèle relationnel",
+      "prompt": "Une clé étrangère garantit principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'intégrité référentielle",
+        "B": "L'unicité de toutes les lignes",
+        "C": "Le chiffrement",
+        "D": "La compression"
+      },
+      "answer": "A",
+      "explanation": "Elle impose que les valeurs référencées existent dans la relation cible selon les règles définies."
+    },
+    {
+      "id": "BDD-035",
+      "track": "bases_donnees",
+      "topic": "Indexation",
+      "prompt": "Un index supplémentaire peut ralentir les écritures car :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Il doit être maintenu lors des modifications",
+        "B": "Il supprime les transactions",
+        "C": "Il bloque les lectures",
+        "D": "Il désactive le journal"
+      },
+      "answer": "A",
+      "explanation": "INSERT, UPDATE et DELETE doivent aussi mettre à jour les index concernés."
+    },
+    {
+      "id": "BDD-036",
+      "track": "bases_donnees",
+      "topic": "SQL",
+      "prompt": "LEFT JOIN conserve :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Toutes les lignes de la table gauche",
+        "B": "Uniquement les lignes appariées",
+        "C": "Toutes les lignes droites seulement",
+        "D": "Les lignes NULL seulement"
+      },
+      "answer": "A",
+      "explanation": "Les lignes de gauche sans correspondance sont conservées avec des valeurs NULL à droite."
+    },
+    {
+      "id": "BDD-037",
+      "track": "bases_donnees",
+      "topic": "Transactions",
+      "prompt": "Le niveau SERIALIZABLE cherche à garantir :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un résultat équivalent à une exécution sérielle",
+        "B": "L'absence de blocage",
+        "C": "Des lectures toujours instantanées",
+        "D": "La suppression des journaux"
+      },
+      "answer": "A",
+      "explanation": "Il prévient les anomalies incompatibles avec une exécution séquentielle."
+    },
+    {
+      "id": "BDD-038",
+      "track": "bases_donnees",
+      "topic": "SQL",
+      "prompt": "COUNT(colonne) ignore :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les valeurs NULL",
+        "B": "Les zéros",
+        "C": "Les valeurs négatives",
+        "D": "Les doublons dans tous les cas"
+      },
+      "answer": "A",
+      "explanation": "COUNT(expression) compte les valeurs non NULL ; COUNT(*) compte les lignes."
+    },
+    {
+      "id": "BDD-039",
+      "track": "bases_donnees",
+      "topic": "Modélisation",
+      "prompt": "Dans un schéma en étoile, la table de faits contient généralement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des mesures et des clés vers les dimensions",
+        "B": "Uniquement des descriptions",
+        "C": "Les comptes utilisateurs",
+        "D": "Les procédures stockées"
+      },
+      "answer": "A",
+      "explanation": "La table de faits porte les mesures et les clés étrangères des dimensions."
+    },
+    {
+      "id": "BDD-040",
+      "track": "bases_donnees",
+      "topic": "Transactions",
+      "prompt": "Une lecture non répétable se produit lorsqu'une transaction :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Relit une ligne modifiée et validée par une autre transaction",
+        "B": "Lit deux tables",
+        "C": "Insère une ligne",
+        "D": "N'utilise pas d'index"
+      },
+      "answer": "A",
+      "explanation": "La seconde lecture observe une valeur différente après une modification concurrente validée."
+    },
+    {
+      "id": "BDD-041",
+      "track": "bases_donnees",
+      "topic": "Journalisation",
+      "prompt": "WAL impose généralement que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le journal soit persisté avant les pages de données correspondantes",
+        "B": "Les pages soient écrites avant le journal",
+        "C": "Les transactions ne soient jamais validées",
+        "D": "Les index soient supprimés"
+      },
+      "answer": "A",
+      "explanation": "Write-Ahead Logging écrit d'abord les informations nécessaires à la récupération."
+    },
+    {
+      "id": "RES-032",
+      "track": "reseaux",
+      "topic": "TCP",
+      "prompt": "La fenêtre glissante TCP sert notamment à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Contrôler les données en vol et le flux",
+        "B": "Résoudre les noms DNS",
+        "C": "Chiffrer les segments",
+        "D": "Élire le routeur"
+      },
+      "answer": "A",
+      "explanation": "La fenêtre de réception limite les octets non acquittés selon la capacité annoncée."
+    },
+    {
+      "id": "RES-033",
+      "track": "reseaux",
+      "topic": "Routage",
+      "prompt": "BGP est principalement utilisé pour :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le routage entre systèmes autonomes",
+        "B": "Le routage local Ethernet",
+        "C": "L'attribution IP",
+        "D": "Le chiffrement web"
+      },
+      "answer": "A",
+      "explanation": "BGP échange des informations de joignabilité entre systèmes autonomes."
+    },
+    {
+      "id": "RES-034",
+      "track": "reseaux",
+      "topic": "Sécurité",
+      "prompt": "L'ARP spoofing vise à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Associer frauduleusement une IP à une adresse MAC",
+        "B": "Casser AES",
+        "C": "Modifier le routage BGP",
+        "D": "Saturer le DNS uniquement"
+      },
+      "answer": "A",
+      "explanation": "De fausses réponses ARP peuvent détourner le trafic local vers l'attaquant."
+    },
+    {
+      "id": "RES-035",
+      "track": "reseaux",
+      "topic": "Ethernet",
+      "prompt": "STP sert principalement à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Éviter les boucles de niveau 2",
+        "B": "Attribuer les IPv6",
+        "C": "Chiffrer les trames",
+        "D": "Contrôler TCP"
+      },
+      "answer": "A",
+      "explanation": "STP bloque certains liens redondants pour former une topologie sans boucle."
+    },
+    {
+      "id": "RES-036",
+      "track": "reseaux",
+      "topic": "DNS",
+      "prompt": "Un enregistrement MX désigne :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un serveur de messagerie",
+        "B": "Une adresse IPv6",
+        "C": "Un alias canonique",
+        "D": "Une clé TLS"
+      },
+      "answer": "A",
+      "explanation": "Les enregistrements MX identifient les serveurs recevant le courrier d'un domaine."
+    },
+    {
+      "id": "RES-037",
+      "track": "reseaux",
+      "topic": "Wi-Fi",
+      "prompt": "CSMA/CA vise à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Éviter les collisions avant transmission",
+        "B": "Détecter les collisions comme Ethernet",
+        "C": "Attribuer les adresses IP",
+        "D": "Garantir un débit fixe"
+      },
+      "answer": "A",
+      "explanation": "Le médium radio rend la détection de collision difficile ; Wi-Fi privilégie l'évitement."
+    },
+    {
+      "id": "RES-038",
+      "track": "reseaux",
+      "topic": "IP",
+      "prompt": "ICMP transporte notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des messages de contrôle et d'erreur IP",
+        "B": "Des sessions applicatives fiables",
+        "C": "Des ports TCP",
+        "D": "Des certificats"
+      },
+      "answer": "A",
+      "explanation": "ICMP est utilisé pour le diagnostic et les messages d'erreur, par exemple par ping."
+    },
+    {
+      "id": "RES-039",
+      "track": "reseaux",
+      "topic": "Sécurité",
+      "prompt": "Un pare-feu à états suit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'état des connexions",
+        "B": "Les noms de fichiers",
+        "C": "Les fréquences radio",
+        "D": "Les mots de passe en clair"
+      },
+      "answer": "A",
+      "explanation": "Il filtre les paquets en tenant compte des sessions suivies."
+    },
+    {
+      "id": "RES-040",
+      "track": "reseaux",
+      "topic": "QoS",
+      "prompt": "La gigue mesure :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La variation du délai de transit",
+        "B": "Le débit maximal",
+        "C": "Le nombre d'adresses",
+        "D": "Le taux de chiffrement"
+      },
+      "answer": "A",
+      "explanation": "La gigue correspond à la variation temporelle du délai d'arrivée des paquets."
+    },
+    {
+      "id": "RES-041",
+      "track": "reseaux",
+      "topic": "Architecture",
+      "prompt": "Un VLAN permet de :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Segmenter logiquement un réseau de niveau 2",
+        "B": "Chiffrer les trames",
+        "C": "Remplacer IP",
+        "D": "Augmenter la puissance radio"
+      },
+      "answer": "A",
+      "explanation": "Les VLAN isolent des domaines de broadcast logiques sur une infrastructure partagée."
+    },
+    {
+      "id": "GEN-032",
+      "track": "genie_logiciel",
+      "topic": "Conception",
+      "prompt": "La substitution de Liskov exige qu'un sous-type :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Puisse remplacer son type de base sans casser les contrats",
+        "B": "Hérite toujours d'une classe unique",
+        "C": "Rende toutes les méthodes privées",
+        "D": "Soit immuable"
+      },
+      "answer": "A",
+      "explanation": "Les objets dérivés doivent respecter les comportements attendus du type de base."
+    },
+    {
+      "id": "GEN-033",
+      "track": "genie_logiciel",
+      "topic": "Patrons",
+      "prompt": "Observer définit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une dépendance un-à-plusieurs avec notification",
+        "B": "Une fabrique unique",
+        "C": "Un tri",
+        "D": "Une transaction"
+      },
+      "answer": "A",
+      "explanation": "Un sujet notifie ses observateurs abonnés lorsqu'il change d'état."
+    },
+    {
+      "id": "GEN-034",
+      "track": "genie_logiciel",
+      "topic": "Tests",
+      "prompt": "Les tests de mutation évaluent :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La capacité des tests à détecter de petites modifications du code",
+        "B": "Le nombre de développeurs",
+        "C": "Le débit réseau",
+        "D": "La documentation"
+      },
+      "answer": "A",
+      "explanation": "Des mutants introduisent des fautes ; une suite efficace doit les détecter."
+    },
+    {
+      "id": "GEN-035",
+      "track": "genie_logiciel",
+      "topic": "Architecture",
+      "prompt": "Le couplage faible vise à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Limiter les dépendances entre modules",
+        "B": "Fusionner tous les modules",
+        "C": "Supprimer les interfaces",
+        "D": "Centraliser toutes les fonctions"
+      },
+      "answer": "A",
+      "explanation": "Des modules moins dépendants sont plus faciles à faire évoluer et tester."
+    },
+    {
+      "id": "GEN-036",
+      "track": "genie_logiciel",
+      "topic": "DevOps",
+      "prompt": "L'intégration continue consiste à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Intégrer fréquemment avec des vérifications automatisées",
+        "B": "Publier une fois par an",
+        "C": "Éviter les tests",
+        "D": "Interdire les branches"
+      },
+      "answer": "A",
+      "explanation": "Les builds et tests automatisés détectent tôt les régressions."
+    },
+    {
+      "id": "GEN-037",
+      "track": "genie_logiciel",
+      "topic": "UML",
+      "prompt": "Un diagramme d'états-transitions décrit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les états et les événements déclenchant les transitions",
+        "B": "Les tables SQL",
+        "C": "La topologie réseau",
+        "D": "Le budget projet"
+      },
+      "answer": "A",
+      "explanation": "Il modélise le cycle de vie d'un objet en fonction des événements et gardes."
+    },
+    {
+      "id": "GEN-038",
+      "track": "genie_logiciel",
+      "topic": "Exigences",
+      "prompt": "Une exigence testable doit être :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Vérifiable et non ambiguë",
+        "B": "Inspirante uniquement",
+        "C": "Sans critère d'acceptation",
+        "D": "Toujours codée"
+      },
+      "answer": "A",
+      "explanation": "Un critère objectif permet de déterminer si l'exigence est satisfaite."
+    },
+    {
+      "id": "GEN-039",
+      "track": "genie_logiciel",
+      "topic": "Maintenance",
+      "prompt": "La refactorisation vise à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Améliorer la structure sans changer le comportement observable",
+        "B": "Ajouter obligatoirement des fonctions",
+        "C": "Modifier le métier",
+        "D": "Supprimer les tests"
+      },
+      "answer": "A",
+      "explanation": "La refactorisation conserve le comportement externe tout en améliorant le code."
+    },
+    {
+      "id": "GEN-040",
+      "track": "genie_logiciel",
+      "topic": "Agilité",
+      "prompt": "Le Sprint Goal Scrum fournit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un objectif cohérent au Sprint",
+        "B": "Une liste imposée de tâches",
+        "C": "Un bilan financier",
+        "D": "Un changement quotidien du périmètre"
+      },
+      "answer": "A",
+      "explanation": "L'objectif du Sprint donne une direction commune à l'équipe."
+    },
+    {
+      "id": "GEN-041",
+      "track": "genie_logiciel",
+      "topic": "Qualité",
+      "prompt": "La complexité cyclomatique estime :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le nombre de chemins indépendants du graphe de contrôle",
+        "B": "Le nombre de classes",
+        "C": "La taille de la base",
+        "D": "Le temps de compilation"
+      },
+      "answer": "A",
+      "explanation": "La mesure de McCabe est fondée sur les arêtes, nœuds et composantes du graphe."
+    },
+    {
+      "id": "SYS-032",
+      "track": "systemes",
+      "topic": "Mémoire",
+      "prompt": "Le TLB met en cache :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les traductions d'adresses virtuelles",
+        "B": "Les fichiers utilisateurs",
+        "C": "Les blocs de disque uniquement",
+        "D": "Les connexions TCP"
+      },
+      "answer": "A",
+      "explanation": "Le TLB accélère la traduction des adresses en mémorisant des entrées de tables de pages."
+    },
+    {
+      "id": "SYS-033",
+      "track": "systemes",
+      "topic": "Synchronisation",
+      "prompt": "Un mutex est généralement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un verrou exclusif avec propriétaire",
+        "B": "Un sémaphore à N détenteurs",
+        "C": "Un système de fichiers",
+        "D": "Un protocole réseau"
+      },
+      "answer": "A",
+      "explanation": "Le thread qui détient le mutex est normalement celui qui doit le libérer."
+    },
+    {
+      "id": "SYS-034",
+      "track": "systemes",
+      "topic": "Ordonnancement",
+      "prompt": "Round Robin attribue :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un quantum à chaque processus prêt à tour de rôle",
+        "B": "Le processeur jusqu'à terminaison",
+        "C": "Une priorité aléatoire",
+        "D": "Un temps proportionnel à la mémoire"
+      },
+      "answer": "A",
+      "explanation": "Les processus prêts reçoivent successivement des tranches de temps."
+    },
+    {
+      "id": "SYS-035",
+      "track": "systemes",
+      "topic": "Systèmes de fichiers",
+      "prompt": "Un inode Unix contient notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des métadonnées et références aux blocs",
+        "B": "Le nom seul",
+        "C": "Le contenu du répertoire racine",
+        "D": "Le mot de passe"
+      },
+      "answer": "A",
+      "explanation": "Le nom est dans l'entrée de répertoire ; l'inode porte attributs et pointeurs de blocs."
+    },
+    {
+      "id": "SYS-036",
+      "track": "systemes",
+      "topic": "Virtualisation",
+      "prompt": "Un hyperviseur de type 1 s'exécute :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Directement sur le matériel",
+        "B": "Au-dessus d'un OS hôte comme une application",
+        "C": "Dans un navigateur",
+        "D": "Dans un fichier invité"
+      },
+      "answer": "A",
+      "explanation": "L'hyperviseur bare-metal s'exécute directement sur la plateforme matérielle."
+    },
+    {
+      "id": "SYS-037",
+      "track": "systemes",
+      "topic": "Concurrence",
+      "prompt": "Une condition de course signifie que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le résultat dépend d'un entrelacement non maîtrisé d'accès concurrents",
+        "B": "Les processus sont indépendants",
+        "C": "Un seul thread existe",
+        "D": "Aucune variable n'est partagée"
+      },
+      "answer": "A",
+      "explanation": "Des accès concurrents non synchronisés à un état partagé rendent le résultat dépendant de l'ordonnancement."
+    },
+    {
+      "id": "SYS-038",
+      "track": "systemes",
+      "topic": "Mémoire",
+      "prompt": "Le thrashing désigne :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un temps excessif consacré aux défauts de page",
+        "B": "Une utilisation optimale du cache",
+        "C": "Une panne du clavier",
+        "D": "Une compilation lente"
+      },
+      "answer": "A",
+      "explanation": "Une pression mémoire excessive provoque une pagination intensive et réduit le travail utile."
+    },
+    {
+      "id": "SYS-039",
+      "track": "systemes",
+      "topic": "Distribué",
+      "prompt": "Les horloges de Lamport garantissent que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "a précède causalement b implique L(a)<L(b)",
+        "B": "Les événements concurrents ont même date",
+        "C": "Les horloges physiques sont synchronisées",
+        "D": "Les messages arrivent toujours dans l'ordre"
+      },
+      "answer": "A",
+      "explanation": "Les horloges logiques respectent la relation happened-before sans identifier toute concurrence."
+    },
+    {
+      "id": "SYS-040",
+      "track": "systemes",
+      "topic": "Sécurité",
+      "prompt": "Le moindre privilège recommande :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les droits strictement nécessaires",
+        "B": "Les droits administrateur pour tous",
+        "C": "Le partage des comptes",
+        "D": "La désactivation des contrôles"
+      },
+      "answer": "A",
+      "explanation": "La limitation des privilèges réduit l'impact d'une erreur ou d'une compromission."
+    },
+    {
+      "id": "SYS-041",
+      "track": "systemes",
+      "topic": "Noyau",
+      "prompt": "Un appel système est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une interface contrôlée vers les services du noyau",
+        "B": "Un appel BIOS uniquement",
+        "C": "Une instruction de compilation",
+        "D": "Un protocole de routage"
+      },
+      "answer": "A",
+      "explanation": "Il permet à un programme utilisateur de demander une opération privilégiée au noyau."
+    },
+    {
+      "id": "BIO-031",
+      "track": "biologie",
+      "topic": "Génétique",
+      "prompt": "La méiose comporte :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une réplication suivie de deux divisions",
+        "B": "Deux réplications et une division",
+        "C": "Une division sans réplication",
+        "D": "Une mitose seulement"
+      },
+      "answer": "A",
+      "explanation": "Après une seule réplication, les divisions I et II séparent homologues puis chromatides."
+    },
+    {
+      "id": "BIO-032",
+      "track": "biologie",
+      "topic": "Immunologie",
+      "prompt": "Le CMH I présente principalement des peptides :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Intracellulaires aux lymphocytes T CD8+",
+        "B": "Extracellulaires aux T CD4+",
+        "C": "Aux érythrocytes",
+        "D": "Aux neurones"
+      },
+      "answer": "A",
+      "explanation": "Le CMH I présente des peptides endogènes aux lymphocytes T cytotoxiques CD8+."
+    },
+    {
+      "id": "BIO-033",
+      "track": "biologie",
+      "topic": "Biochimie",
+      "prompt": "Une enzyme accélère une réaction en abaissant :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'énergie d'activation",
+        "B": "La variation d'énergie libre",
+        "C": "La constante d'équilibre",
+        "D": "La quantité finale à l'équilibre"
+      },
+      "answer": "A",
+      "explanation": "Elle stabilise l'état de transition sans modifier l'équilibre thermodynamique."
+    },
+    {
+      "id": "BIO-034",
+      "track": "biologie",
+      "topic": "Biologie moléculaire",
+      "prompt": "La PCR nécessite notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des amorces, une polymérase thermostable et des nucléotides",
+        "B": "Des ribosomes",
+        "C": "Des anticorps",
+        "D": "Une ARN polymérase seule"
+      },
+      "answer": "A",
+      "explanation": "Ces éléments permettent l'amplification cyclique d'une séquence d'ADN."
+    },
+    {
+      "id": "BIO-035",
+      "track": "biologie",
+      "topic": "Écologie",
+      "prompt": "La biomagnification correspond à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'augmentation d'un contaminant le long de la chaîne trophique",
+        "B": "La dilution systématique",
+        "C": "La croissance bactérienne",
+        "D": "La fixation du carbone"
+      },
+      "answer": "A",
+      "explanation": "Les contaminants persistants peuvent se concentrer chez les prédateurs de niveaux trophiques supérieurs."
+    },
+    {
+      "id": "BIO-036",
+      "track": "biologie",
+      "topic": "Physiologie",
+      "prompt": "La fixation de l'oxygène par l'hémoglobine est coopérative car :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une fixation facilite les suivantes",
+        "B": "Chaque site est indépendant",
+        "C": "Un seul O₂ peut se fixer",
+        "D": "Elle dépend uniquement du glucose"
+      },
+      "answer": "A",
+      "explanation": "La transition allostérique augmente l'affinité des autres sous-unités pour O₂."
+    },
+    {
+      "id": "BIO-037",
+      "track": "biologie",
+      "topic": "Génétique des populations",
+      "prompt": "Hardy-Weinberg suppose notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Panmixie et absence de forces évolutives",
+        "B": "Sélection intense",
+        "C": "Une population d'un individu",
+        "D": "Mutation dirigée obligatoire"
+      },
+      "answer": "A",
+      "explanation": "Le modèle suppose grande population, accouplements aléatoires et absence de sélection, mutation et migration."
+    },
+    {
+      "id": "BIO-038",
+      "track": "biologie",
+      "topic": "Microbiologie",
+      "prompt": "Les bactéries Gram positives possèdent typiquement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une couche épaisse de peptidoglycane",
+        "B": "Une membrane externe riche en LPS",
+        "C": "Aucune paroi",
+        "D": "Un noyau membraneux"
+      },
+      "answer": "A",
+      "explanation": "Le peptidoglycane épais retient le complexe cristal violet-iode."
+    },
+    {
+      "id": "BIO-039",
+      "track": "biologie",
+      "topic": "Cellule",
+      "prompt": "L'autophagie permet :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Le recyclage de composants cellulaires",
+        "B": "La réplication chromosomique",
+        "C": "La synthèse d'ADN",
+        "D": "La formation des ribosomes uniquement"
+      },
+      "answer": "A",
+      "explanation": "Les composants sont dirigés vers les lysosomes pour dégradation et recyclage."
+    },
+    {
+      "id": "BIO-040",
+      "track": "biologie",
+      "topic": "Évolution",
+      "prompt": "La sélection naturelle agit directement sur :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les phénotypes et leur succès reproductif",
+        "B": "Les mutations selon les besoins",
+        "C": "Les caractères acquis dirigés",
+        "D": "Les espèces sans variation"
+      },
+      "answer": "A",
+      "explanation": "Les différences de survie et reproduction modifient les fréquences alléliques."
+    },
+    {
+      "id": "CHI-029",
+      "track": "chimie",
+      "topic": "Thermodynamique",
+      "prompt": "Pour une réaction spontanée à T et P constantes, ΔG est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Négatif",
+        "B": "Positif",
+        "C": "Toujours nul",
+        "D": "Infini"
+      },
+      "answer": "A",
+      "explanation": "Une évolution spontanée dans le sens considéré diminue G ; à l'équilibre ΔG=0."
+    },
+    {
+      "id": "CHI-030",
+      "track": "chimie",
+      "topic": "Électrochimie",
+      "prompt": "Dans une pile galvanique, l'oxydation se produit à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'anode",
+        "B": "La cathode",
+        "C": "Le pont salin",
+        "D": "L'électrolyte seul"
+      },
+      "answer": "A",
+      "explanation": "L'anode est le siège de l'oxydation dans une pile comme dans une cellule électrolytique."
+    },
+    {
+      "id": "CHI-031",
+      "track": "chimie",
+      "topic": "Cinétique",
+      "prompt": "Un catalyseur accélère une réaction en :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Offrant une voie de plus faible énergie d'activation",
+        "B": "Augmentant K",
+        "C": "Changeant nécessairement ΔG°",
+        "D": "Déplaçant toujours l'équilibre"
+      },
+      "answer": "A",
+      "explanation": "Il modifie le mécanisme cinétique mais pas la constante d'équilibre."
+    },
+    {
+      "id": "CHI-032",
+      "track": "chimie",
+      "topic": "Organique",
+      "prompt": "L'addition ionique de HX à un alcène asymétrique suit souvent :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La règle de Markovnikov",
+        "B": "La règle de Hund",
+        "C": "La loi de Beer",
+        "D": "La règle de Pauli"
+      },
+      "answer": "A",
+      "explanation": "La voie usuelle favorise la formation du carbocation le plus stable."
+    },
+    {
+      "id": "CHI-033",
+      "track": "chimie",
+      "topic": "Spectroscopie",
+      "prompt": "Une absorption IR correspond principalement à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une transition vibrationnelle",
+        "B": "Une transition nucléaire",
+        "C": "Une ionisation systématique",
+        "D": "Une émission neutronique"
+      },
+      "answer": "A",
+      "explanation": "Le rayonnement infrarouge excite des modes vibrationnels actifs en IR."
+    },
+    {
+      "id": "CHI-034",
+      "track": "chimie",
+      "topic": "Équilibre",
+      "prompt": "À la demi-équivalence d'un titrage acide faible/base forte :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "pH=pKa",
+        "B": "pH=7 toujours",
+        "C": "pH=14",
+        "D": "pOH=pKa"
+      },
+      "answer": "A",
+      "explanation": "Les concentrations de l'acide et de sa base conjuguée sont égales."
+    },
+    {
+      "id": "CHI-035",
+      "track": "chimie",
+      "topic": "Électrochimie",
+      "prompt": "L'équation de Nernst relie le potentiel à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'activité des espèces et la température",
+        "B": "La masse de l'électrode",
+        "C": "La couleur",
+        "D": "L'agitation seule"
+      },
+      "answer": "A",
+      "explanation": "Le potentiel dépend du quotient réactionnel et de la température."
+    },
+    {
+      "id": "CHI-036",
+      "track": "chimie",
+      "topic": "Spectroscopie",
+      "prompt": "La loi de Beer-Lambert s'écrit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "A=εlc",
+        "B": "A=l/(εc)",
+        "C": "A=ε/(lc)",
+        "D": "A=ε+l+c"
+      },
+      "answer": "A",
+      "explanation": "L'absorbance est proportionnelle à la concentration et au trajet optique."
+    },
+    {
+      "id": "CHI-037",
+      "track": "chimie",
+      "topic": "Cinétique",
+      "prompt": "La pente de ln k en fonction de 1/T selon Arrhenius vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "−Ea/R",
+        "B": "Ea·R",
+        "C": "R/Ea",
+        "D": "Ea/T"
+      },
+      "answer": "A",
+      "explanation": "ln k=ln A−Ea/(RT), d'où une pente égale à −Ea/R."
+    },
+    {
+      "id": "CHI-038",
+      "track": "chimie",
+      "topic": "Solutions",
+      "prompt": "L'effet d'ion commun tend à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Diminuer la solubilité d'un sel peu soluble",
+        "B": "Augmenter toujours la solubilité",
+        "C": "Annuler Kps",
+        "D": "Modifier la masse molaire"
+      },
+      "answer": "A",
+      "explanation": "L'ajout d'un ion commun déplace l'équilibre de dissolution vers le solide."
+    },
+    {
+      "id": "PHY-029",
+      "track": "physique",
+      "topic": "Mécanique",
+      "prompt": "Le théorème travail-énergie cinétique relie le travail total à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La variation d'énergie cinétique",
+        "B": "La variation de masse",
+        "C": "La quantité de mouvement seule",
+        "D": "L'énergie potentielle initiale"
+      },
+      "answer": "A",
+      "explanation": "Le travail de la résultante des forces est égal à ΔEc."
+    },
+    {
+      "id": "PHY-030",
+      "track": "physique",
+      "topic": "Électromagnétisme",
+      "prompt": "Dans le vide, la vitesse des ondes électromagnétiques est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1/√(μ₀ε₀)",
+        "B": "La vitesse du son",
+        "C": "Une vitesse dépendant de la source",
+        "D": "Nulle"
+      },
+      "answer": "A",
+      "explanation": "Les équations de Maxwell conduisent à une équation d'onde de vitesse 1/√(μ₀ε₀)."
+    },
+    {
+      "id": "PHY-031",
+      "track": "physique",
+      "topic": "Quantique",
+      "prompt": "La relation d'incertitude position-impulsion est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "ΔxΔp≥ℏ/2",
+        "B": "ΔxΔp=0",
+        "C": "Δx/Δp≥ℏ",
+        "D": "Δx+Δp=ℏ"
+      },
+      "answer": "A",
+      "explanation": "Elle exprime une limite fondamentale pour deux observables incompatibles."
+    },
+    {
+      "id": "PHY-032",
+      "track": "physique",
+      "topic": "Thermodynamique",
+      "prompt": "Le rendement de Carnot entre Th et Tc vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1−Tc/Th",
+        "B": "1−Th/Tc",
+        "C": "Tc/Th",
+        "D": "Th+Tc"
+      },
+      "answer": "A",
+      "explanation": "C'est le rendement maximal d'un moteur réversible entre deux thermostats."
+    },
+    {
+      "id": "PHY-033",
+      "track": "physique",
+      "topic": "Optique",
+      "prompt": "L'interférence constructive apparaît lorsque la différence de phase vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "2πm",
+        "B": "(2m+1)π",
+        "C": "π/2",
+        "D": "Une valeur aléatoire"
+      },
+      "answer": "A",
+      "explanation": "Les ondes arrivent en phase pour Δφ=2πm."
+    },
+    {
+      "id": "PHY-034",
+      "track": "physique",
+      "topic": "Mécanique",
+      "prompt": "Le moment d'une force par rapport à O est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "r×F",
+        "B": "r·F",
+        "C": "F/r",
+        "D": "m·v"
+      },
+      "answer": "A",
+      "explanation": "Le moment est le produit vectoriel du bras de levier par la force."
+    },
+    {
+      "id": "PHY-035",
+      "track": "physique",
+      "topic": "Physique statistique",
+      "prompt": "Le facteur de Boltzmann d'un état d'énergie E est proportionnel à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "exp(−E/kBT)",
+        "B": "exp(+E/kBT)",
+        "C": "E²T",
+        "D": "1/E"
+      },
+      "answer": "A",
+      "explanation": "La probabilité canonique est pondérée par exp(−βE)."
+    },
+    {
+      "id": "PHY-036",
+      "track": "physique",
+      "topic": "Électricité",
+      "prompt": "La constante de temps d'un circuit RC vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "RC",
+        "B": "R/C",
+        "C": "C/R",
+        "D": "1/(RC)²"
+      },
+      "answer": "A",
+      "explanation": "La réponse exponentielle est gouvernée par τ=RC."
+    },
+    {
+      "id": "PHY-037",
+      "track": "physique",
+      "topic": "Relativité",
+      "prompt": "L'énergie au repos d'une particule de masse m vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "mc²",
+        "B": "mc",
+        "C": "m/c²",
+        "D": "c/m"
+      },
+      "answer": "A",
+      "explanation": "L'équivalence masse-énergie donne E₀=mc²."
+    },
+    {
+      "id": "PHY-038",
+      "track": "physique",
+      "topic": "Ondes",
+      "prompt": "L'effet Doppler correspond à une variation apparente :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "De la fréquence due au mouvement relatif",
+        "B": "De la charge",
+        "C": "De la masse",
+        "D": "De la constante de Planck"
+      },
+      "answer": "A",
+      "explanation": "Le mouvement relatif source-observateur modifie la fréquence reçue."
+    },
+    {
+      "id": "MAT-029",
+      "track": "maths",
+      "topic": "Algèbre linéaire",
+      "prompt": "Le théorème du rang donne :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "dim Ker(f)+dim Im(f)=dim E",
+        "B": "dim Ker(f)=dim F",
+        "C": "dim Im(f)=dim E+dim F",
+        "D": "Le produit des dimensions vaut dim E"
+      },
+      "answer": "A",
+      "explanation": "La dimension du noyau plus celle de l'image égale la dimension de l'espace de départ."
+    },
+    {
+      "id": "MAT-030",
+      "track": "maths",
+      "topic": "Analyse",
+      "prompt": "Une fonction continue sur un segment est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Bornée et atteint ses bornes",
+        "B": "Dérivable partout",
+        "C": "Strictement monotone",
+        "D": "Périodique"
+      },
+      "answer": "A",
+      "explanation": "Le théorème des bornes atteintes s'applique à un compact."
+    },
+    {
+      "id": "MAT-031",
+      "track": "maths",
+      "topic": "Probabilités",
+      "prompt": "Deux variables indépendantes de moments finis ont une covariance :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Nulle",
+        "B": "Toujours égale à 1",
+        "C": "Toujours positive",
+        "D": "Égale au produit des espérances"
+      },
+      "answer": "A",
+      "explanation": "L'indépendance donne E(XY)=E(X)E(Y), donc une covariance nulle."
+    },
+    {
+      "id": "MAT-032",
+      "track": "maths",
+      "topic": "Algèbre",
+      "prompt": "Un groupe doit posséder :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Associativité, neutre et inverse",
+        "B": "Commutativité seulement",
+        "C": "Distributivité",
+        "D": "Idempotence universelle"
+      },
+      "answer": "A",
+      "explanation": "Ce sont les axiomes définissant un groupe."
+    },
+    {
+      "id": "MAT-033",
+      "track": "maths",
+      "topic": "Analyse",
+      "prompt": "Toute fonction dérivable sur un intervalle est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Continue",
+        "B": "Deux fois dérivable",
+        "C": "Convexe",
+        "D": "Bornée"
+      },
+      "answer": "A",
+      "explanation": "La dérivabilité implique la continuité en chaque point."
+    },
+    {
+      "id": "MAT-034",
+      "track": "maths",
+      "topic": "Topologie",
+      "prompt": "Dans Rⁿ, un compact est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Fermé et borné",
+        "B": "Ouvert et borné",
+        "C": "Fermé non borné",
+        "D": "Dénombrable"
+      },
+      "answer": "A",
+      "explanation": "C'est la caractérisation de Heine-Borel."
+    },
+    {
+      "id": "MAT-035",
+      "track": "maths",
+      "topic": "Équations différentielles",
+      "prompt": "La solution de y'=ay, a constant, est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Ce^(ax)",
+        "B": "ax+C",
+        "C": "C/a",
+        "D": "e^(a+x)"
+      },
+      "answer": "A",
+      "explanation": "La résolution par séparation des variables donne y=Ce^{ax}."
+    },
+    {
+      "id": "MAT-036",
+      "track": "maths",
+      "topic": "Probabilités",
+      "prompt": "Xn converge en probabilité vers X si pour tout ε>0 :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "P(|Xn−X|>ε)→0",
+        "B": "E(Xn)=X pour tout n",
+        "C": "Xn=X sûrement pour chaque n",
+        "D": "Var(Xn)→∞"
+      },
+      "answer": "A",
+      "explanation": "C'est la définition de la convergence en probabilité."
+    },
+    {
+      "id": "MAT-037",
+      "track": "maths",
+      "topic": "Algèbre linéaire",
+      "prompt": "Le déterminant d'un produit vérifie :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "det(AB)=det(A)det(B)",
+        "B": "det(A)+det(B)",
+        "C": "det(A)det(B)²",
+        "D": "Toujours zéro"
+      },
+      "answer": "A",
+      "explanation": "Le déterminant est multiplicatif."
+    },
+    {
+      "id": "MAT-038",
+      "track": "maths",
+      "topic": "Analyse",
+      "prompt": "La série géométrique Σqⁿ converge si :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "|q|<1",
+        "B": "q>1",
+        "C": "q=1",
+        "D": "q est entier"
+      },
+      "answer": "A",
+      "explanation": "La convergence a lieu exactement lorsque le module de la raison est inférieur à un."
+    },
+    {
+      "id": "ELE-029",
+      "track": "electronique",
+      "topic": "Analogique",
+      "prompt": "Le gain d'un amplificateur inverseur idéal est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "−Rf/Rin",
+        "B": "1+Rf/Rin",
+        "C": "Rin/Rf",
+        "D": "Rf+Rin"
+      },
+      "answer": "A",
+      "explanation": "Le nœud inverseur est au potentiel virtuel de masse et le rapport fixe le gain."
+    },
+    {
+      "id": "ELE-030",
+      "track": "electronique",
+      "topic": "Numérique",
+      "prompt": "Une bascule D échantillonne son entrée :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Au front actif de l'horloge",
+        "B": "En permanence",
+        "C": "Quand l'alimentation est coupée",
+        "D": "À délai aléatoire"
+      },
+      "answer": "A",
+      "explanation": "Elle mémorise la valeur de D au front actif."
+    },
+    {
+      "id": "ELE-031",
+      "track": "electronique",
+      "topic": "Signaux",
+      "prompt": "La transformée de Fourier représente un signal selon :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Ses composantes fréquentielles",
+        "B": "Ses maxima seulement",
+        "C": "Sa température",
+        "D": "Son nombre de bits uniquement"
+      },
+      "answer": "A",
+      "explanation": "Elle fournit une représentation fréquentielle du signal."
+    },
+    {
+      "id": "ELE-032",
+      "track": "electronique",
+      "topic": "Puissance",
+      "prompt": "Pour un buck idéal en conduction continue :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Vout=D·Vin",
+        "B": "Vout=Vin/D",
+        "C": "Vout=−Vin",
+        "D": "Vout=Vin+D"
+      },
+      "answer": "A",
+      "explanation": "Le rapport de conversion idéal est égal au rapport cyclique."
+    },
+    {
+      "id": "ELE-033",
+      "track": "electronique",
+      "topic": "Semi-conducteurs",
+      "prompt": "La caractéristique directe d'une diode dépend notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Du matériau, de la température et du courant",
+        "B": "De la longueur des fils uniquement",
+        "C": "Du nombre de broches",
+        "D": "Du secteur seulement"
+      },
+      "answer": "A",
+      "explanation": "La tension directe dépend des propriétés du semi-conducteur et du point de fonctionnement."
+    },
+    {
+      "id": "ELE-034",
+      "track": "electronique",
+      "topic": "Filtres",
+      "prompt": "Un filtre passe-bas laisse passer principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les fréquences inférieures à la coupure",
+        "B": "Les fréquences supérieures",
+        "C": "Une fréquence unique",
+        "D": "Aucune fréquence"
+      },
+      "answer": "A",
+      "explanation": "Il conserve la bande basse et atténue les fréquences au-delà de la coupure."
+    },
+    {
+      "id": "ELE-035",
+      "track": "electronique",
+      "topic": "Convertisseurs",
+      "prompt": "La quantification d'un CAN introduit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une erreur de quantification",
+        "B": "Une erreur de routage",
+        "C": "Une erreur optique",
+        "D": "Une erreur de masse"
+      },
+      "answer": "A",
+      "explanation": "La valeur analogique est arrondie à un niveau discret."
+    },
+    {
+      "id": "ELE-036",
+      "track": "electronique",
+      "topic": "Mesures",
+      "prompt": "La bande passante d'un oscilloscope caractérise :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Sa réponse en fréquence",
+        "B": "Le nombre de voies",
+        "C": "La tension secteur",
+        "D": "Le stockage"
+      },
+      "answer": "A",
+      "explanation": "Elle indique la plage fréquentielle mesurable avec la réponse spécifiée."
+    },
+    {
+      "id": "ELE-037",
+      "track": "electronique",
+      "topic": "Analogique",
+      "prompt": "La contre-réaction négative tend à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Améliorer stabilité et linéarité",
+        "B": "Augmenter la distorsion",
+        "C": "Supprimer la bande passante",
+        "D": "Rendre le gain infini"
+      },
+      "answer": "A",
+      "explanation": "Elle réduit le gain mais améliore généralement stabilité et linéarité."
+    },
+    {
+      "id": "ELE-038",
+      "track": "electronique",
+      "topic": "Logique",
+      "prompt": "Un multiplexeur 4 vers 1 exige :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Deux lignes de sélection",
+        "B": "Une ligne",
+        "C": "Quatre lignes",
+        "D": "Huit lignes"
+      },
+      "answer": "A",
+      "explanation": "Deux bits permettent de sélectionner l'une des quatre entrées."
     }
   ],
-  "question_count": 328
+  "question_count": 438
 }
