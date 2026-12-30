@@ -415,7 +415,7 @@ async function loadBank(t){
  const all=[];
  for(const k of baseTracks){const r=await fetch(files[k]+'?v=130');if(!r.ok)throw Error('Chargement '+k+' impossible');const d=await r.json();all.push(...(d.questions||[]).map(q=>({...q,_track:k})));}
  if(t==='all'||disciplineLabels[t]){
-  const r=await fetch('data/questions_disciplines.json?v=132');if(!r.ok)throw Error('Chargement des nouvelles disciplines impossible');
+  const r=await fetch('data/questions_disciplines.json?v=133');if(!r.ok)throw Error('Chargement des nouvelles disciplines impossible');
   const d=await r.json();all.push(...(d.questions||[]).filter(q=>t==='all'||q.track===t).map(q=>({...q,_track:q.track})));
  }
  
