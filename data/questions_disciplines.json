@@ -4097,7 +4097,832 @@
       },
       "answer": "A",
       "explanation": "Pour deux entrées, XOR vaut 1 si exactement une des deux entrées vaut 1."
+    },
+    {
+      "id": "MAP-027",
+      "track": "maths_appliquees",
+      "topic": "Optimisation convexe",
+      "prompt": "Pour un problème de minimisation convexe sur un ensemble convexe, quelle propriété caractérise tout minimum local ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Il est également global",
+        "B": "Il est nécessairement unique",
+        "C": "Il se situe toujours à l'intérieur",
+        "D": "Il annule toutes les contraintes"
+      },
+      "answer": "A",
+      "explanation": "La convexité de la fonction et de l'ensemble admissible garantit que tout minimum local est global, sans garantir l'unicité."
+    },
+    {
+      "id": "MAP-028",
+      "track": "maths_appliquees",
+      "topic": "Méthodes numériques",
+      "prompt": "Dans une méthode de dichotomie appliquée à une fonction continue changeant de signe sur [a,b], la longueur de l'intervalle après n itérations est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "(b−a)·2ⁿ",
+        "B": "(b−a)/2ⁿ",
+        "C": "(b−a)/n",
+        "D": "(b−a)²"
+      },
+      "answer": "B",
+      "explanation": "Chaque itération divise par deux la longueur de l'intervalle qui contient une racine."
+    },
+    {
+      "id": "MAP-029",
+      "track": "maths_appliquees",
+      "topic": "Statistique",
+      "prompt": "Dans une régression linéaire estimée par moindres carrés, les résidus sont orthogonaux :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Aux variables explicatives uniquement",
+        "B": "Au vecteur des valeurs ajustées et à chaque colonne du plan de régression",
+        "C": "À toutes les observations",
+        "D": "Aux coefficients estimés"
+      },
+      "answer": "B",
+      "explanation": "Les équations normales imposent Xᵀe=0 ; les résidus sont orthogonaux à l'espace engendré par les colonnes de X."
+    },
+    {
+      "id": "MAP-030",
+      "track": "maths_appliquees",
+      "topic": "Optimisation",
+      "prompt": "La condition de complémentarité de Karush-Kuhn-Tucker pour une contrainte gᵢ(x)≤0 s'écrit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "λᵢgᵢ(x)=0",
+        "B": "λᵢ+gᵢ(x)=0",
+        "C": "λᵢgᵢ(x)=1",
+        "D": "λᵢ≤gᵢ(x)"
+      },
+      "answer": "A",
+      "explanation": "La complémentarité impose qu'une contrainte inactive ait un multiplicateur nul ; une contrainte active peut avoir un multiplicateur positif."
+    },
+    {
+      "id": "MAP-031",
+      "track": "maths_appliquees",
+      "topic": "Probabilités",
+      "prompt": "Si X suit une loi normale N(μ,σ²), quelle variable suit une loi normale centrée réduite ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "(X−μ)/σ",
+        "B": "(X+μ)/σ²",
+        "C": "(X−σ)/μ",
+        "D": "X²/σ"
+      },
+      "answer": "A",
+      "explanation": "La standardisation soustrait la moyenne et divise par l'écart-type σ."
+    },
+    {
+      "id": "ALG-027",
+      "track": "algorithmique",
+      "topic": "Graphes",
+      "prompt": "Dans un graphe non pondéré, quel algorithme trouve les distances minimales depuis une source ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Parcours en largeur",
+        "B": "Parcours en profondeur",
+        "C": "Tri topologique",
+        "D": "Kruskal"
+      },
+      "answer": "A",
+      "explanation": "Le parcours en largeur explore les sommets par couches et fournit les plus courtes distances en nombre d'arêtes."
+    },
+    {
+      "id": "ALG-028",
+      "track": "algorithmique",
+      "topic": "Complexité",
+      "prompt": "La complexité temporelle de l'algorithme de tri fusion dans le pire cas est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Θ(n)",
+        "B": "Θ(n log n)",
+        "C": "Θ(n²)",
+        "D": "Θ(log n)"
+      },
+      "answer": "B",
+      "explanation": "Le tri fusion effectue Θ(log n) niveaux de division et un travail Θ(n) à chaque niveau."
+    },
+    {
+      "id": "ALG-029",
+      "track": "algorithmique",
+      "topic": "Structures de données",
+      "prompt": "Quelle structure respecte le principe LIFO ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "File",
+        "B": "Pile",
+        "C": "Tas min",
+        "D": "Table de hachage"
+      },
+      "answer": "B",
+      "explanation": "Une pile restitue en premier le dernier élément inséré (Last In, First Out)."
+    },
+    {
+      "id": "ALG-030",
+      "track": "algorithmique",
+      "topic": "Algorithmes gloutons",
+      "prompt": "Pour construire un arbre couvrant de poids minimal, l'algorithme de Kruskal sélectionne :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les arêtes par poids croissant en évitant les cycles",
+        "B": "Les sommets par degré décroissant",
+        "C": "Les chemins les plus longs",
+        "D": "Les arêtes par poids décroissant"
+      },
+      "answer": "A",
+      "explanation": "Kruskal ajoute les arêtes de poids croissant qui relient deux composantes distinctes."
+    },
+    {
+      "id": "ALG-031",
+      "track": "algorithmique",
+      "topic": "Programmation dynamique",
+      "prompt": "Dans le problème du sac à dos 0/1, pourquoi une programmation dynamique naïve parcourt-elle les objets en sens inverse pour une mise à jour en place ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Pour autoriser plusieurs prises du même objet",
+        "B": "Pour empêcher qu'un objet soit utilisé plusieurs fois dans la même itération",
+        "C": "Pour trier les poids",
+        "D": "Pour réduire la capacité"
+      },
+      "answer": "B",
+      "explanation": "Le parcours décroissant des capacités évite de réutiliser dans la même étape une valeur déjà mise à jour avec l'objet courant."
+    },
+    {
+      "id": "BDD-027",
+      "track": "bases_donnees",
+      "topic": "Transactions",
+      "prompt": "Un ordonnancement conflict-sérialisable peut être vérifié en construisant :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un arbre B",
+        "B": "Un graphe de précédence sans cycle",
+        "C": "Une table de hachage",
+        "D": "Un index bitmap"
+      },
+      "answer": "B",
+      "explanation": "L'absence de cycle dans le graphe de sérialisabilité par conflits caractérise un ordonnancement conflict-sérialisable."
+    },
+    {
+      "id": "BDD-028",
+      "track": "bases_donnees",
+      "topic": "SQL",
+      "prompt": "Quelle clause filtre les groupes après l'application de GROUP BY ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "WHERE",
+        "B": "ORDER BY",
+        "C": "HAVING",
+        "D": "DISTINCT"
+      },
+      "answer": "C",
+      "explanation": "HAVING applique une condition aux groupes agrégés, tandis que WHERE filtre les lignes avant agrégation."
+    },
+    {
+      "id": "BDD-029",
+      "track": "bases_donnees",
+      "topic": "Modèle relationnel",
+      "prompt": "Une clé étrangère sert principalement à assurer :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'unicité de chaque ligne",
+        "B": "L'intégrité référentielle",
+        "C": "Le chiffrement des colonnes",
+        "D": "La compression des index"
+      },
+      "answer": "B",
+      "explanation": "Une clé étrangère impose que les valeurs référencées existent dans la relation cible, sous réserve des règles NULL définies."
+    },
+    {
+      "id": "BDD-030",
+      "track": "bases_donnees",
+      "topic": "Indexation",
+      "prompt": "Quel est l'effet habituel d'un index supplémentaire sur une table fréquemment mise à jour ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Il accélère toutes les écritures",
+        "B": "Il peut ralentir les écritures en imposant la maintenance de l'index",
+        "C": "Il supprime les verrous",
+        "D": "Il réduit toujours la taille de la base"
+      },
+      "answer": "B",
+      "explanation": "Les opérations INSERT, UPDATE et DELETE doivent aussi maintenir les structures d'index concernées."
+    },
+    {
+      "id": "BDD-031",
+      "track": "bases_donnees",
+      "topic": "SQL",
+      "prompt": "Une jointure LEFT OUTER JOIN conserve :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Uniquement les lignes appariées",
+        "B": "Toutes les lignes de la table gauche, avec NULL en cas d'absence de correspondance",
+        "C": "Toutes les lignes de la table droite uniquement",
+        "D": "Les lignes dont les clés sont NULL uniquement"
+      },
+      "answer": "B",
+      "explanation": "La jointure externe gauche conserve chaque ligne de la relation de gauche, même sans correspondance à droite."
+    },
+    {
+      "id": "RES-027",
+      "track": "reseaux",
+      "topic": "Réseaux",
+      "prompt": "Quel protocole attribue automatiquement une configuration IP à un hôte ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "DHCP",
+        "B": "ICMP",
+        "C": "SSH",
+        "D": "NTP"
+      },
+      "answer": "A",
+      "explanation": "DHCP fournit notamment adresse IP, masque, passerelle et paramètres DNS selon la configuration du serveur."
+    },
+    {
+      "id": "RES-028",
+      "track": "reseaux",
+      "topic": "Sécurité",
+      "prompt": "Dans TLS, le certificat du serveur sert principalement à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Compresser les paquets",
+        "B": "Authentifier l'identité du serveur et lier sa clé publique",
+        "C": "Attribuer une adresse IP",
+        "D": "Remplacer le chiffrement symétrique des données"
+      },
+      "answer": "B",
+      "explanation": "Le certificat, validé selon la chaîne de confiance, associe l'identité du serveur à une clé publique."
+    },
+    {
+      "id": "RES-029",
+      "track": "reseaux",
+      "topic": "Routage",
+      "prompt": "Quel protocole de routage est de type vecteur de distance ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "OSPF",
+        "B": "IS-IS",
+        "C": "RIP",
+        "D": "BGP"
+      },
+      "answer": "C",
+      "explanation": "RIP échange des informations de distance (nombre de sauts) avec les voisins, contrairement aux protocoles à état de liens."
+    },
+    {
+      "id": "RES-030",
+      "track": "reseaux",
+      "topic": "Adressage IPv6",
+      "prompt": "Combien de bits comporte une adresse IPv6 ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "32",
+        "B": "64",
+        "C": "128",
+        "D": "256"
+      },
+      "answer": "C",
+      "explanation": "Une adresse IPv6 est codée sur 128 bits, généralement écrits en huit groupes hexadécimaux."
+    },
+    {
+      "id": "RES-031",
+      "track": "reseaux",
+      "topic": "Ethernet",
+      "prompt": "Dans un réseau Ethernet commuté, une table MAC associe principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une adresse IP à un port TCP",
+        "B": "Une adresse MAC à un port du commutateur",
+        "C": "Un nom DNS à une adresse IPv6",
+        "D": "Un VLAN à une clé TLS"
+      },
+      "answer": "B",
+      "explanation": "Le commutateur apprend les adresses MAC sources et le port d'arrivée pour acheminer les trames."
+    },
+    {
+      "id": "GEN-027",
+      "track": "genie_logiciel",
+      "topic": "Tests logiciels",
+      "prompt": "La couverture des branches mesure si :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Chaque instruction a été exécutée",
+        "B": "Chaque issue possible d'une décision a été exercée",
+        "C": "Chaque fonction a été documentée",
+        "D": "Tous les tests sont parallélisés"
+      },
+      "answer": "B",
+      "explanation": "La couverture des branches vérifie les issues vrai/faux de chaque décision, selon le modèle de couverture retenu."
+    },
+    {
+      "id": "GEN-028",
+      "track": "genie_logiciel",
+      "topic": "Architecture",
+      "prompt": "Dans une architecture hexagonale, les ports définissent :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les interfaces d'interaction entre le cœur applicatif et l'extérieur",
+        "B": "Les numéros physiques des ports réseau",
+        "C": "Les tables de la base de données",
+        "D": "Les écrans obligatoires"
+      },
+      "answer": "A",
+      "explanation": "Les ports expriment les contrats ; les adaptateurs connectent les technologies externes au domaine applicatif."
+    },
+    {
+      "id": "GEN-029",
+      "track": "genie_logiciel",
+      "topic": "Conception orientée objet",
+      "prompt": "Le polymorphisme permet notamment :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "D'appeler une opération via une interface commune avec des comportements spécialisés",
+        "B": "De supprimer l'encapsulation",
+        "C": "De rendre toutes les classes statiques",
+        "D": "D'éviter toute relation d'héritage ou de composition"
+      },
+      "answer": "A",
+      "explanation": "Le polymorphisme permet à un même contrat d'être implémenté différemment selon le type concret."
+    },
+    {
+      "id": "GEN-030",
+      "track": "genie_logiciel",
+      "topic": "Gestion de projet",
+      "prompt": "Dans Scrum, qui est responsable de maximiser la valeur du produit et de gérer le Product Backlog ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Scrum Master",
+        "B": "Product Owner",
+        "C": "Développeur principal",
+        "D": "Sponsor externe"
+      },
+      "answer": "B",
+      "explanation": "Le Product Owner est responsable de la gestion efficace du Product Backlog et de la maximisation de la valeur du produit."
+    },
+    {
+      "id": "GEN-031",
+      "track": "genie_logiciel",
+      "topic": "Qualité logicielle",
+      "prompt": "Une dette technique désigne principalement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Un coût futur induit par des choix techniques rapides ou sous-optimaux",
+        "B": "Une dette financière du client",
+        "C": "Une panne matérielle",
+        "D": "Un défaut de licence uniquement"
+      },
+      "answer": "A",
+      "explanation": "Les compromis techniques peuvent accélérer à court terme mais augmenter les coûts de maintenance et d'évolution."
+    },
+    {
+      "id": "SYS-027",
+      "track": "systemes",
+      "topic": "Systèmes d'exploitation",
+      "prompt": "Un changement de contexte entre processus implique généralement :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La sauvegarde et la restauration d'un état d'exécution",
+        "B": "La recompilation du noyau",
+        "C": "La réinitialisation du disque",
+        "D": "La suppression de la mémoire virtuelle"
+      },
+      "answer": "A",
+      "explanation": "Le système sauvegarde l'état CPU nécessaire puis restaure celui du processus sélectionné."
+    },
+    {
+      "id": "SYS-028",
+      "track": "systemes",
+      "topic": "Mémoire virtuelle",
+      "prompt": "Un défaut de page survient lorsque :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une instruction est syntaxiquement incorrecte",
+        "B": "La page référencée n'est pas actuellement présente en mémoire physique ou ne peut être accédée selon les droits",
+        "C": "Le cache CPU est plein",
+        "D": "Le disque est fragmenté"
+      },
+      "answer": "B",
+      "explanation": "Le gestionnaire de mémoire doit traiter la référence, par exemple charger la page ou signaler une violation d'accès."
+    },
+    {
+      "id": "SYS-029",
+      "track": "systemes",
+      "topic": "Synchronisation",
+      "prompt": "Une section critique est une portion de code qui :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Accède à une ressource partagée nécessitant une exclusion mutuelle",
+        "B": "Ne contient aucune instruction",
+        "C": "S'exécute toujours en mode utilisateur",
+        "D": "Est exécutée une seule fois au démarrage"
+      },
+      "answer": "A",
+      "explanation": "L'accès concurrent à l'état partagé doit être coordonné pour éviter les conditions de course."
+    },
+    {
+      "id": "SYS-030",
+      "track": "systemes",
+      "topic": "Ordonnancement",
+      "prompt": "Un ordonnanceur préemptif peut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Interrompre un processus en cours pour en exécuter un autre",
+        "B": "Exécuter tous les processus simultanément sur un seul cœur",
+        "C": "Supprimer les interruptions matérielles",
+        "D": "Garantir l'absence de famine sans autre mécanisme"
+      },
+      "answer": "A",
+      "explanation": "La préemption autorise le retrait du processeur à un processus, par exemple à l'expiration de son quantum."
+    },
+    {
+      "id": "SYS-031",
+      "track": "systemes",
+      "topic": "Systèmes distribués",
+      "prompt": "La propriété de cohérence séquentielle exige que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les opérations semblent exécutées dans un ordre séquentiel respectant l'ordre de chaque processus",
+        "B": "Toutes les écritures soient instantanées partout",
+        "C": "Chaque nœud ait une horloge parfaitement synchronisée",
+        "D": "Les lectures soient toujours locales"
+      },
+      "answer": "A",
+      "explanation": "La cohérence séquentielle impose un ordre total compatible avec l'ordre programme de chaque processus."
+    },
+    {
+      "id": "BIO-026",
+      "track": "biologie",
+      "topic": "Génétique moléculaire",
+      "prompt": "Lors de l'épissage alternatif, une même unité de transcription peut produire :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Plusieurs isoformes d'ARNm",
+        "B": "Uniquement de l'ADN mitochondrial",
+        "C": "Des protéines sans traduction",
+        "D": "Des ribosomes complets"
+      },
+      "answer": "A",
+      "explanation": "La combinaison variable des exons permet de générer plusieurs transcrits à partir d'un même gène."
+    },
+    {
+      "id": "BIO-027",
+      "track": "biologie",
+      "topic": "Immunologie",
+      "prompt": "Les lymphocytes B différenciés en plasmocytes ont pour fonction principale de :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Produire des anticorps",
+        "B": "Phagocyter les bactéries comme les neutrophiles",
+        "C": "Présenter exclusivement les antigènes aux neurones",
+        "D": "Synthétiser l'hémoglobine"
+      },
+      "answer": "A",
+      "explanation": "Les plasmocytes sécrètent des immunoglobulines spécifiques de l'antigène reconnu."
+    },
+    {
+      "id": "BIO-028",
+      "track": "biologie",
+      "topic": "Écologie",
+      "prompt": "La capacité de charge d'un milieu correspond :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "À l'effectif maximal soutenable durablement dans les conditions considérées",
+        "B": "Au nombre de mutations par génération",
+        "C": "À la vitesse maximale d'un prédateur",
+        "D": "À la biomasse d'un individu"
+      },
+      "answer": "A",
+      "explanation": "La capacité de charge dépend des ressources et des contraintes environnementales du milieu."
+    },
+    {
+      "id": "BIO-029",
+      "track": "biologie",
+      "topic": "Biologie cellulaire",
+      "prompt": "La pompe Na⁺/K⁺-ATPase transporte, par cycle classique :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "3 Na⁺ vers l'extérieur et 2 K⁺ vers l'intérieur",
+        "B": "2 Na⁺ vers l'extérieur et 3 K⁺ vers l'intérieur",
+        "C": "3 Na⁺ et 3 K⁺ dans le même sens",
+        "D": "1 Na⁺ contre 1 K⁺"
+      },
+      "answer": "A",
+      "explanation": "L'ATPase est électrogène : elle expulse trois ions sodium et fait entrer deux ions potassium par ATP hydrolysé."
+    },
+    {
+      "id": "BIO-030",
+      "track": "biologie",
+      "topic": "Évolution",
+      "prompt": "La dérive génétique a généralement un effet plus marqué dans :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Les petites populations",
+        "B": "Les populations infinies",
+        "C": "Les populations sans reproduction",
+        "D": "Les populations où toutes les mutations sont dirigées"
+      },
+      "answer": "A",
+      "explanation": "Les fluctuations aléatoires des fréquences alléliques sont plus fortes lorsque l'effectif efficace est faible."
+    },
+    {
+      "id": "CHI-024",
+      "track": "chimie",
+      "topic": "Thermodynamique chimique",
+      "prompt": "Pour une réaction spontanée à température et pression constantes, la variation d'énergie libre de Gibbs vérifie :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "ΔG<0",
+        "B": "ΔG>0",
+        "C": "ΔG=+∞",
+        "D": "ΔG dépend uniquement du catalyseur"
+      },
+      "answer": "A",
+      "explanation": "Une évolution spontanée dans le sens considéré correspond à une diminution de G ; à l'équilibre, ΔG=0."
+    },
+    {
+      "id": "CHI-025",
+      "track": "chimie",
+      "topic": "Électrochimie",
+      "prompt": "Dans une pile galvanique en fonctionnement spontané, l'oxydation se produit à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "L'anode",
+        "B": "La cathode",
+        "C": "Le pont salin uniquement",
+        "D": "L'électrolyte sans électrode"
+      },
+      "answer": "A",
+      "explanation": "L'anode est le siège de l'oxydation dans les piles comme dans les cellules électrolytiques."
+    },
+    {
+      "id": "CHI-026",
+      "track": "chimie",
+      "topic": "Cinétique chimique",
+      "prompt": "Un catalyseur accélère une réaction en :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Proposant un mécanisme de plus faible énergie d'activation",
+        "B": "Augmentant la constante d'équilibre",
+        "C": "Modifiant nécessairement ΔG°",
+        "D": "Déplaçant toujours l'équilibre vers les produits"
+      },
+      "answer": "A",
+      "explanation": "Le catalyseur fournit une voie réactionnelle alternative sans modifier la constante d'équilibre thermodynamique."
+    },
+    {
+      "id": "CHI-027",
+      "track": "chimie",
+      "topic": "Chimie organique",
+      "prompt": "L'addition électrophile d'un halogénure d'hydrogène sur un alcène asymétrique suit souvent :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La règle de Markovnikov en conditions ioniques usuelles",
+        "B": "La règle de conservation de la masse uniquement",
+        "C": "Une substitution nucléophile aromatique",
+        "D": "Une élimination E2 obligatoire"
+      },
+      "answer": "A",
+      "explanation": "Dans les conditions usuelles, le proton s'ajoute de façon à former le carbocation le plus stable, puis l'halogénure attaque."
+    },
+    {
+      "id": "CHI-028",
+      "track": "chimie",
+      "topic": "Spectroscopie",
+      "prompt": "En spectroscopie IR, une absorption correspond principalement à :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une transition entre niveaux vibrationnels",
+        "B": "Une transition nucléaire",
+        "C": "Une ionisation systématique",
+        "D": "Une émission de neutrons"
+      },
+      "answer": "A",
+      "explanation": "Le rayonnement infrarouge excite des modes vibrationnels dont le moment dipolaire varie."
+    },
+    {
+      "id": "PHY-024",
+      "track": "physique",
+      "topic": "Mécanique quantique",
+      "prompt": "Pour deux observables représentées par des opérateurs qui commutent, quelle propriété est possible ?",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Des états propres communs, sous conditions mathématiques appropriées",
+        "B": "Une incertitude infinie obligatoire",
+        "C": "Une mesure sans valeur propre",
+        "D": "Une violation de la conservation de l'énergie"
+      },
+      "answer": "A",
+      "explanation": "La commutation permet notamment une base d'états propres communs lorsque les opérateurs satisfont les hypothèses usuelles."
+    },
+    {
+      "id": "PHY-025",
+      "track": "physique",
+      "topic": "Ondes",
+      "prompt": "La puissance transportée par une onde électromagnétique est reliée au flux du :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Vecteur de Poynting",
+        "B": "Potentiel gravitationnel",
+        "C": "Moment cinétique orbital seul",
+        "D": "Gradient de température"
+      },
+      "answer": "A",
+      "explanation": "Le vecteur de Poynting S=E×H décrit la densité de flux d'énergie électromagnétique."
+    },
+    {
+      "id": "PHY-026",
+      "track": "physique",
+      "topic": "Thermodynamique",
+      "prompt": "Pour un système isolé, le second principe impose que l'entropie totale :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Ne diminue pas",
+        "B": "Diminue toujours",
+        "C": "Reste toujours nulle",
+        "D": "Soit indépendante de toute transformation"
+      },
+      "answer": "A",
+      "explanation": "L'entropie d'un système isolé augmente lors d'une transformation irréversible et reste constante dans le cas réversible idéal."
+    },
+    {
+      "id": "PHY-027",
+      "track": "physique",
+      "topic": "Électricité",
+      "prompt": "Dans un conducteur ohmique à température constante, la loi d'Ohm s'écrit :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "U=RI",
+        "B": "P=RI",
+        "C": "U=R/I",
+        "D": "I=UR"
+      },
+      "answer": "A",
+      "explanation": "La tension aux bornes est proportionnelle au courant, le coefficient de proportionnalité étant la résistance."
+    },
+    {
+      "id": "PHY-028",
+      "track": "physique",
+      "topic": "Optique",
+      "prompt": "La diffraction devient particulièrement notable lorsque la dimension de l'ouverture est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Du même ordre de grandeur que la longueur d'onde",
+        "B": "Très supérieure à la longueur d'onde dans tous les cas",
+        "C": "Nulle indépendamment de λ",
+        "D": "Égale à la vitesse de la lumière"
+      },
+      "answer": "A",
+      "explanation": "Les effets de diffraction sont marqués lorsque l'ouverture ou l'obstacle est comparable à la longueur d'onde."
+    },
+    {
+      "id": "MAT-024",
+      "track": "maths",
+      "topic": "Analyse",
+      "prompt": "Une suite réelle monotone et bornée est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Convergente",
+        "B": "Nécessairement périodique",
+        "C": "Nécessairement constante",
+        "D": "Divergente vers +∞"
+      },
+      "answer": "A",
+      "explanation": "Le théorème de convergence monotone garantit la convergence d'une suite réelle monotone et bornée."
+    },
+    {
+      "id": "MAT-025",
+      "track": "maths",
+      "topic": "Algèbre",
+      "prompt": "Le rang d'une matrice est égal :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "À la dimension de l'espace engendré par ses colonnes",
+        "B": "À sa trace",
+        "C": "Au produit de ses valeurs propres",
+        "D": "Au nombre de coefficients non nuls"
+      },
+      "answer": "A",
+      "explanation": "Le rang est la dimension de l'image de l'application linéaire associée, égale au nombre maximal de colonnes indépendantes."
+    },
+    {
+      "id": "MAT-026",
+      "track": "maths",
+      "topic": "Probabilités",
+      "prompt": "L'espérance conditionnelle E(X|Y) est une variable aléatoire :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Mesurable par rapport à l'information portée par Y",
+        "B": "Toujours égale à E(X) point par point",
+        "C": "Toujours indépendante de Y",
+        "D": "Nécessairement entière"
+      },
+      "answer": "A",
+      "explanation": "L'espérance conditionnelle est une fonction mesurable de Y et représente la meilleure prédiction quadratique dans le cadre usuel."
+    },
+    {
+      "id": "MAT-027",
+      "track": "maths",
+      "topic": "Topologie",
+      "prompt": "Dans un espace métrique, toute suite convergente est :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "De Cauchy",
+        "B": "Non bornée",
+        "C": "Sans sous-suite",
+        "D": "Nécessairement strictement monotone"
+      },
+      "answer": "A",
+      "explanation": "La convergence implique que les termes deviennent arbitrairement proches les uns des autres, donc la propriété de Cauchy."
+    },
+    {
+      "id": "MAT-028",
+      "track": "maths",
+      "topic": "Algèbre linéaire",
+      "prompt": "Une matrice réelle symétrique est diagonalisable :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Dans une base orthonormée",
+        "B": "Uniquement si son déterminant vaut 1",
+        "C": "Seulement si elle est inversible",
+        "D": "Jamais si elle possède une valeur propre nulle"
+      },
+      "answer": "A",
+      "explanation": "Le théorème spectral garantit une diagonalisation orthogonale des matrices réelles symétriques."
+    },
+    {
+      "id": "ELE-024",
+      "track": "electronique",
+      "topic": "Électronique analogique",
+      "prompt": "Dans un amplificateur inverseur idéal, le gain en tension en boucle fermée vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "−Rf/Rin",
+        "B": "1+Rf/Rin",
+        "C": "Rin/Rf",
+        "D": "Rf+Rin"
+      },
+      "answer": "A",
+      "explanation": "Avec masse virtuelle au nœud inverseur, le rapport des résistances fixe le gain négatif."
+    },
+    {
+      "id": "ELE-025",
+      "track": "electronique",
+      "topic": "Électronique numérique",
+      "prompt": "Un compteur synchrone se distingue d'un compteur asynchrone car :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Toutes les bascules reçoivent le même signal d'horloge",
+        "B": "Chaque bascule est cadencée par la sortie de la précédente",
+        "C": "Il ne possède aucune bascule",
+        "D": "Il fonctionne sans signal d'horloge"
+      },
+      "answer": "A",
+      "explanation": "Dans un compteur synchrone, les bascules partagent l'horloge, ce qui réduit l'accumulation des délais de propagation."
+    },
+    {
+      "id": "ELE-026",
+      "track": "electronique",
+      "topic": "Électronique de puissance",
+      "prompt": "Un redresseur monophasé en pont idéal à diodes fournit en sortie :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "Une tension de polarité constante à partir d'une entrée alternative",
+        "B": "Une tension alternative de même signe instantané",
+        "C": "Une fréquence toujours nulle",
+        "D": "Une tension parfaitement continue sans filtrage"
+      },
+      "answer": "A",
+      "explanation": "Le pont de Graetz retourne les alternances négatives ; la sortie est redressée mais reste ondulée sans filtrage."
+    },
+    {
+      "id": "ELE-027",
+      "track": "electronique",
+      "topic": "Signaux",
+      "prompt": "Pour un signal sinusoïdal de fréquence f, sa période T vaut :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "1/f",
+        "B": "f²",
+        "C": "2πf",
+        "D": "f/2"
+      },
+      "answer": "A",
+      "explanation": "La période et la fréquence sont inverses : T=1/f."
+    },
+    {
+      "id": "ELE-028",
+      "track": "electronique",
+      "topic": "Composants",
+      "prompt": "En polarisation inverse, une diode idéale bloque le courant tant que :",
+      "difficulty": "Avancé",
+      "choices": {
+        "A": "La tension de claquage n'est pas atteinte",
+        "B": "La température est positive",
+        "C": "La fréquence est nulle",
+        "D": "La résistance externe est infinie"
+      },
+      "answer": "A",
+      "explanation": "Le modèle idéal bloque en inverse ; le claquage réel survient lorsque la tension inverse dépasse sa valeur limite."
     }
   ],
-  "question_count": 273
+  "question_count": 328
 }
