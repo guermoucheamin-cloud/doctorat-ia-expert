@@ -6,7 +6,7 @@
     "ar",
     "en"
   ],
-  "question_count": 150,
+  "question_count": 300,
   "questions": [
     {
       "id": "LFR-001",
@@ -2406,6 +2406,2406 @@
       },
       "answer": "A",
       "explanation": "يقوم التحويل بتغيير البنية أو الفئة النحوية دون تغيير جوهر المعنى.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-001",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "Quel principe caractérise l’arbitraire du signe linguistique ?",
+      "choices": {
+        "A": "Le lien est naturellement imposé par l’objet",
+        "B": "Le lien entre signifiant et signifié est conventionnel",
+        "C": "Chaque signifiant décrit physiquement son référent",
+        "D": "Le lien dépend uniquement de la morphologie"
+      },
+      "answer": "B",
+      "explanation": "L’association entre forme et concept repose sur une convention partagée, non sur une ressemblance naturelle.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-EXP-002",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "La compétence linguistique, chez Chomsky, renvoie principalement :",
+      "choices": {
+        "A": "À la connaissance intériorisée des règles d’une langue",
+        "B": "À la performance observable dans chaque situation",
+        "C": "À la mémoire des textes littéraires",
+        "D": "À la capacité de traduire sans erreur"
+      },
+      "answer": "A",
+      "explanation": "La compétence désigne le savoir linguistique implicite, distingué de la performance effective.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-003",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "La double articulation du langage distingue :",
+      "choices": {
+        "A": "Les phrases longues et les phrases courtes",
+        "B": "La langue écrite et la langue parlée",
+        "C": "Les registres formels et informels",
+        "D": "Les unités significatives et les unités distinctives dépourvues de sens propre"
+      },
+      "answer": "D",
+      "explanation": "Les morphèmes portent du sens ; les phonèmes permettent de distinguer les formes sans porter seuls un sens.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-004",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "Un phonème se définit comme :",
+      "choices": {
+        "A": "Toute réalisation physique d’un son",
+        "B": "Une syllabe obligatoirement accentuée",
+        "C": "Une unité sonore distinctive dans une langue",
+        "D": "Une lettre de l’alphabet"
+      },
+      "answer": "C",
+      "explanation": "Le phonème est une unité abstraite dont la substitution peut entraîner une différence de sens.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-005",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "L’assimilation phonologique correspond à :",
+      "choices": {
+        "A": "La suppression systématique des voyelles",
+        "B": "L’influence d’un son sur un son voisin",
+        "C": "La création d’un mot composé",
+        "D": "La répétition d’une syllabe entière"
+      },
+      "answer": "B",
+      "explanation": "Un segment adopte tout ou partie des traits d’un segment adjacent.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-EXP-006",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "Un morphème est :",
+      "choices": {
+        "A": "La plus petite unité porteuse de sens ou de fonction grammaticale",
+        "B": "Une phrase minimale",
+        "C": "Un son sans fonction distinctive",
+        "D": "Un paragraphe autonome"
+      },
+      "answer": "A",
+      "explanation": "Le morphème constitue une unité minimale significative, lexicale ou grammaticale.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-007",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "La flexion se distingue de la dérivation parce qu’elle :",
+      "choices": {
+        "A": "Crée toujours une nouvelle entrée lexicale",
+        "B": "Change obligatoirement la catégorie grammaticale",
+        "C": "Supprime la base du mot",
+        "D": "Exprime notamment des catégories grammaticales sans créer nécessairement un nouveau lexème"
+      },
+      "answer": "D",
+      "explanation": "La flexion marque par exemple le nombre, le genre, la personne ou le temps.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-008",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Dans une phrase, le sujet grammatical est identifié notamment par :",
+      "choices": {
+        "A": "Sa position toujours finale",
+        "B": "Son caractère nécessairement animé",
+        "C": "Ses relations syntaxiques avec le verbe, dont l’accord dans de nombreuses constructions",
+        "D": "Sa fonction de complément du nom"
+      },
+      "answer": "C",
+      "explanation": "Le sujet est une fonction syntaxique ; sa position et son rôle sémantique peuvent varier.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-009",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Une proposition complétive occupe généralement :",
+      "choices": {
+        "A": "La fonction exclusive d’épithète",
+        "B": "Une fonction de complément sélectionné par un verbe, un nom ou un adjectif",
+        "C": "Toujours la fonction de sujet",
+        "D": "Une fonction phonologique"
+      },
+      "answer": "B",
+      "explanation": "La complétive est une subordonnée intégrée à la structure d’une autre unité.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-EXP-010",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "La polysémie désigne :",
+      "choices": {
+        "A": "La coexistence de plusieurs sens liés pour une même unité lexicale",
+        "B": "La présence de plusieurs mots de forme identique sans lien",
+        "C": "L’absence de sens d’un mot",
+        "D": "La variation de prononciation d’un phonème"
+      },
+      "answer": "A",
+      "explanation": "Les sens polysémiques sont distincts mais reliés historiquement ou conceptuellement.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-011",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "Une présupposition est une information qui :",
+      "choices": {
+        "A": "Est toujours explicitement affirmée",
+        "B": "N’apparaît que dans les questions totales",
+        "C": "Dépend uniquement de l’intonation",
+        "D": "Est tenue pour acquise par l’énoncé et tend à persister sous la négation"
+      },
+      "answer": "D",
+      "explanation": "La présupposition constitue un arrière-plan interprétatif généralement maintenu dans plusieurs transformations.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-012",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "La deixis concerne les expressions dont l’interprétation dépend :",
+      "choices": {
+        "A": "Uniquement du dictionnaire",
+        "B": "De la rime et du rythme",
+        "C": "De la situation d’énonciation",
+        "D": "De la structure syllabique"
+      },
+      "answer": "C",
+      "explanation": "Les déictiques comme je, ici et maintenant renvoient au contexte d’énonciation.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-013",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "Une implicature conversationnelle est :",
+      "choices": {
+        "A": "Une erreur de prononciation",
+        "B": "Un sens inféré à partir de l’énoncé et du contexte, au-delà du contenu littéral",
+        "C": "Une règle d’accord obligatoire",
+        "D": "Une définition lexicographique"
+      },
+      "answer": "B",
+      "explanation": "L’interlocuteur infère un contenu en s’appuyant notamment sur le contexte et les attentes conversationnelles.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-EXP-014",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "La variation diatopique renvoie à des différences liées :",
+      "choices": {
+        "A": "À l’espace géographique",
+        "B": "À la situation de communication",
+        "C": "À l’âge uniquement",
+        "D": "Au degré de formalité uniquement"
+      },
+      "answer": "A",
+      "explanation": "La variation diatopique distingue les usages selon les régions ou territoires.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-015",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "L’alternance codique désigne :",
+      "choices": {
+        "A": "La traduction écrite d’un roman",
+        "B": "La disparition d’un dialecte",
+        "C": "La création d’un alphabet",
+        "D": "Le passage d’une langue ou variété à une autre dans une interaction"
+      },
+      "answer": "D",
+      "explanation": "Les locuteurs alternent des codes selon les interlocuteurs, les thèmes ou les fonctions discursives.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-016",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "L’évaluation formative vise principalement à :",
+      "choices": {
+        "A": "Classer définitivement les candidats",
+        "B": "Certifier uniquement en fin de cursus",
+        "C": "Réguler les apprentissages en fournissant des informations pendant la formation",
+        "D": "Remplacer les objectifs pédagogiques"
+      },
+      "answer": "C",
+      "explanation": "Elle permet d’identifier les acquis et difficultés afin d’ajuster l’enseignement et l’apprentissage.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-017",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "La compétence pragmatique dans le CECRL concerne notamment :",
+      "choices": {
+        "A": "La seule maîtrise de l’orthographe",
+        "B": "L’organisation et l’usage fonctionnel des messages en contexte",
+        "C": "La mémorisation des listes de mots",
+        "D": "La transcription phonétique exclusive"
+      },
+      "answer": "B",
+      "explanation": "Elle couvre les compétences discursives, fonctionnelles et de conception des interactions.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-EXP-018",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "L’interdiscours renvoie :",
+      "choices": {
+        "A": "À la présence et à la circulation d’autres discours dans un discours donné",
+        "B": "À l’absence de contexte historique",
+        "C": "À la structure interne d’un phonème",
+        "D": "À la ponctuation d’une phrase"
+      },
+      "answer": "A",
+      "explanation": "Un discours se construit en relation avec des discours antérieurs ou contemporains.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-019",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La domestication en traduction consiste à :",
+      "choices": {
+        "A": "Conserver systématiquement toutes les étrangetés formelles",
+        "B": "Traduire chaque mot isolément",
+        "C": "Supprimer les références culturelles sans compensation",
+        "D": "Rendre le texte plus conforme aux normes et attentes de la culture d’accueil"
+      },
+      "answer": "D",
+      "explanation": "La domestication réduit certains marqueurs d’altérité pour faciliter l’intégration dans la culture cible.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-EXP-020",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La localisation d’un contenu implique généralement :",
+      "choices": {
+        "A": "La seule correction typographique",
+        "B": "La transcription phonétique du texte",
+        "C": "L’adaptation linguistique et culturelle à un marché ou public cible",
+        "D": "La conservation obligatoire des unités monétaires d’origine"
+      },
+      "answer": "C",
+      "explanation": "La localisation peut adapter formats, références, unités, interfaces et conventions culturelles.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-001",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "What does the arbitrariness of the linguistic sign mean?",
+      "choices": {
+        "A": "The form naturally resembles its referent",
+        "B": "The link between form and meaning is conventional",
+        "C": "Every word physically describes its object",
+        "D": "Meaning is determined only by morphology"
+      },
+      "answer": "B",
+      "explanation": "The association between a signifier and a concept is based on social convention rather than natural resemblance.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-EXP-002",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "In Chomsky’s framework, linguistic competence mainly refers to:",
+      "choices": {
+        "A": "A speaker’s internalized knowledge of language rules",
+        "B": "The observable use of language in every situation",
+        "C": "The memorization of literary texts",
+        "D": "The ability to translate without errors"
+      },
+      "answer": "A",
+      "explanation": "Competence is implicit linguistic knowledge, distinguished from actual performance.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-003",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "The duality of patterning distinguishes between:",
+      "choices": {
+        "A": "Long and short sentences",
+        "B": "Written and spoken language",
+        "C": "Formal and informal registers",
+        "D": "Meaningful units and distinctive units without meaning of their own"
+      },
+      "answer": "D",
+      "explanation": "Morphemes carry meaning, while phonemes distinguish forms without independently carrying meaning.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-004",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "A phoneme is best defined as:",
+      "choices": {
+        "A": "Any physical sound realization",
+        "B": "A necessarily stressed syllable",
+        "C": "A sound unit that distinguishes meaning in a language",
+        "D": "A letter of the alphabet"
+      },
+      "answer": "C",
+      "explanation": "A phoneme is an abstract unit whose substitution may produce a difference in meaning.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-005",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "Phonological assimilation occurs when:",
+      "choices": {
+        "A": "Vowels are systematically deleted",
+        "B": "One sound influences a neighbouring sound",
+        "C": "A compound word is created",
+        "D": "An entire syllable is repeated"
+      },
+      "answer": "B",
+      "explanation": "A segment adopts some or all features of an adjacent segment.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-EXP-006",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "A morpheme is:",
+      "choices": {
+        "A": "The smallest unit carrying lexical or grammatical meaning",
+        "B": "A minimal sentence",
+        "C": "A sound with no distinctive function",
+        "D": "An independent paragraph"
+      },
+      "answer": "A",
+      "explanation": "A morpheme is a minimal meaningful unit, either lexical or grammatical.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-007",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "Inflection differs from derivation because it:",
+      "choices": {
+        "A": "Always creates a new dictionary entry",
+        "B": "Must change the word class",
+        "C": "Removes the word base",
+        "D": "Marks grammatical categories without necessarily creating a new lexeme"
+      },
+      "answer": "D",
+      "explanation": "Inflection can mark number, gender, person or tense.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-008",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "A grammatical subject is identified in part through:",
+      "choices": {
+        "A": "Its invariably final position",
+        "B": "Its necessarily animate meaning",
+        "C": "Its syntactic relations with the verb, including agreement in many constructions",
+        "D": "Its role as a noun modifier"
+      },
+      "answer": "C",
+      "explanation": "Subject is a syntactic function; position and semantic role may vary.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-009",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "A complement clause typically functions as:",
+      "choices": {
+        "A": "An exclusively attributive modifier",
+        "B": "A complement selected by a verb, noun or adjective",
+        "C": "Always the subject",
+        "D": "A phonological unit"
+      },
+      "answer": "B",
+      "explanation": "A complement clause is embedded in the structure of another linguistic unit.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-EXP-010",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "Polysemy refers to:",
+      "choices": {
+        "A": "Several related senses associated with one lexical form",
+        "B": "Several identical forms with no semantic relation",
+        "C": "The absence of meaning in a word",
+        "D": "A phoneme’s pronunciation variants"
+      },
+      "answer": "A",
+      "explanation": "Polysemous senses are distinct but historically or conceptually related.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-011",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "A presupposition is information that:",
+      "choices": {
+        "A": "Is always explicitly asserted",
+        "B": "Occurs only in yes/no questions",
+        "C": "Depends only on intonation",
+        "D": "Is taken for granted by an utterance and often survives under negation"
+      },
+      "answer": "D",
+      "explanation": "A presupposition provides background information that tends to remain stable across certain sentence changes.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-012",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "Deixis concerns expressions whose interpretation depends on:",
+      "choices": {
+        "A": "The dictionary alone",
+        "B": "Rhyme and rhythm",
+        "C": "The speech situation",
+        "D": "Syllable structure"
+      },
+      "answer": "C",
+      "explanation": "Deictic expressions such as I, here and now refer to the context of utterance.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-013",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "A conversational implicature is:",
+      "choices": {
+        "A": "A pronunciation error",
+        "B": "Meaning inferred from an utterance and context beyond its literal content",
+        "C": "A compulsory agreement rule",
+        "D": "A dictionary definition"
+      },
+      "answer": "B",
+      "explanation": "Listeners infer additional meaning using context and conversational expectations.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-EXP-014",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "DiATopic variation refers to differences associated with:",
+      "choices": {
+        "A": "Geographical area",
+        "B": "The communicative situation",
+        "C": "Age alone",
+        "D": "Formality alone"
+      },
+      "answer": "A",
+      "explanation": "DiATopic variation concerns language use across regions or territories.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-015",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Code-switching refers to:",
+      "choices": {
+        "A": "The written translation of a novel",
+        "B": "The disappearance of a dialect",
+        "C": "The creation of an alphabet",
+        "D": "Shifting between languages or varieties within an interaction"
+      },
+      "answer": "D",
+      "explanation": "Speakers alternate codes according to interlocutors, topics or discourse functions.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-016",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "The main purpose of formative assessment is to:",
+      "choices": {
+        "A": "Rank candidates permanently",
+        "B": "Certify learners only at the end",
+        "C": "Support learning regulation by providing feedback during instruction",
+        "D": "Replace learning objectives"
+      },
+      "answer": "C",
+      "explanation": "It identifies progress and difficulties so teaching and learning can be adjusted.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-017",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "Pragmatic competence in the CEFR mainly concerns:",
+      "choices": {
+        "A": "Spelling alone",
+        "B": "The organization and functional use of messages in context",
+        "C": "Memorizing word lists",
+        "D": "Phonetic transcription only"
+      },
+      "answer": "B",
+      "explanation": "It includes discourse, functional and interactional abilities.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-EXP-018",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Interdiscourse refers to:",
+      "choices": {
+        "A": "The presence and circulation of other discourses within a given discourse",
+        "B": "The absence of historical context",
+        "C": "The internal structure of a phoneme",
+        "D": "Sentence punctuation"
+      },
+      "answer": "A",
+      "explanation": "A discourse is shaped in relation to earlier or contemporary discourses.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-019",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "In translation, domestication consists of:",
+      "choices": {
+        "A": "Preserving every formal foreign feature",
+        "B": "Translating each word in isolation",
+        "C": "Removing cultural references without compensation",
+        "D": "Making a text more consistent with the expectations of the target culture"
+      },
+      "answer": "D",
+      "explanation": "Domestication reduces some markers of foreignness to make a text more familiar to target readers.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-EXP-020",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "Content localization generally involves:",
+      "choices": {
+        "A": "Typographical correction only",
+        "B": "Phonetic transcription of the text",
+        "C": "Linguistic and cultural adaptation for a target market or audience",
+        "D": "Keeping all original currency units"
+      },
+      "answer": "C",
+      "explanation": "Localization may adapt formats, references, units, interfaces and cultural conventions.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-001",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "ما المقصود باعتباطية العلامة اللسانية؟",
+      "choices": {
+        "A": "أن اللفظ يشبه مرجعه طبيعياً",
+        "B": "أن العلاقة بين الدال والمدلول اصطلاحية",
+        "C": "أن كل كلمة تصف الشيء مادياً",
+        "D": "أن المعنى تحدده البنية الصرفية وحدها"
+      },
+      "answer": "B",
+      "explanation": "تقوم العلاقة بين الدال والمفهوم على اصطلاح اجتماعي، لا على تشابه طبيعي.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-EXP-002",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "تشير الكفاية اللغوية عند تشومسكي أساساً إلى:",
+      "choices": {
+        "A": "المعرفة الضمنية التي يمتلكها المتكلم بقواعد اللغة",
+        "B": "الاستعمال الفعلي للغة في كل موقف",
+        "C": "حفظ النصوص الأدبية",
+        "D": "القدرة على الترجمة دون أخطاء"
+      },
+      "answer": "A",
+      "explanation": "الكفاية معرفة لغوية داخلية، وتميز عن الأداء الفعلي في مواقف الاستعمال.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-003",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "يميز مفهوم الازدواجية البنيوية للغة بين:",
+      "choices": {
+        "A": "الجمل الطويلة والقصيرة",
+        "B": "اللغة المكتوبة والمنطوقة",
+        "C": "الأساليب الرسمية وغير الرسمية",
+        "D": "وحدات ذات معنى ووحدات تمييزية لا تحمل معنى مستقلاً"
+      },
+      "answer": "D",
+      "explanation": "تحمل المورفيمات معنى، بينما تميز الفونيمات بين الصيغ دون أن تحمل معنى مستقلاً.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-004",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "يُعرّف الفونيم بأنه:",
+      "choices": {
+        "A": "كل تحقق صوتي مادي",
+        "B": "مقطع منبور بالضرورة",
+        "C": "وحدة صوتية قادرة على التمييز بين المعاني في لغة معينة",
+        "D": "حرف من حروف الكتابة"
+      },
+      "answer": "C",
+      "explanation": "الفونيم وحدة مجردة يمكن أن يؤدي استبدالها إلى اختلاف في المعنى.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-005",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "يقصد بالمماثلة الصوتية أن:",
+      "choices": {
+        "A": "تحذف الحركات دائماً",
+        "B": "يؤثر صوت في صوت مجاور له",
+        "C": "تتكون كلمة مركبة",
+        "D": "يتكرر مقطع كامل"
+      },
+      "answer": "B",
+      "explanation": "يكتسب صوت بعض خصائص صوت مجاور في السياق الكلامي.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-EXP-006",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "المورفيم هو:",
+      "choices": {
+        "A": "أصغر وحدة تحمل معنى معجمياً أو وظيفة نحوية",
+        "B": "جملة صغرى",
+        "C": "صوت لا وظيفة تمييزية له",
+        "D": "فقرة مستقلة"
+      },
+      "answer": "A",
+      "explanation": "المورفيم وحدة دالة دنيا، وقد تكون معجمية أو نحوية.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-007",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "يختلف التصريف عن الاشتقاق لأنه:",
+      "choices": {
+        "A": "ينشئ دائماً مدخلاً معجمياً جديداً",
+        "B": "يغير الصنف النحوي حتماً",
+        "C": "يحذف أصل الكلمة",
+        "D": "يعبر عن فئات نحوية دون أن ينشئ بالضرورة مفردة معجمية جديدة"
+      },
+      "answer": "D",
+      "explanation": "يحدد التصريف مثلاً العدد والجنس والشخص والزمن.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-008",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "يُحدد الفاعل النحوي جزئياً من خلال:",
+      "choices": {
+        "A": "وقوعه في نهاية الجملة دائماً",
+        "B": "كونه عاقلاً بالضرورة",
+        "C": "علاقته التركيبية بالفعل ومنها المطابقة في كثير من التراكيب",
+        "D": "عمله مضافاً إليه"
+      },
+      "answer": "C",
+      "explanation": "الفاعل وظيفة نحوية، ولا يتحدد دائماً بموقع ثابت أو بدور دلالي واحد.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-009",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "تؤدي الجملة المتممة غالباً وظيفة:",
+      "choices": {
+        "A": "نعت حصري",
+        "B": "متمم يطلبه فعل أو اسم أو صفة",
+        "C": "فاعل دائماً",
+        "D": "وحدة صوتية"
+      },
+      "answer": "B",
+      "explanation": "تندمج الجملة المتممة في بنية وحدة لغوية أخرى لتؤدي وظيفة تركيبية.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-EXP-010",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "يشير تعدد المعنى إلى:",
+      "choices": {
+        "A": "ارتباط عدة معانٍ متقاربة بصيغة معجمية واحدة",
+        "B": "وجود ألفاظ متطابقة شكلاً لا علاقة بينها",
+        "C": "انعدام معنى الكلمة",
+        "D": "اختلاف نطق الفونيم"
+      },
+      "answer": "A",
+      "explanation": "تكون المعاني متعددة ومتميزة لكنها مترابطة تاريخياً أو مفهومياً.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-011",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "الافتراض المسبق هو معلومة:",
+      "choices": {
+        "A": "يصرح بها القول دائماً",
+        "B": "لا تظهر إلا في أسئلة نعم أو لا",
+        "C": "تتوقف على التنغيم وحده",
+        "D": "يُسلّم بها ضمنياً في القول وغالباً ما تبقى عند نفيه"
+      },
+      "answer": "D",
+      "explanation": "يوفر الافتراض المسبق خلفية تفسيرية تستمر غالباً رغم بعض التحويلات النحوية.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-012",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "تتعلق الإشاريات بتعبيرات يتوقف تفسيرها على:",
+      "choices": {
+        "A": "المعجم وحده",
+        "B": "القافية والإيقاع",
+        "C": "مقام التلفظ وسياقه",
+        "D": "بنية المقطع الصوتي"
+      },
+      "answer": "C",
+      "explanation": "تحيل ألفاظ مثل أنا وهنا والآن إلى عناصر في سياق التلفظ.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-013",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "الاستلزام الحواري هو:",
+      "choices": {
+        "A": "خطأ في النطق",
+        "B": "معنى يستنتج من القول والسياق ويتجاوز مضمونه الحرفي",
+        "C": "قاعدة مطابقة إلزامية",
+        "D": "تعريف معجمي"
+      },
+      "answer": "B",
+      "explanation": "يستنتج المخاطب معنى إضافياً اعتماداً على السياق وتوقعات التخاطب.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-EXP-014",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يشير التنوع اللهجي المكاني إلى اختلافات مرتبطة بـ:",
+      "choices": {
+        "A": "المجال الجغرافي",
+        "B": "مقام التواصل",
+        "C": "العمر وحده",
+        "D": "درجة الرسمية وحدها"
+      },
+      "answer": "A",
+      "explanation": "يتعلق التنوع المكاني باختلاف الاستعمالات اللغوية بين المناطق والأقاليم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-015",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يقصد بالتناوب اللغوي:",
+      "choices": {
+        "A": "ترجمة رواية مكتوبة",
+        "B": "اختفاء لهجة",
+        "C": "ابتكار أبجدية",
+        "D": "الانتقال بين لغتين أو مستويين لغويين أثناء التفاعل"
+      },
+      "answer": "D",
+      "explanation": "يتناوب المتكلمون بين الشفرات بحسب المخاطبين والموضوع ووظيفة الخطاب.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-016",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "يهدف التقويم التكويني أساساً إلى:",
+      "choices": {
+        "A": "ترتيب المترشحين نهائياً",
+        "B": "منح شهادة في نهاية التكوين فقط",
+        "C": "تنظيم التعلم وتعديله عبر التغذية الراجعة أثناء التدريس",
+        "D": "إلغاء الأهداف التعليمية"
+      },
+      "answer": "C",
+      "explanation": "يكشف التقدم والصعوبات بما يسمح بتكييف التعليم والتعلم.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-017",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "ترتبط الكفاية التداولية في الإطار الأوروبي المرجعي بـ:",
+      "choices": {
+        "A": "الإملاء وحده",
+        "B": "تنظيم الرسائل واستعمالها وظيفياً في السياق",
+        "C": "حفظ قوائم المفردات",
+        "D": "النسخ الصوتي فقط"
+      },
+      "answer": "B",
+      "explanation": "تشمل الكفاية التداولية تنظيم الخطاب والوظائف التواصلية والتفاعل.",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-EXP-018",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يشير مفهوم التداخل الخطابي إلى:",
+      "choices": {
+        "A": "حضور خطابات أخرى وتداولها داخل خطاب معين",
+        "B": "غياب السياق التاريخي",
+        "C": "البنية الداخلية للفونيم",
+        "D": "ترقيم الجملة"
+      },
+      "answer": "A",
+      "explanation": "يتشكل الخطاب في علاقته بخطابات سابقة أو معاصرة له.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-019",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "يقصد بالتوطين الثقافي في الترجمة:",
+      "choices": {
+        "A": "الحفاظ على كل مظاهر الغرابة الشكلية",
+        "B": "ترجمة كل كلمة منفردة",
+        "C": "حذف الإحالات الثقافية دون تعويض",
+        "D": "تكييف النص مع أعراف الثقافة المستقبلة وتوقعاتها"
+      },
+      "answer": "D",
+      "explanation": "يقلل التوطين بعض مظاهر الغرابة ليجعل النص أكثر ألفة لدى القارئ المستهدف.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-EXP-020",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "يتضمن توطين المحتوى عادة:",
+      "choices": {
+        "A": "تصحيحاً طباعياً فقط",
+        "B": "نسخاً صوتياً للنص",
+        "C": "تكييفاً لغوياً وثقافياً مع السوق أو الجمهور المستهدف",
+        "D": "الإبقاء الإجباري على وحدات العملة الأصلية"
+      },
+      "answer": "C",
+      "explanation": "قد يشمل التوطين تنسيق الأرقام والوحدات والمراجع والواجهات والأعراف الثقافية.",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-001",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "La distinction langue/parole chez Saussure oppose :",
+      "choices": {
+        "A": "Le sens propre et le sens figuré",
+        "B": "La phonétique et la phonologie",
+        "C": "Le système social partagé et les réalisations individuelles",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "La syntaxe et la morphologie",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-FIN-002",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "La grammaticalisation désigne :",
+      "choices": {
+        "A": "La correction d’une faute d’orthographe",
+        "B": "Le développement d’un élément lexical vers une fonction grammaticale",
+        "C": "La création d’un alphabet",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "La traduction d’une règle",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-003",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Linguistique générale",
+      "prompt": "Un corpus linguistique est :",
+      "choices": {
+        "A": "Un ensemble de données langagières constitué pour l’analyse",
+        "B": "Un dictionnaire de synonymes uniquement",
+        "C": "Une liste de règles prescriptives",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Un alphabet phonétique",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-004",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "L’opposition entre voyelles orales et nasales en français repose sur :",
+      "choices": {
+        "A": "La durée uniquement",
+        "B": "Le lieu d’articulation des consonnes",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "La présence ou l’absence de nasalisation"
+      },
+      "answer": "D",
+      "explanation": "La position de l’accent lexical",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-005",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "L’accentuation lexicale en français est généralement caractérisée par :",
+      "choices": {
+        "A": "Un accent fixe sur la première syllabe de chaque mot",
+        "B": "L’absence totale de phénomènes accentuels",
+        "C": "Un accent de groupe souvent porté par la dernière syllabe du groupe",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Un accent obligatoire sur chaque voyelle",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-006",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Phonologie",
+      "prompt": "La transcription phonétique se distingue de l’orthographe car elle :",
+      "choices": {
+        "A": "Reproduit toujours les lettres écrites",
+        "B": "Représente les sons prononcés au moyen de symboles conventionnels",
+        "C": "Ignore les variations de prononciation",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Décrit uniquement le sens des mots",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-FIN-007",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "Un allomorphe est :",
+      "choices": {
+        "A": "Une variante de réalisation d’un même morphème",
+        "B": "Un mot de sens opposé",
+        "C": "Un type de phrase complexe",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Une unité prosodique",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-008",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "La composition lexicale consiste à :",
+      "choices": {
+        "A": "Ajouter uniquement une désinence verbale",
+        "B": "Supprimer les affixes d’un mot",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Former une unité lexicale à partir de plusieurs bases"
+      },
+      "answer": "D",
+      "explanation": "Transformer un phonème en syllabe",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-009",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Morphologie",
+      "prompt": "La productivité morphologique mesure :",
+      "choices": {
+        "A": "La fréquence d’un phonème dans un texte",
+        "B": "La longueur moyenne des phrases",
+        "C": "La capacité d’un procédé à former de nouveaux mots",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Le nombre de langues d’un locuteur",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-010",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "La valence verbale correspond :",
+      "choices": {
+        "A": "Au temps grammatical du verbe",
+        "B": "Au nombre et au type d’actants qu’un verbe peut sélectionner",
+        "C": "À la longueur du groupe verbal",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "À la place de l’adverbe",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-011",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "Une phrase clivée sert notamment à :",
+      "choices": {
+        "A": "Mettre un constituant en relief",
+        "B": "Supprimer le sujet grammatical",
+        "C": "Former un temps composé",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Marquer uniquement le pluriel",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-FIN-012",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Syntaxe",
+      "prompt": "L’ambiguïté syntaxique apparaît lorsque :",
+      "choices": {
+        "A": "Un mot possède plusieurs synonymes",
+        "B": "Un son varie selon le locuteur",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Une séquence admet plusieurs analyses structurelles"
+      },
+      "answer": "D",
+      "explanation": "Une phrase contient une métaphore",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-013",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "L’antonymie gradable concerne des termes qui :",
+      "choices": {
+        "A": "S’excluent sans aucun milieu possible",
+        "B": "Ont exactement la même forme",
+        "C": "Admettent des degrés intermédiaires",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Sont toujours homophones",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-014",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "La métonymie repose sur :",
+      "choices": {
+        "A": "Une ressemblance sonore",
+        "B": "Une relation de contiguïté entre le terme employé et le référent visé",
+        "C": "Une opposition grammaticale",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Une répétition de phonèmes",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-015",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sémantique",
+      "prompt": "Le rôle thématique d’agent désigne généralement :",
+      "choices": {
+        "A": "L’entité qui initie ou contrôle l’action",
+        "B": "L’entité qui subit nécessairement l’action",
+        "C": "Le lieu où se déroule l’action",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Le destinataire d’un message",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-016",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "La politesse linguistique étudie notamment :",
+      "choices": {
+        "A": "La formation des phonèmes",
+        "B": "La conjugaison des verbes irréguliers",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Les stratégies qui gèrent les relations interpersonnelles dans l’interaction"
+      },
+      "answer": "D",
+      "explanation": "La ponctuation des textes",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-FIN-017",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "Un acte perlocutoire concerne :",
+      "choices": {
+        "A": "La forme grammaticale de l’énoncé",
+        "B": "Le sens lexical isolé",
+        "C": "L’effet produit sur l’interlocuteur par un énoncé",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "La place du sujet",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-018",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Pragmatique",
+      "prompt": "La pertinence d’un énoncé dépend notamment :",
+      "choices": {
+        "A": "Du nombre de syllabes uniquement",
+        "B": "De l’équilibre entre effets cognitifs et effort de traitement",
+        "C": "De son orthographe seule",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "De sa longueur matérielle",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-019",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "La variation diastratique est liée :",
+      "choices": {
+        "A": "Aux groupes et catégories sociales",
+        "B": "Aux régions géographiques uniquement",
+        "C": "À la période historique uniquement",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Au canal écrit ou oral uniquement",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-020",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "Une communauté de pratique se définit par :",
+      "choices": {
+        "A": "Des personnes parlant nécessairement une langue maternelle identique",
+        "B": "Un territoire administratif uniquement",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Des membres engagés dans des activités communes et développant des pratiques partagées"
+      },
+      "answer": "D",
+      "explanation": "Un dictionnaire officiel",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-021",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Sociolinguistique",
+      "prompt": "La politique linguistique concerne :",
+      "choices": {
+        "A": "La phonation individuelle uniquement",
+        "B": "La ponctuation des textes",
+        "C": "Les décisions et interventions relatives au statut et aux usages des langues",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "La traduction littéraire exclusivement",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-FIN-022",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "L’approche par tâches organise l’apprentissage autour :",
+      "choices": {
+        "A": "De listes de règles sans contexte",
+        "B": "De réalisations ayant un objectif et un résultat identifiable",
+        "C": "De la traduction mot à mot permanente",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "De la mémorisation de sons isolés",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-023",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "La rétroaction corrective vise à :",
+      "choices": {
+        "A": "Aider l’apprenant à remarquer et traiter un écart dans sa production",
+        "B": "Remplacer toute pratique de communication",
+        "C": "Évaluer uniquement la personnalité",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Éviter toute reformulation",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-024",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Didactique des langues",
+      "prompt": "La validité d’une évaluation désigne :",
+      "choices": {
+        "A": "La stabilité des résultats dans le temps uniquement",
+        "B": "La rapidité de correction",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "La mesure effective de ce que l’épreuve prétend mesurer"
+      },
+      "answer": "D",
+      "explanation": "Le nombre de questions",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-025",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "La polyphonie énonciative renvoie :",
+      "choices": {
+        "A": "À la prononciation de plusieurs voyelles",
+        "B": "À la longueur des paragraphes",
+        "C": "À la coexistence de plusieurs voix ou points de vue dans un énoncé",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "À l’emploi exclusif du discours direct",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-026",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "Les marqueurs de modalisation indiquent :",
+      "choices": {
+        "A": "Le nombre de propositions",
+        "B": "La position ou le degré d’engagement du locuteur envers son énoncé",
+        "C": "La catégorie phonétique des mots",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "La ponctuation finale uniquement",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LFR-FIN-027",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Analyse du discours",
+      "prompt": "La cohérence textuelle concerne principalement :",
+      "choices": {
+        "A": "La construction d’un sens global interprétable",
+        "B": "La présence obligatoire de connecteurs",
+        "C": "L’absence de pronoms",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "La longueur uniforme des phrases",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-028",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La traduction sourcière privilégie généralement :",
+      "choices": {
+        "A": "L’effacement systématique de toute référence source",
+        "B": "La simplification obligatoire de tous les passages",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "La prise en compte des caractéristiques du texte et de la culture de départ"
+      },
+      "answer": "D",
+      "explanation": "La traduction mot à mot sans contexte",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-029",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "La révision bilingue consiste notamment à :",
+      "choices": {
+        "A": "Corriger uniquement la typographie du texte cible",
+        "B": "Évaluer la qualité de la voix du traducteur",
+        "C": "Comparer le texte cible au texte source pour vérifier l’exactitude et l’adéquation",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Remplacer le texte source",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LFR-FIN-030",
+      "language": "fr",
+      "track": "langues",
+      "topic": "Traduction",
+      "prompt": "Un faux ami est :",
+      "choices": {
+        "A": "Un synonyme exact dans deux langues",
+        "B": "Un terme ressemblant à un mot d’une autre langue mais ayant un sens différent",
+        "C": "Un mot sans équivalent grammatical",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Une expression idiomatique intraduisible",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-001",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "Saussure’s distinction between langue and parole contrasts:",
+      "choices": {
+        "A": "Literal and figurative meaning",
+        "B": "Phonetics and phonology",
+        "C": "A shared social system with individual acts of language",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Syntax and morphology",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-FIN-002",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "Grammaticalization is the process by which:",
+      "choices": {
+        "A": "A spelling mistake is corrected",
+        "B": "A lexical item develops a grammatical function",
+        "C": "An alphabet is invented",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "A rule is translated",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-003",
+      "language": "en",
+      "track": "langues",
+      "topic": "General linguistics",
+      "prompt": "A linguistic corpus is:",
+      "choices": {
+        "A": "A collection of language data assembled for analysis",
+        "B": "A synonym dictionary only",
+        "C": "A list of prescriptive rules",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "A phonetic alphabet",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-004",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "The contrast between oral and nasal vowels in French is based on:",
+      "choices": {
+        "A": "Duration alone",
+        "B": "The place of consonant articulation",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "The presence or absence of nasalization"
+      },
+      "answer": "D",
+      "explanation": "Lexical stress position",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-005",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "French stress is generally characterized by:",
+      "choices": {
+        "A": "Fixed stress on the first syllable of every word",
+        "B": "A complete absence of stress",
+        "C": "A phrase-level accent often placed on the final syllable of a prosodic group",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Mandatory stress on every vowel",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-006",
+      "language": "en",
+      "track": "langues",
+      "topic": "Phonology",
+      "prompt": "Phonetic transcription differs from spelling because it:",
+      "choices": {
+        "A": "Always reproduces written letters",
+        "B": "Represents spoken sounds using conventional symbols",
+        "C": "Ignores pronunciation variation",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Describes word meaning only",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-FIN-007",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "An allomorph is:",
+      "choices": {
+        "A": "A variant form of the same morpheme",
+        "B": "A word with the opposite meaning",
+        "C": "A type of complex sentence",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "A prosodic unit",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-008",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "Lexical compounding involves:",
+      "choices": {
+        "A": "Adding only a verbal ending",
+        "B": "Removing all affixes from a word",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Combining two or more bases to form a lexical unit"
+      },
+      "answer": "D",
+      "explanation": "Changing a phoneme into a syllable",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-009",
+      "language": "en",
+      "track": "langues",
+      "topic": "Morphology",
+      "prompt": "Morphological productivity measures:",
+      "choices": {
+        "A": "The frequency of a phoneme in a text",
+        "B": "Average sentence length",
+        "C": "How readily a process can create new words",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "The number of languages a speaker knows",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-010",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "Verb valency refers to:",
+      "choices": {
+        "A": "The grammatical tense of a verb",
+        "B": "The number and type of arguments a verb can select",
+        "C": "The length of a verb phrase",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "The position of an adverb",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-011",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "A cleft sentence is commonly used to:",
+      "choices": {
+        "A": "Focus or highlight a constituent",
+        "B": "Delete the grammatical subject",
+        "C": "Form a compound tense",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Mark plural number only",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-FIN-012",
+      "language": "en",
+      "track": "langues",
+      "topic": "Syntax",
+      "prompt": "Syntactic ambiguity occurs when:",
+      "choices": {
+        "A": "A word has several synonyms",
+        "B": "A sound varies by speaker",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "A sequence allows more than one structural analysis"
+      },
+      "answer": "D",
+      "explanation": "A sentence contains a metaphor",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-013",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "Gradable antonyms are terms that:",
+      "choices": {
+        "A": "Are mutually exclusive with no middle ground",
+        "B": "Always have identical forms",
+        "C": "Allow intermediate degrees",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Are necessarily homophones",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-014",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "Metonymy is based on:",
+      "choices": {
+        "A": "Sound resemblance",
+        "B": "A relation of contiguity between an expression and its intended referent",
+        "C": "Grammatical opposition",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Repeated phonemes",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-015",
+      "language": "en",
+      "track": "langues",
+      "topic": "Semantics",
+      "prompt": "The thematic role of Agent generally refers to:",
+      "choices": {
+        "A": "The entity that initiates or controls an action",
+        "B": "The entity that necessarily undergoes the action",
+        "C": "The location of the action",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "The recipient of a message",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-016",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "Linguistic politeness mainly examines:",
+      "choices": {
+        "A": "The formation of phonemes",
+        "B": "Irregular verb conjugation",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Strategies for managing interpersonal relations in interaction"
+      },
+      "answer": "D",
+      "explanation": "Text punctuation",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-FIN-017",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "A perlocutionary act concerns:",
+      "choices": {
+        "A": "The grammatical form of an utterance",
+        "B": "Isolated lexical meaning",
+        "C": "The effect an utterance has on a hearer",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Subject position",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-018",
+      "language": "en",
+      "track": "langues",
+      "topic": "Pragmatics",
+      "prompt": "In relevance theory, interpretation involves:",
+      "choices": {
+        "A": "Syllable count alone",
+        "B": "A balance between cognitive effects and processing effort",
+        "C": "Spelling only",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Physical sentence length",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-019",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Diastratic variation is associated with:",
+      "choices": {
+        "A": "Social groups and categories",
+        "B": "Geographical regions only",
+        "C": "Historical periods only",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Written or spoken channel only",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-020",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "A community of practice consists of:",
+      "choices": {
+        "A": "People who necessarily share the same first language",
+        "B": "An administrative territory only",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Members engaged in shared activities who develop common practices"
+      },
+      "answer": "D",
+      "explanation": "An official dictionary",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-021",
+      "language": "en",
+      "track": "langues",
+      "topic": "Sociolinguistics",
+      "prompt": "Language policy concerns:",
+      "choices": {
+        "A": "Individual speech production only",
+        "B": "Text punctuation",
+        "C": "Decisions and interventions about the status and use of languages",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Literary translation exclusively",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-FIN-022",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "Task-based language teaching organizes learning around:",
+      "choices": {
+        "A": "Context-free rule lists",
+        "B": "Activities with a goal and an identifiable outcome",
+        "C": "Permanent word-for-word translation",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Memorizing isolated sounds",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-023",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "Corrective feedback aims to:",
+      "choices": {
+        "A": "Help learners notice and address a gap in their production",
+        "B": "Replace all communicative practice",
+        "C": "Assess personality only",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Avoid all reformulation",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-024",
+      "language": "en",
+      "track": "langues",
+      "topic": "Language teaching",
+      "prompt": "The validity of an assessment refers to:",
+      "choices": {
+        "A": "The stability of scores over time only",
+        "B": "The speed of marking",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "Whether it measures what it claims to measure"
+      },
+      "answer": "D",
+      "explanation": "The number of questions",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-025",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Enunciative polyphony refers to:",
+      "choices": {
+        "A": "The pronunciation of several vowels",
+        "B": "Paragraph length",
+        "C": "The coexistence of several voices or viewpoints in an utterance",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "The exclusive use of direct speech",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-026",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Modal markers indicate:",
+      "choices": {
+        "A": "The number of clauses",
+        "B": "A speaker’s stance or degree of commitment to an utterance",
+        "C": "The phonetic category of words",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "Final punctuation only",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LEN-FIN-027",
+      "language": "en",
+      "track": "langues",
+      "topic": "Discourse analysis",
+      "prompt": "Textual coherence primarily concerns:",
+      "choices": {
+        "A": "The construction of an interpretable overall meaning",
+        "B": "The mandatory presence of connectors",
+        "C": "The absence of pronouns",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "Uniform sentence length",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-028",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "A source-oriented translation generally prioritizes:",
+      "choices": {
+        "A": "Systematically removing all source references",
+        "B": "Mandatory simplification of every passage",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "The features of the source text and culture"
+      },
+      "answer": "D",
+      "explanation": "Word-for-word translation without context",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-029",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "Bilingual revision involves:",
+      "choices": {
+        "A": "Correcting target-text typography only",
+        "B": "Assessing the translator’s voice",
+        "C": "Comparing target and source texts to check accuracy and appropriateness",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "Replacing the source text",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LEN-FIN-030",
+      "language": "en",
+      "track": "langues",
+      "topic": "Translation studies",
+      "prompt": "A false friend is:",
+      "choices": {
+        "A": "An exact synonym across two languages",
+        "B": "A word that resembles a word in another language but has a different meaning",
+        "C": "A word with no grammatical equivalent",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "An untranslatable idiom",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-001",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "يميز سوسير بين اللغة والكلام من خلال المقابلة بين:",
+      "choices": {
+        "A": "المعنى الحقيقي والمجازي",
+        "B": "الصوتيات والفونولوجيا",
+        "C": "النظام الاجتماعي المشترك والاستعمالات الفردية",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "النحو والصرف",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-FIN-002",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "تشير عملية النحوَنة إلى:",
+      "choices": {
+        "A": "تصحيح خطأ إملائي",
+        "B": "اكتساب عنصر معجمي وظيفة نحوية تدريجياً",
+        "C": "ابتكار أبجدية",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "ترجمة قاعدة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-003",
+      "language": "ar",
+      "track": "langues",
+      "topic": "اللسانيات العامة",
+      "prompt": "المتن اللغوي هو:",
+      "choices": {
+        "A": "مجموعة من المعطيات اللغوية المجمعة بغرض التحليل",
+        "B": "معجم للمرادفات فقط",
+        "C": "قائمة قواعد معيارية",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "أبجدية صوتية",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-004",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "يقوم التقابل بين الصوائت الفموية والأنفية في الفرنسية على:",
+      "choices": {
+        "A": "المدة وحدها",
+        "B": "مخرج الصوامت",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "وجود الخيشومية أو غيابها"
+      },
+      "answer": "D",
+      "explanation": "موضع النبر المعجمي",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-005",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "تتميز النبرة في الفرنسية عموماً بأنها:",
+      "choices": {
+        "A": "نبرة ثابتة على أول مقطع من كل كلمة",
+        "B": "غياب تام للنبر",
+        "C": "نبرة إيقاعية تقع غالباً على المقطع الأخير من المجموعة التنغيمية",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "نبر إلزامي لكل حركة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-006",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الأصوات الوظيفي",
+      "prompt": "يختلف النسخ الصوتي عن الإملاء لأنه:",
+      "choices": {
+        "A": "يعيد دائماً الحروف المكتوبة",
+        "B": "يمثل الأصوات المنطوقة برموز اصطلاحية",
+        "C": "يتجاهل اختلاف النطق",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "يصف معاني الكلمات فقط",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-FIN-007",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "الألومورف هو:",
+      "choices": {
+        "A": "صيغة مختلفة للمورفيم نفسه",
+        "B": "كلمة مضادة في المعنى",
+        "C": "نوع من الجمل المركبة",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "وحدة إيقاعية",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-008",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "يقصد بالتركيب المعجمي:",
+      "choices": {
+        "A": "إضافة علامة تصريفية للفعل فقط",
+        "B": "حذف جميع الزوائد",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "جمع قاعدتين أو أكثر لتكوين وحدة معجمية"
+      },
+      "answer": "D",
+      "explanation": "تحويل فونيم إلى مقطع",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-009",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الصرف",
+      "prompt": "تقيس الإنتاجية الصرفية:",
+      "choices": {
+        "A": "تواتر فونيم في نص",
+        "B": "متوسط طول الجمل",
+        "C": "قدرة آلية صرفية على تكوين كلمات جديدة",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "عدد لغات المتكلم",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-010",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "تشير تعدية الفعل أو تكافؤه إلى:",
+      "choices": {
+        "A": "زمن الفعل النحوي",
+        "B": "عدد ونوع المشاركين الذين ينتقيهم الفعل",
+        "C": "طول المركب الفعلي",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "موضع الظرف",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-011",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "تستعمل الجملة المشطورة عادة من أجل:",
+      "choices": {
+        "A": "إبراز عنصر تركيبي والتركيز عليه",
+        "B": "حذف الفاعل النحوي",
+        "C": "تكوين زمن مركب",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "الدلالة على الجمع فقط",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-FIN-012",
+      "language": "ar",
+      "track": "langues",
+      "topic": "النحو",
+      "prompt": "يظهر الالتباس التركيبي عندما:",
+      "choices": {
+        "A": "تملك الكلمة مرادفات عدة",
+        "B": "يتغير نطق الصوت",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "تقبل سلسلة لفظية أكثر من تحليل بنيوي"
+      },
+      "answer": "D",
+      "explanation": "تتضمن الجملة استعارة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-013",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "يتصف التضاد المتدرج بأن طرفيه:",
+      "choices": {
+        "A": "متنافيان دون أي وسط",
+        "B": "متطابقان شكلاً دائماً",
+        "C": "يسمحان بدرجات وقيم وسطى",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "متجانسان صوتياً بالضرورة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-014",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "تقوم الكناية المجازية (الميتونيميا) على:",
+      "choices": {
+        "A": "تشابه صوتي",
+        "B": "علاقة مجاورة بين التعبير والمرجع المقصود",
+        "C": "تضاد نحوي",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "تكرار الفونيمات",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-015",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم الدلالة",
+      "prompt": "يشير الدور الدلالي للفاعل المنفذ إلى:",
+      "choices": {
+        "A": "الكيان الذي يبدأ الفعل أو يتحكم فيه",
+        "B": "الكيان الذي يتلقى الفعل حتماً",
+        "C": "مكان حدوث الفعل",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "متلقي الرسالة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-016",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "تدرس المجاملة اللغوية أساساً:",
+      "choices": {
+        "A": "تكوين الفونيمات",
+        "B": "تصريف الأفعال الشاذة",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "استراتيجيات تدبير العلاقات بين الأشخاص أثناء التفاعل"
+      },
+      "answer": "D",
+      "explanation": "ترقيم النصوص",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-FIN-017",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "يتعلق الفعل التأثيري بـ:",
+      "choices": {
+        "A": "الصيغة النحوية للقول",
+        "B": "المعنى المعجمي المنعزل",
+        "C": "الأثر الذي يحدثه القول في المخاطب",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "موضع الفاعل",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-018",
+      "language": "ar",
+      "track": "langues",
+      "topic": "التداولية",
+      "prompt": "وفق نظرية الملاءمة، يعتمد التأويل على:",
+      "choices": {
+        "A": "عدد المقاطع فقط",
+        "B": "التوازن بين الآثار المعرفية وجهد المعالجة",
+        "C": "الإملاء وحده",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "طول الجملة المادي",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-019",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "يرتبط التنوع الطبقي أو الاجتماعي بـ:",
+      "choices": {
+        "A": "الفئات والجماعات الاجتماعية",
+        "B": "المناطق الجغرافية فقط",
+        "C": "الفترات التاريخية فقط",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "قناة الكتابة أو الكلام فقط",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-020",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "تتكون جماعة الممارسة من:",
+      "choices": {
+        "A": "أشخاص يتكلمون اللغة الأم نفسها بالضرورة",
+        "B": "إقليم إداري فقط",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "أفراد ينخرطون في أنشطة مشتركة ويطورون ممارسات متقاسمة"
+      },
+      "answer": "D",
+      "explanation": "معجم رسمي",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-021",
+      "language": "ar",
+      "track": "langues",
+      "topic": "علم اللغة الاجتماعي",
+      "prompt": "تتعلق السياسة اللغوية بـ:",
+      "choices": {
+        "A": "إنتاج الكلام الفردي فقط",
+        "B": "ترقيم النصوص",
+        "C": "القرارات والتدخلات المتعلقة بمكانة اللغات واستعمالها",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "الترجمة الأدبية حصراً",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-FIN-022",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "تنظم المقاربة القائمة على المهام التعلم حول:",
+      "choices": {
+        "A": "قوائم قواعد معزولة عن السياق",
+        "B": "إنجازات لها هدف ونتيجة محددة",
+        "C": "الترجمة الحرفية المستمرة",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "حفظ أصوات منفردة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-023",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "تهدف التغذية الراجعة التصحيحية إلى:",
+      "choices": {
+        "A": "مساعدة المتعلم على ملاحظة الفجوة في إنتاجه ومعالجتها",
+        "B": "تعويض كل ممارسة تواصلية",
+        "C": "تقويم الشخصية فقط",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "منع إعادة الصياغة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-024",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تعليمية اللغات",
+      "prompt": "تعني صدقية التقويم:",
+      "choices": {
+        "A": "ثبات النتائج عبر الزمن فقط",
+        "B": "سرعة التصحيح",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "أن يقيس الاختبار فعلاً ما يعلن أنه يقيسه"
+      },
+      "answer": "D",
+      "explanation": "عدد الأسئلة",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-025",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يشير تعدد الأصوات التلفظية إلى:",
+      "choices": {
+        "A": "نطق عدة حركات",
+        "B": "طول الفقرات",
+        "C": "تعايش أصوات أو وجهات نظر متعددة داخل القول",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "استعمال الخطاب المباشر حصراً",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-026",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "تدل مؤشرات التموقف أو التعديل على:",
+      "choices": {
+        "A": "عدد الجمل",
+        "B": "موقف المتكلم ودرجة التزامه بما يقول",
+        "C": "الفئة الصوتية للكلمات",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "علامة الترقيم الأخيرة فقط",
+      "difficulty": "Intermédiaire"
+    },
+    {
+      "id": "LAR-FIN-027",
+      "language": "ar",
+      "track": "langues",
+      "topic": "تحليل الخطاب",
+      "prompt": "يتعلق الانسجام النصي أساساً بـ:",
+      "choices": {
+        "A": "بناء معنى كلي قابل للتأويل",
+        "B": "وجود الروابط وجوباً",
+        "C": "غياب الضمائر",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "A",
+      "explanation": "تساوي أطوال الجمل",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-028",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "تعطي الترجمة الموجهة نحو النص المصدر الأولوية عادة لـ:",
+      "choices": {
+        "A": "محو جميع الإحالات الأصلية",
+        "B": "تبسيط كل المقاطع بالضرورة",
+        "C": "Aucune des réponses proposées ne convient.",
+        "D": "خصائص النص وثقافة الانطلاق"
+      },
+      "answer": "D",
+      "explanation": "الترجمة كلمة بكلمة دون سياق",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-029",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "تتضمن المراجعة الثنائية اللغة:",
+      "choices": {
+        "A": "تصحيح الطباعة في النص الهدف فقط",
+        "B": "تقييم صوت المترجم",
+        "C": "مقارنة النص الهدف بالمصدر للتحقق من الدقة والملاءمة",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "C",
+      "explanation": "استبدال النص المصدر",
+      "difficulty": "Avancé"
+    },
+    {
+      "id": "LAR-FIN-030",
+      "language": "ar",
+      "track": "langues",
+      "topic": "الترجمة",
+      "prompt": "الصديق الكاذب هو:",
+      "choices": {
+        "A": "مرادف مطابق في لغتين",
+        "B": "لفظ يشبه لفظاً في لغة أخرى لكنه يختلف عنه في المعنى",
+        "C": "كلمة بلا مقابل نحوي",
+        "D": "Aucune des réponses proposées ne convient."
+      },
+      "answer": "B",
+      "explanation": "تعبير اصطلاحي يستحيل نقله",
       "difficulty": "Avancé"
     }
   ]
