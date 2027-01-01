@@ -33,8 +33,24 @@ Deno.serve(async (req) => {
   const { data: userData, error: userError } = await userClient.auth.getUser();
   if (userError || !userData.user) return json({ error: "Session invalide. Reconnectez-vous." }, 401);
 
+  // Refuse oversized payloads before parsing JSON to limit memory/CPU abuse.
+  const contentLength = Number(req.headers.get("content-length") || "0");
+  if (Number.isFinite(contentLength) && contentLength > 8192) {
+    return json({ error: "Requête trop volumineuse." }, 413);
+  }
+  let rawBody = "";
+  try { rawBody = await req.text(); } catch { return json({ error: "Corps de requête illisible." }, 400); }
+  if (new TextEncoder().encode(rawBody).byteLength > 8192) {
+    return json({ error: "Requête trop volumineuse." }, 413);
+  }
   let body: { track?: string; track_label?: string; module?: string; language?: string };
-  try { body = await req.json(); } catch { return json({ error: "Corps JSON invalide." }, 400); }
+  try {
+    const parsed: unknown = JSON.parse(rawBody);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      return json({ error: "Corps JSON invalide." }, 400);
+    }
+    body = parsed as typeof body;
+  } catch { return json({ error: "Corps JSON invalide." }, 400); }
   const track = String(body.track_label || body.track || "").trim().slice(0, 100);
   const moduleName = String(body.module || "").trim().slice(0, 120);
   const language = ["fr", "ar", "en"].includes(String(body.language || "fr")) ? String(body.language || "fr") : "fr";
